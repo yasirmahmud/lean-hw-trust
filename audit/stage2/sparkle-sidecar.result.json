@@ -1,0 +1,29 @@
+{
+  "name": "sparkle-sidecar",
+  "scope": "artifacts/sparkle/proofs",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "exe",
+        "cache",
+        "get"
+      ],
+      "exit": 0,
+      "wall_time_s": 725.494
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build"
+      ],
+      "exit": 0,
+      "wall_time_s": 9.236
+    }
+  ],
+  "wall_time_s": 734.73,
+  "complete": true,
+  "log_path": "audit/stage2/sparkle-sidecar.log",
+  "finished_by": "claude stage2_finish_claude.py (A3 stopped at Codex usage limit)"
+}

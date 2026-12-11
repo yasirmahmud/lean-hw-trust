@@ -1,0 +1,19 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+SPDX-License-Identifier: CC-BY-4.0
+
+The registry data in works.csv and accompanying descriptions are licensed under
+Creative Commons Attribution 4.0 International. You may share and adapt the data,
+including commercially, provided you give appropriate credit, supply a link to
+the license, and indicate whether changes were made. No endorsement is implied.
+No additional restrictions may be imposed on the licensed rights.
+
+The complete, controlling license terms are incorporated by reference:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution: Lean 4 Hardware Works Registry, initial review cutoff 2026-12-07,
+and the paper "How Much Can You Trust a Lean 4 Hardware Proof? Trust Boundaries,
+Ecosystem Audit, and Certificate-Checking Costs" by Yasir Mahmud (2026),
+https://github.com/yasirmahmud/lean-hw-trust.
+Primary linked works retain their own licenses; this license does not relicense
+their source code or publication text. The validator and workflow files in this
+registry are also made available under CC BY 4.0.

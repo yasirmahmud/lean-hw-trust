@@ -1,0 +1,849 @@
+{
+  "batches": [
+    {
+      "crosschecks": 36,
+      "mismatches": 0,
+      "modules": [
+        "Wavelet.Compile.Fn",
+        "Wavelet.Compile.MapChans",
+        "Wavelet.Compile.Prog",
+        "Wavelet.Data.Basic",
+        "Wavelet.Dataflow.AffineChan",
+        "Wavelet.Dataflow.AsyncOp",
+        "Wavelet.Dataflow.ChanMap",
+        "Wavelet.Dataflow.Proc",
+        "Wavelet.Determinacy.OpSpec",
+        "Wavelet.Determinacy.PCM",
+        "Wavelet.Semantics.Defs",
+        "Wavelet.Semantics.Link",
+        "Wavelet.Semantics.Lts",
+        "Wavelet.Semantics.OpInterp",
+        "Wavelet.Seq.AffineVar",
+        "Wavelet.Seq.Fn",
+        "Wavelet.Seq.Prog",
+        "Wavelet.Seq.VarMap",
+        "Wavelet.Thm",
+        "Wavelet.Thm.Compile",
+        "Wavelet.Thm.Compile.AffineOp",
+        "Wavelet.Thm.Compile.Fn",
+        "Wavelet.Thm.Compile.Fn.AffineVar",
+        "Wavelet.Thm.Compile.Fn.Lemmas",
+        "Wavelet.Thm.Compile.Fn.Simulation",
+        "Wavelet.Thm.Compile.Fn.Simulation.Br",
+        "Wavelet.Thm.Compile.Fn.Simulation.BrMerges",
+        "Wavelet.Thm.Compile.Fn.Simulation.Init",
+        "Wavelet.Thm.Compile.Fn.Simulation.Invariants",
+        "Wavelet.Thm.Compile.Fn.Simulation.Op",
+        "Wavelet.Thm.Compile.Fn.Simulation.Ret",
+        "Wavelet.Thm.Compile.Fn.Simulation.Tail",
+        "Wavelet.Thm.Compile.MapChans",
+        "Wavelet.Thm.Compile.Prog",
+        "Wavelet.Thm.Compile.Prog.AffineVar",
+        "Wavelet.Thm.Compile.Prog.Simulation",
+        "Wavelet.Thm.Data",
+        "Wavelet.Thm.Data.Function",
+        "Wavelet.Thm.Data.List",
+        "Wavelet.Thm.Data.Vector",
+        "Wavelet.Thm.Dataflow",
+        "Wavelet.Thm.Dataflow.AffineChan",
+        "Wavelet.Thm.Dataflow.AltStep",
+        "Wavelet.Thm.Dataflow.ChanMap",
+        "Wavelet.Thm.Dataflow.EqMod",
+        "Wavelet.Thm.Dataflow.IndexedStep",
+        "Wavelet.Thm.Determinacy",
+        "Wavelet.Thm.Determinacy.Confluence",
+        "Wavelet.Thm.Determinacy.Congr",
+        "Wavelet.Thm.Determinacy.Convert",
+        "Wavelet.Thm.Determinacy.Defs",
+        "Wavelet.Thm.Determinacy.Determinism",
+        "Wavelet.Thm.Determinacy.DisjointTokens",
+        "Wavelet.Thm.Determinacy.HasNoTokenConst",
+        "Wavelet.Thm.Determinacy.Hetero",
+        "Wavelet.Thm.Determinacy.MapTokens",
+        "Wavelet.Thm.Determinacy.OpSpec",
+        "Wavelet.Thm.Determinacy.PCM",
+        "Wavelet.Thm.HighLevel",
+        "Wavelet.Thm.Semantics",
+        "Wavelet.Thm.Semantics.Confluence",
+        "Wavelet.Thm.Semantics.Guard",
+        "Wavelet.Thm.Semantics.Invariant",
+        "Wavelet.Thm.Semantics.Label",
+        "Wavelet.Thm.Semantics.Link",
+        "Wavelet.Thm.Semantics.OpInterp",
+        "Wavelet.Thm.Semantics.Simulation",
+        "Wavelet.Thm.Seq",
+        "Wavelet.Thm.Seq.AffineVar",
+        "Wavelet.Thm.Seq.Invariants",
+        "Wavelet.Thm.Seq.Prog",
+        "Wavelet.Thm.Seq.VarMap"
+      ],
+      "stem": "closure-batch-0"
+    }
+  ],
+  "counts": {
+    "bv_decide": 0,
+    "custom_axiom": 0,
+    "kernel": 564,
+    "kernel_skipped": 0,
+    "native_decide": 0,
+    "sorry": 0
+  },
+  "counts_by_kind": {
+    "documented": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 453,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "supplemental": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 111,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "counts_by_module": {
+    "Wavelet.Compile.Fn": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Compile.MapChans": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Compile.Prog": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Data.Basic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Dataflow.AffineChan": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Dataflow.AsyncOp": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Dataflow.ChanMap": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Dataflow.Proc": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Determinacy.OpSpec": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Determinacy.PCM": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 11,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Semantics.Defs": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Semantics.Link": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Semantics.Lts": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 57,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Semantics.OpInterp": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Seq.AffineVar": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Seq.Fn": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Seq.Prog": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Seq.VarMap": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.AffineOp": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Fn": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Fn.AffineVar": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Fn.Lemmas": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 32,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.Br": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.BrMerges": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.Init": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.Invariants": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.Op": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.Ret": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.Tail": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.MapChans": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Prog": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Prog.AffineVar": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Compile.Prog.Simulation": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Data": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Data.Function": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Data.List": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 28,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Data.Vector": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 28,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Dataflow": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Dataflow.AffineChan": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Dataflow.AltStep": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Dataflow.ChanMap": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 38,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Dataflow.EqMod": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 27,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Dataflow.IndexedStep": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 14,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Determinacy": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Determinacy.Confluence": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 14,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Determinacy.Congr": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Determinacy.Convert": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Determinacy.Defs": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Determinacy.Determinism": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 11,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Determinacy.DisjointTokens": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 24,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Determinacy.HasNoTokenConst": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Determinacy.Hetero": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Determinacy.MapTokens": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Determinacy.OpSpec": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Determinacy.PCM": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 34,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.HighLevel": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Semantics": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Semantics.Confluence": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Semantics.Guard": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Semantics.Invariant": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 14,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Semantics.Label": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Semantics.Link": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Semantics.OpInterp": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Semantics.Simulation": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 19,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Seq": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Seq.AffineVar": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Seq.Invariants": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Seq.Prog": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Wavelet.Thm.Seq.VarMap": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "crosschecks": {
+    "count": 36,
+    "mismatches": 0
+  },
+  "custom_axioms": {},
+  "documented_modules": [
+    "Wavelet.Thm",
+    "Wavelet.Thm.Compile",
+    "Wavelet.Thm.Compile.AffineOp",
+    "Wavelet.Thm.Compile.Fn",
+    "Wavelet.Thm.Compile.Fn.AffineVar",
+    "Wavelet.Thm.Compile.Fn.Lemmas",
+    "Wavelet.Thm.Compile.Fn.Simulation",
+    "Wavelet.Thm.Compile.Fn.Simulation.Br",
+    "Wavelet.Thm.Compile.Fn.Simulation.BrMerges",
+    "Wavelet.Thm.Compile.Fn.Simulation.Init",
+    "Wavelet.Thm.Compile.Fn.Simulation.Invariants",
+    "Wavelet.Thm.Compile.Fn.Simulation.Op",
+    "Wavelet.Thm.Compile.Fn.Simulation.Ret",
+    "Wavelet.Thm.Compile.Fn.Simulation.Tail",
+    "Wavelet.Thm.Compile.MapChans",
+    "Wavelet.Thm.Compile.Prog",
+    "Wavelet.Thm.Compile.Prog.AffineVar",
+    "Wavelet.Thm.Compile.Prog.Simulation",
+    "Wavelet.Thm.Data",
+    "Wavelet.Thm.Data.Function",
+    "Wavelet.Thm.Data.List",
+    "Wavelet.Thm.Data.Vector",
+    "Wavelet.Thm.Dataflow",
+    "Wavelet.Thm.Dataflow.AffineChan",
+    "Wavelet.Thm.Dataflow.AltStep",
+    "Wavelet.Thm.Dataflow.ChanMap",
+    "Wavelet.Thm.Dataflow.EqMod",
+    "Wavelet.Thm.Dataflow.IndexedStep",
+    "Wavelet.Thm.Determinacy",
+    "Wavelet.Thm.Determinacy.Confluence",
+    "Wavelet.Thm.Determinacy.Congr",
+    "Wavelet.Thm.Determinacy.Convert",
+    "Wavelet.Thm.Determinacy.Defs",
+    "Wavelet.Thm.Determinacy.Determinism",
+    "Wavelet.Thm.Determinacy.DisjointTokens",
+    "Wavelet.Thm.Determinacy.HasNoTokenConst",
+    "Wavelet.Thm.Determinacy.Hetero",
+    "Wavelet.Thm.Determinacy.MapTokens",
+    "Wavelet.Thm.Determinacy.OpSpec",
+    "Wavelet.Thm.Determinacy.PCM",
+    "Wavelet.Thm.HighLevel",
+    "Wavelet.Thm.Semantics",
+    "Wavelet.Thm.Semantics.Confluence",
+    "Wavelet.Thm.Semantics.Guard",
+    "Wavelet.Thm.Semantics.Invariant",
+    "Wavelet.Thm.Semantics.Label",
+    "Wavelet.Thm.Semantics.Link",
+    "Wavelet.Thm.Semantics.OpInterp",
+    "Wavelet.Thm.Semantics.Simulation",
+    "Wavelet.Thm.Seq",
+    "Wavelet.Thm.Seq.AffineVar",
+    "Wavelet.Thm.Seq.Invariants",
+    "Wavelet.Thm.Seq.Prog",
+    "Wavelet.Thm.Seq.VarMap"
+  ],
+  "exit_code": 0,
+  "generated_excluded": 324,
+  "import_conflict_splits": [],
+  "kernel_skipped": [],
+  "missing_sources": [],
+  "modules": [
+    "Wavelet.Compile.Fn",
+    "Wavelet.Compile.MapChans",
+    "Wavelet.Compile.Prog",
+    "Wavelet.Data.Basic",
+    "Wavelet.Dataflow.AffineChan",
+    "Wavelet.Dataflow.AsyncOp",
+    "Wavelet.Dataflow.ChanMap",
+    "Wavelet.Dataflow.Proc",
+    "Wavelet.Determinacy.OpSpec",
+    "Wavelet.Determinacy.PCM",
+    "Wavelet.Semantics.Defs",
+    "Wavelet.Semantics.Link",
+    "Wavelet.Semantics.Lts",
+    "Wavelet.Semantics.OpInterp",
+    "Wavelet.Seq.AffineVar",
+    "Wavelet.Seq.Fn",
+    "Wavelet.Seq.Prog",
+    "Wavelet.Seq.VarMap",
+    "Wavelet.Thm",
+    "Wavelet.Thm.Compile",
+    "Wavelet.Thm.Compile.AffineOp",
+    "Wavelet.Thm.Compile.Fn",
+    "Wavelet.Thm.Compile.Fn.AffineVar",
+    "Wavelet.Thm.Compile.Fn.Lemmas",
+    "Wavelet.Thm.Compile.Fn.Simulation",
+    "Wavelet.Thm.Compile.Fn.Simulation.Br",
+    "Wavelet.Thm.Compile.Fn.Simulation.BrMerges",
+    "Wavelet.Thm.Compile.Fn.Simulation.Init",
+    "Wavelet.Thm.Compile.Fn.Simulation.Invariants",
+    "Wavelet.Thm.Compile.Fn.Simulation.Op",
+    "Wavelet.Thm.Compile.Fn.Simulation.Ret",
+    "Wavelet.Thm.Compile.Fn.Simulation.Tail",
+    "Wavelet.Thm.Compile.MapChans",
+    "Wavelet.Thm.Compile.Prog",
+    "Wavelet.Thm.Compile.Prog.AffineVar",
+    "Wavelet.Thm.Compile.Prog.Simulation",
+    "Wavelet.Thm.Data",
+    "Wavelet.Thm.Data.Function",
+    "Wavelet.Thm.Data.List",
+    "Wavelet.Thm.Data.Vector",
+    "Wavelet.Thm.Dataflow",
+    "Wavelet.Thm.Dataflow.AffineChan",
+    "Wavelet.Thm.Dataflow.AltStep",
+    "Wavelet.Thm.Dataflow.ChanMap",
+    "Wavelet.Thm.Dataflow.EqMod",
+    "Wavelet.Thm.Dataflow.IndexedStep",
+    "Wavelet.Thm.Determinacy",
+    "Wavelet.Thm.Determinacy.Confluence",
+    "Wavelet.Thm.Determinacy.Congr",
+    "Wavelet.Thm.Determinacy.Convert",
+    "Wavelet.Thm.Determinacy.Defs",
+    "Wavelet.Thm.Determinacy.Determinism",
+    "Wavelet.Thm.Determinacy.DisjointTokens",
+    "Wavelet.Thm.Determinacy.HasNoTokenConst",
+    "Wavelet.Thm.Determinacy.Hetero",
+    "Wavelet.Thm.Determinacy.MapTokens",
+    "Wavelet.Thm.Determinacy.OpSpec",
+    "Wavelet.Thm.Determinacy.PCM",
+    "Wavelet.Thm.HighLevel",
+    "Wavelet.Thm.Semantics",
+    "Wavelet.Thm.Semantics.Confluence",
+    "Wavelet.Thm.Semantics.Guard",
+    "Wavelet.Thm.Semantics.Invariant",
+    "Wavelet.Thm.Semantics.Label",
+    "Wavelet.Thm.Semantics.Link",
+    "Wavelet.Thm.Semantics.OpInterp",
+    "Wavelet.Thm.Semantics.Simulation",
+    "Wavelet.Thm.Seq",
+    "Wavelet.Thm.Seq.AffineVar",
+    "Wavelet.Thm.Seq.Invariants",
+    "Wavelet.Thm.Seq.Prog",
+    "Wavelet.Thm.Seq.VarMap"
+  ],
+  "native_impl_findings": [],
+  "project": "$ROOT/artifacts/wavelet/wavelet-core/lean",
+  "runtime_seconds": 57.181,
+  "sorry_theorems": [],
+  "source_scan": {
+    "counts": {
+      "admit": 0,
+      "axiom_decl": 0,
+      "bv_decide": 0,
+      "debug_skipKernelTC": 0,
+      "decide_native": 0,
+      "extern_attr": 0,
+      "implemented_by": 0,
+      "maxHeartbeats_0": 0,
+      "native_decide": 0,
+      "ofReduceBool": 0,
+      "sorry": 0,
+      "unsafe_decl": 0
+    },
+    "files": [],
+    "lean_files": 92
+  }
+}

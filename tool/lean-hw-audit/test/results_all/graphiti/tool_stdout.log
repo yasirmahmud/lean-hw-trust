@@ -1,0 +1,2 @@
+Auditing 125 modules in $ROOT/artifacts/graphiti (one Lean process at a time)
+{"counts": {"kernel": 1041, "bv_decide": 0, "native_decide": 0, "custom_axiom": 2, "kernel_skipped": 0, "sorry": 81}, "runtime_seconds": 685.943, "exit_code": 1}

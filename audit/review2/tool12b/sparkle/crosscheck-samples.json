@@ -1,0 +1,898 @@
+[
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "IP.BitNet.Attention.MultiHead",
+    "ordinal": 1,
+    "theorem": "Sparkle.IP.BitNet.Attention.MultiHeadConfig.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "IP.BitNet.Config",
+    "ordinal": 26,
+    "theorem": "Sparkle.IP.BitNet.BitLinearConfig.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.BitNet.Proof.DotProductCorrectness",
+    "ordinal": 51,
+    "theorem": "Sparkle.IP.BitNet.Proof.dot_extreme_pos"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.BitNet.Proof.ResidualCorrectness",
+    "ordinal": 76,
+    "theorem": "Sparkle.IP.BitNet.Proof.resadd_1_plus_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "IP.BitNet.Types",
+    "ordinal": 101,
+    "theorem": "Sparkle.IP.BitNet.Ternary.zero.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.AMO.Compute",
+    "ordinal": 126,
+    "theorem": "Sparkle.IP.RV32.AMO.amoSwap_independent_of_memVal"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.AMO.LRSCAcrossTrap",
+    "ordinal": 151,
+    "theorem": "Sparkle.IP.RV32.AMO.trap_clears_pendingWriteEn_2_cycles_later_LTL"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.AMO.PendingWrite",
+    "ordinal": 176,
+    "theorem": "Sparkle.IP.RV32.AMO.pendingWrite_joint_latch"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.AMO.SC",
+    "ordinal": 201,
+    "theorem": "Sparkle.IP.RV32.AMO.scExFails_addr_mismatch"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Bus.DMEMWriteMux",
+    "ordinal": 226,
+    "theorem": "Sparkle.IP.RV32.Bus.actualDmemAddr_normal"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Bus.LoadWidth",
+    "ordinal": 251,
+    "theorem": "Sparkle.IP.RV32.Bus.sextHalf_low_eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Bus.StoreData",
+    "ordinal": 276,
+    "theorem": "Sparkle.IP.RV32.Bus.byte1Wdata_SB"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Bus.StoreWidth",
+    "ordinal": 301,
+    "theorem": "Sparkle.IP.RV32.Bus.sb_off2_only_byte2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "IP.RV32.CLINT.Decode",
+    "ordinal": 326,
+    "theorem": "Sparkle.IP.RV32.CLINT.mtimecmpLoMatchPure.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.CSR.AddrDecoder",
+    "ordinal": 351,
+    "theorem": "Sparkle.IP.RV32.CSR.csrRegWe_no_match"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.CSR.Commit",
+    "ordinal": 376,
+    "theorem": "Sparkle.IP.RV32.CSR.csrPlainNext_hold"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.CSR.MIP",
+    "ordinal": 401,
+    "theorem": "Sparkle.IP.RV32.CSR.mip_SSIP_eq_softReg"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.CSR.MStatus",
+    "ordinal": 426,
+    "theorem": "Sparkle.IP.RV32.CSR.mstatus_trapM_MPP_high_eq_priv1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.CSR.MStatusNext",
+    "ordinal": 451,
+    "theorem": "Sparkle.IP.RV32.CSR.mstatusReg_latches_trapVal_on_trap"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.CSR.PMPRange",
+    "ordinal": 476,
+    "theorem": "Sparkle.IP.RV32.CSR.satp_not_pmp"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "IP.RV32.CSR.Types",
+    "ordinal": 501,
+    "theorem": "Sparkle.IP.RV32.CSR.PTWState.fault.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Decoder.AluControl",
+    "ordinal": 526,
+    "theorem": "Sparkle.IP.RV32.Decoder.aluControl_JAL"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Decoder.Fields",
+    "ordinal": 551,
+    "theorem": "Sparkle.IP.RV32.Decoder.fields_total_width"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Decoder.System",
+    "ordinal": 576,
+    "theorem": "Sparkle.IP.RV32.Decoder.isSystemPure_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.MMIO.CommitTrapInv",
+    "ordinal": 601,
+    "theorem": "Sparkle.IP.RV32.MMIO.trap_holds_aiStatus_reg_at_N_plus_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.MMU.FSM",
+    "ordinal": 626,
+    "theorem": "Sparkle.IP.RV32.MMU.mmuStateReg_idle_holds_no_miss"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.MMU.Fill",
+    "ordinal": 651,
+    "theorem": "Sparkle.IP.RV32.MMU.tlbVPNReg_hold_when_no_fill"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.MMU.Fill",
+    "ordinal": 676,
+    "theorem": "Sparkle.IP.RV32.MMU.tlbHit_after_fill_mega_LTL"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.MMU.IfetchFault",
+    "ordinal": 701,
+    "theorem": "Sparkle.IP.RV32.MMU.ifetchFaultPendingNextPure_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.MMU.PA",
+    "ordinal": 726,
+    "theorem": "Sparkle.IP.RV32.MMU.effectiveAddr_no_tlb_hit"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.MMU.PTE",
+    "ordinal": 751,
+    "theorem": "Sparkle.IP.RV32.MMU.pteValid_bit"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.MMU.PTWFSM",
+    "ordinal": 776,
+    "theorem": "Sparkle.IP.RV32.MMU.ptw_l1req_to_l1wait"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "IP.RV32.MMU.PTWLatch",
+    "ordinal": 801,
+    "theorem": "Sparkle.IP.RV32.MMU.ptwMegaNextPure.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.MMU.PTWReq",
+    "ordinal": 826,
+    "theorem": "Sparkle.IP.RV32.MMU.ptwVaddrOnStart_d"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.MMU.State",
+    "ordinal": 851,
+    "theorem": "Sparkle.IP.RV32.MMU.isMMUFaultPure_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.MMU.TLB",
+    "ordinal": 876,
+    "theorem": "Sparkle.IP.RV32.MMU.tlbHit_valid_match"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Mext.DivPending",
+    "ordinal": 901,
+    "theorem": "Sparkle.IP.RV32.Mext.divStall_start_cycle"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Mext.Mul",
+    "ordinal": 926,
+    "theorem": "Sparkle.IP.RV32.Mext.mulCompute_MUL"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Pipeline.AluSrc",
+    "ordinal": 951,
+    "theorem": "Sparkle.IP.RV32.Pipeline.aluSrcBPure_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Pipeline.FlushSquash",
+    "ordinal": 976,
+    "theorem": "Sparkle.IP.RV32.Pipeline.idex_squash_at_N_plus_2_after_sfence"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Pipeline.FlushSquash",
+    "ordinal": 1001,
+    "theorem": "Sparkle.IP.RV32.Pipeline.idex_squash_clears_LTL"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Pipeline.FlushSquash",
+    "ordinal": 1026,
+    "theorem": "Sparkle.IP.RV32.Pipeline.flushDelayReg_set_after_branchTaken"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Pipeline.Hazard",
+    "ordinal": 1051,
+    "theorem": "Sparkle.IP.RV32.Pipeline.hazard_no_load"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Pipeline.IDEXRegInput",
+    "ordinal": 1076,
+    "theorem": "Sparkle.IP.RV32.Pipeline.idexSquashableBVReg_squash"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Pipeline.IFID",
+    "ordinal": 1101,
+    "theorem": "Sparkle.IP.RV32.Pipeline.ifidInst_default_advance"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Pipeline.IdexLive",
+    "ordinal": 1126,
+    "theorem": "Sparkle.IP.RV32.Pipeline.idexLive_branch"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Pipeline.PCNext",
+    "ordinal": 1151,
+    "theorem": "Sparkle.IP.RV32.Pipeline.pcNext_dMMU_priority"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Pipeline.SideEffectsTrapInv",
+    "ordinal": 1176,
+    "theorem": "Sparkle.IP.RV32.Pipeline.trap_clears_exwb_jump_LTL"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Pipeline.Stall",
+    "ordinal": 1201,
+    "theorem": "Sparkle.IP.RV32.Pipeline.mmuStallPure_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Pipeline.SuppressEXWB",
+    "ordinal": 1226,
+    "theorem": "Sparkle.IP.RV32.Pipeline.suppressEXWBPure_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Pipeline.Writeback",
+    "ordinal": 1251,
+    "theorem": "Sparkle.IP.RV32.Pipeline.wbResultNonMemPure_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Privilege.PrivMode",
+    "ordinal": 1276,
+    "theorem": "Sparkle.IP.RV32.Privilege.privGtS_M"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Trap.Cause",
+    "ordinal": 1301,
+    "theorem": "Sparkle.IP.RV32.Trap.mSw_cause_isInterrupt"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Trap.Delegation",
+    "ordinal": 1326,
+    "theorem": "Sparkle.IP.RV32.Trap.trapDest_to_S"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Trap.IRQEnable",
+    "ordinal": 1351,
+    "theorem": "Sparkle.IP.RV32.Trap.mTimer_delegated_drops"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "IP.RV32.Types",
+    "ordinal": 1376,
+    "theorem": "Sparkle.IP.RV32.ALUOp.SLTU.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "IP.RV32.Types",
+    "ordinal": 1401,
+    "theorem": "Sparkle.IP.RV32.ALUOp.AND.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.UART.CommitTrapInv",
+    "ordinal": 1426,
+    "theorem": "Sparkle.IP.RV32.UART.uart_IER_hold_when_idex_memWrite_false_LTL"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.UART.CommitTrapInv",
+    "ordinal": 1451,
+    "theorem": "Sparkle.IP.RV32.UART.uartWriteSCR_false_when_uartWE_false"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Verification.BitNetTimingLTL",
+    "ordinal": 1476,
+    "theorem": "Sparkle.IP.RV32.Verification.bug_9d0704e_localization"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Verification.LinuxBootRegression",
+    "ordinal": 1501,
+    "theorem": "Sparkle.IP.RV32.Verification.trampolinePTE_PPN_extract"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.RV32.Verification.LinuxBootRegression",
+    "ordinal": 1526,
+    "theorem": "Sparkle.IP.RV32.Verification.trampolinePTE_flags_extract"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Backend.CudaIntra",
+    "ordinal": 1551,
+    "theorem": "Sparkle.Backend.CudaIntra.ConnSource.topInput.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Backend.VCD",
+    "ordinal": 1576,
+    "theorem": "Sparkle.Backend.VCD.VCDValue.vector.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Core.OptimizedSim",
+    "ordinal": 1601,
+    "theorem": "Sparkle.Core.OptimizedSim.StabilityProperty.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Sparkle.Core.Signal",
+    "ordinal": 1626,
+    "theorem": "Sparkle.Core.Signal.Signal.memoryComboRead_val"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Core.SimPureLean",
+    "ordinal": 1651,
+    "theorem": "Sparkle.Core.Sim.PureLean.Simulator.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Display.Diagram",
+    "ordinal": 1676,
+    "theorem": "Sparkle.Display.Diagram.DiagNode.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.IR.AST",
+    "ordinal": 1701,
+    "theorem": "Sparkle.IR.AST.Expr.index.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.IR.AST",
+    "ordinal": 1726,
+    "theorem": "Sparkle.IR.AST.Design.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.IR.AST",
+    "ordinal": 1751,
+    "theorem": "Sparkle.IR.AST.Parameter.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.IR.ReorderInvariance",
+    "ordinal": 1776,
+    "theorem": "Sparkle.IR.Reorder.stmtNexts.eq_3"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.IR.ReorderInvariance",
+    "ordinal": 1801,
+    "theorem": "Sparkle.IR.Reorder.eqExpr.eq_3"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Sparkle.IR.ReorderInvariance",
+    "ordinal": 1826,
+    "theorem": "Sparkle.IR.Reorder.nop_second"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.IR.ReorderInvariance",
+    "ordinal": 1851,
+    "theorem": "Sparkle.IR.Semantics.regNexts.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.IR.ReorderInvariance",
+    "ordinal": 1876,
+    "theorem": "Sparkle.IR.Reorder.eqExpr.eq_8"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.IR.Type",
+    "ordinal": 1901,
+    "theorem": "Sparkle.IR.Type.DimExpr.clog2.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.IR.Type",
+    "ordinal": 1926,
+    "theorem": "Sparkle.IR.Type.DimExpr.literal.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.ArbiterProps",
+    "ordinal": 1951,
+    "theorem": "Sparkle.Verification.ArbiterProps.ArbiterState.Idle.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.ArbiterProps",
+    "ordinal": 1976,
+    "theorem": "Sparkle.Verification.ArbiterProps.nextState.eq_9"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.CDCProps",
+    "ordinal": 2001,
+    "theorem": "Sparkle.Verification.CDCProps.SPSCState.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.CDCProps",
+    "ordinal": 2026,
+    "theorem": "Sparkle.Verification.CDCProps.CDCState.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.Cost",
+    "ordinal": 2051,
+    "theorem": "Sparkle.Verification.Cost.Report.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Sparkle.Verification.Divider.BitProof",
+    "ordinal": 2076,
+    "theorem": "Sparkle.Verification.Divider.BitProof.two_pow_split2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Sparkle.Verification.Divider.Correct",
+    "ordinal": 2101,
+    "theorem": "Sparkle.Verification.Divider.Correct.rem_intmin_rem_neg1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.ISAProps",
+    "ordinal": 2126,
+    "theorem": "Sparkle.Verification.ISAProps.Instruction.Opcode.fromBitVec.eq_7"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.ISAProps",
+    "ordinal": 2151,
+    "theorem": "Sparkle.Verification.ISAProps.Instruction.Opcode.toBitVec.eq_4"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.ISAProps",
+    "ordinal": 2176,
+    "theorem": "Sparkle.Verification.ISAProps.Instruction.ST.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.ISAProps",
+    "ordinal": 2201,
+    "theorem": "Sparkle.Verification.ISAProps.Instruction.Opcode.fromBitVec.eq_4"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Sparkle.Verification.LoopProps",
+    "ordinal": 2226,
+    "theorem": "Sparkle.Verification.LoopProps.bundle2_val"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Sparkle.Verification.MulProps",
+    "ordinal": 2251,
+    "theorem": "Sparkle.Verification.MulProps.full_adder_bit"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.PipelineProps",
+    "ordinal": 2276,
+    "theorem": "Sparkle.Verification.PipelineProps.shouldFlush.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Sparkle.Verification.RV32Props",
+    "ordinal": 2301,
+    "theorem": "Sparkle.Verification.RV32Props.alu_sltu_irrefl"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.RV32Props",
+    "ordinal": 2326,
+    "theorem": "Sparkle.IP.RV32.InstrFormat.fromOpcode.eq_4"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.RV32Props",
+    "ordinal": 2351,
+    "theorem": "Sparkle.IP.RV32.extractFunct3.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.RV32Props",
+    "ordinal": 2376,
+    "theorem": "Sparkle.IP.RV32.ALUOp.toBitVec4.eq_9"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Sparkle.Verification.SignalDSLProps",
+    "ordinal": 2401,
+    "theorem": "Sparkle.Verification.SignalDSLProps.signal_bv_shl_val"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Sparkle.Verification.SignalDSLProps",
+    "ordinal": 2426,
+    "theorem": "Sparkle.Verification.SignalDSLProps.signal_bv_and_val"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SparkleProof.Core",
+    "ordinal": 2451,
+    "theorem": "SparkleProof.u1_shape"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Tools.SVParser.AST",
+    "ordinal": 2476,
+    "theorem": "Tools.SVParser.AST.SVExpr.brecOn_1.eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.SVParser.AST",
+    "ordinal": 2501,
+    "theorem": "Tools.SVParser.AST.SVModuleItem.alwaysBlock.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.SVParser.AST",
+    "ordinal": 2526,
+    "theorem": "Tools.SVParser.AST.SVExpr.sizeCast.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Tools.SVParser.AST",
+    "ordinal": 2551,
+    "theorem": "Tools.SVParser.AST.SVStmt.brecOn_1.eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.SVParser.AST",
+    "ordinal": 2576,
+    "theorem": "Tools.SVParser.AST.SVSensitivity.negedge.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.SVParser.AST",
+    "ordinal": 2601,
+    "theorem": "Tools.SVParser.AST.SVModuleItem.regDecl.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.SVParser.Verify",
+    "ordinal": 2626,
+    "theorem": "Tools.SVParser.Verify.RegField.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Tools.VedMem",
+    "ordinal": 2651,
+    "theorem": "Tools.VedMem.MemInv.write''"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Tools.VedMem",
+    "ordinal": 2676,
+    "theorem": "Tools.VedMem.memory_eq_combo_delayed"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.VedMemOrder",
+    "ordinal": 2701,
+    "theorem": "Tools.VedMemOrder.tagW.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Tools.VedMemOrder",
+    "ordinal": 2726,
+    "theorem": "Tools.VedMemOrder.NT.find_mem"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Tools.VedMemOrder",
+    "ordinal": 2751,
+    "theorem": "Tools.VedMemOrder.chkE_sound"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.VedU1Contract",
+    "ordinal": 2776,
+    "theorem": "Tools.VedU1Contract.DeclTable.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.VedU1Entry",
+    "ordinal": 2801,
+    "theorem": "Tools.VedU1Entry.ProofSrc.built.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Tools.VedU1Lemmas",
+    "ordinal": 2826,
+    "theorem": "Tools.VedU1Lemmas.pure_val"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Tools.VedU1Lemmas",
+    "ordinal": 2851,
+    "theorem": "Tools.VedU1Lemmas.mask_emod"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Tools.VedU1Lemmas",
+    "ordinal": 2876,
+    "theorem": "Tools.VedU1Lemmas.evalOp_sub_lit"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.VedU1Lemmas",
+    "ordinal": 2901,
+    "theorem": "Sparkle.IR.Semantics.evalOp.eq_13"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Tools.VedU1Loop",
+    "ordinal": 2926,
+    "theorem": "Tools.VedU1Loop.xor_lt2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Tools.VedU1MultiSeqLemmas",
+    "ordinal": 2951,
+    "theorem": "Tools.VedU1MultiSeqLemmas.or_val_csI"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.VedU1Packed",
+    "ordinal": 2976,
+    "theorem": "Tools.VedU1Contract.OTy.width.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.VedU1Packed",
+    "ordinal": 3001,
+    "theorem": "Tools.VedU1Contract.OTy.slices.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Tools.VedU1ScriptSeq",
+    "ordinal": 3026,
+    "theorem": "Tools.VedU1ScriptSeq.memNexts_seq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Tools.VedU1SmallReg",
+    "ordinal": 3051,
+    "theorem": "Tools.VedU1SmallReg.neg_val"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.VedU1StructWireEqs",
+    "ordinal": 3076,
+    "theorem": "Tools.VedU1StructWireEqs.WS.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.VedU1Table",
+    "ordinal": 3101,
+    "theorem": "Tools.VedU1Table.lutBV.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.VedU1TableGen",
+    "ordinal": 3126,
+    "theorem": "Tools.VedU1TableGen.TblData.ok.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.VedU1TableGen",
+    "ordinal": 3151,
+    "theorem": "Tools.VedU1TableGen.kv.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Tools.VedU1TableGen",
+    "ordinal": 3176,
+    "theorem": "Tools.VedU1TableGen.Form.eqIn.sizeOf_spec"
+  }
+]

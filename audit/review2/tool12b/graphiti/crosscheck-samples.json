@@ -1,0 +1,646 @@
+[
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.AssocList.Basic",
+    "ordinal": 1,
+    "theorem": "Batteries.AssocList.EqExt.symm"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.AssocList.Lemmas",
+    "ordinal": 26,
+    "theorem": "Batteries.AssocList.bijectivePortRenaming_eq1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.AssocList.Lemmas",
+    "ordinal": 51,
+    "theorem": "Batteries.AssocList.eraseAll_cons_eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.AssocList.Lemmas",
+    "ordinal": 76,
+    "theorem": "Batteries.AssocList.mapVal_nil"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.AssocList.Lemmas",
+    "ordinal": 101,
+    "theorem": "Batteries.AssocList.EqExt_cons1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.AssocList.Lemmas",
+    "ordinal": 126,
+    "theorem": "Batteries.AssocList.contains_append"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.AssocList.Lemmas",
+    "ordinal": 151,
+    "theorem": "Batteries.AssocList.mapKey_nil"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.AssocList.Lemmas",
+    "ordinal": 176,
+    "theorem": "Batteries.AssocList.filterId_correct2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.BasicLemmas",
+    "ordinal": 201,
+    "theorem": "Graphiti.PortMap.getIO_eraseAll_eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Dataflow.Component",
+    "ordinal": 226,
+    "theorem": "Graphiti.StringModule.load.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Dataflow.Component",
+    "ordinal": 251,
+    "theorem": "Graphiti.StringModule.unary_op.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Dataflow.Component",
+    "ordinal": 276,
+    "theorem": "Graphiti.NatModule.branch.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Dataflow.DotParser",
+    "ordinal": 301,
+    "theorem": "Graphiti.Parser.DotAttr.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Dataflow.InferTypes",
+    "ordinal": 326,
+    "theorem": "Graphiti.TypeUF.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Dataflow.JSLang",
+    "ordinal": 351,
+    "theorem": "Graphiti.JSLangRewrite.comm.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Dataflow.Rewrites.CombineMux",
+    "ordinal": 376,
+    "theorem": "Graphiti.CombineMux.double_check_empty_snd"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Dataflow.Rewrites.JoinCommCorrect",
+    "ordinal": 401,
+    "theorem": "Graphiti.Env.well_formed''.match_1.congr_eq_12"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Dataflow.Rewrites.JoinCommCorrect",
+    "ordinal": 426,
+    "theorem": "Graphiti.Env.well_formed''.eq_21"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Dataflow.Rewrites.JoinCommCorrect",
+    "ordinal": 451,
+    "theorem": "Graphiti.Env.well_formed''.match_1.congr_eq_20"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Dataflow.Rewrites.LoopImplementationProof",
+    "ordinal": 476,
+    "theorem": "Graphiti.LoopRewrite.notinfirst"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Dataflow.Rewrites.LoopImplementationProof",
+    "ordinal": 501,
+    "theorem": "Graphiti.LoopRewrite.refines_init"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Dataflow.Rewrites.LoopRewrite2",
+    "ordinal": 526,
+    "theorem": "Graphiti.LoopRewrite2.double_check_empty_snd"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Dataflow.Rewrites.PureJoinRight",
+    "ordinal": 551,
+    "theorem": "Graphiti.PureJoinRight.double_check_empty_snd"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Dataflow.TypeExpr",
+    "ordinal": 576,
+    "theorem": "Graphiti.FuncExpr.val.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Dataflow.TypeExpr",
+    "ordinal": 601,
+    "theorem": "Graphiti.FuncName.fmul_op.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.Environment",
+    "ordinal": 626,
+    "theorem": "Graphiti.FinEnv.union_eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Graph.ExprHigh",
+    "ordinal": 651,
+    "theorem": "Graphiti.InstMaps.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Graph.ExprLow",
+    "ordinal": 676,
+    "theorem": "Graphiti.ExprLow.mapOutputPorts.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.ExprLow",
+    "ordinal": 701,
+    "theorem": "Graphiti.ExprLow.beq.congr_simp"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Graph.ExprLow",
+    "ordinal": 726,
+    "theorem": "Graphiti.ExprLow.renameUnmappedInput.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Graph.ExprLow",
+    "ordinal": 751,
+    "theorem": "Graphiti.Connection.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Graph.ExprLow",
+    "ordinal": 776,
+    "theorem": "Graphiti.PosTree.left.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.ExprLowLemmas",
+    "ordinal": 801,
+    "theorem": "Graphiti.ExprLow.build_module_product_foldr"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.ExprLowLemmas",
+    "ordinal": 826,
+    "theorem": "Graphiti.ExprLow.refines_comm_connections'"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.ExprLowLemmas",
+    "ordinal": 851,
+    "theorem": "Graphiti.ExprLow.locally_wf_product"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.ExprLowLemmas",
+    "ordinal": 876,
+    "theorem": "Graphiti.ExprLow.refines_subset"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.ExprLowLemmas",
+    "ordinal": 901,
+    "theorem": "Graphiti.ExprLow.build_module_build_module_interface'"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.ExprLowLemmas",
+    "ordinal": 926,
+    "theorem": "Graphiti.ExprLow.wf_foldr'"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Graph.ExprLowLemmas",
+    "ordinal": 951,
+    "theorem": "Graphiti.ExprLow.build_module'.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.ExprLowLemmas",
+    "ordinal": 976,
+    "theorem": "Graphiti.ExprLow.refines_fix_point_opt2'"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.ExprLowLemmas",
+    "ordinal": 1001,
+    "theorem": "Graphiti.ExprLow.refines_comm_connections'_well_formed"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.Module",
+    "ordinal": 1026,
+    "theorem": "Graphiti.Module.EqExt.symm"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Graph.Module",
+    "ordinal": 1051,
+    "theorem": "Graphiti.Module.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Graph.Module",
+    "ordinal": 1076,
+    "theorem": "Graphiti.Module.mapOutputPorts.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.ModuleLemmas",
+    "ordinal": 1101,
+    "theorem": "Graphiti.Module.refines_mapPorts"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.ModuleLemmas",
+    "ordinal": 1126,
+    "theorem": "Graphiti.MatchInterface_simpler2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.ModuleLemmas",
+    "ordinal": 1151,
+    "theorem": "Graphiti.MatchInterface.congr_simp"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.ModuleLemmas",
+    "ordinal": 1176,
+    "theorem": "Graphiti.Module.refines_\u03c6_reflexive"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Graph.ModuleReduction",
+    "ordinal": 1201,
+    "theorem": "Graphiti.Module.liftLM.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Graph.WellTyped",
+    "ordinal": 1226,
+    "theorem": "Graphiti.ExprLow.build_module_interface_build_module_interface''"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Rewriter",
+    "ordinal": 1251,
+    "theorem": "Graphiti.EvalLinkState.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Rewriter",
+    "ordinal": 1276,
+    "theorem": "Graphiti.RewriteError.done.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.RewriterLemmas",
+    "ordinal": 1301,
+    "theorem": "Graphiti.FinEnv.toEnv.congr_simp"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.RewriterLemmas",
+    "ordinal": 1326,
+    "theorem": "Graphiti.liftError_eq_ok"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.StateTransition",
+    "ordinal": 1351,
+    "theorem": "Graphiti.Event.read_port.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Types",
+    "ordinal": 1376,
+    "theorem": "Graphiti.PortMapping.append_elements"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.AnalogCircuit",
+    "ordinal": 1401,
+    "theorem": "Graphiti.AnalogCircuit.env_nand_vsource"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CFG.Basic",
+    "ordinal": 1426,
+    "theorem": "Graphiti.CFG.Operation.Ofloatconst.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CFG.Basic",
+    "ordinal": 1451,
+    "theorem": "Graphiti.CFG.Operation.Omulfs.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CFG.Basic",
+    "ordinal": 1476,
+    "theorem": "Graphiti.CFG.Operation.Osubf.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CFG.Basic",
+    "ordinal": 1501,
+    "theorem": "Graphiti.CFG.Addressing.Aindexed.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CFG.Basic",
+    "ordinal": 1526,
+    "theorem": "Graphiti.CFG.Comparison.Cgt.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CFG.Basic",
+    "ordinal": 1551,
+    "theorem": "Graphiti.CFG.Operation.Oshllimm.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CFG.Basic",
+    "ordinal": 1576,
+    "theorem": "Graphiti.CFG.RWTree.base.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CFG.Basic",
+    "ordinal": 1601,
+    "theorem": "Graphiti.CFG.Operation.Omulf.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CFG.Basic",
+    "ordinal": 1626,
+    "theorem": "Graphiti.CFG.Operation.Ointoffloat.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CFG.Basic",
+    "ordinal": 1651,
+    "theorem": "Graphiti.CFG.Operation.Ofloatofsingle.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CFG.Basic",
+    "ordinal": 1676,
+    "theorem": "Graphiti.CFG.Operation.Oshrxlimm.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CFG.Basic",
+    "ordinal": 1701,
+    "theorem": "Graphiti.CFG.DFGandCFG.dfg.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CFG.Basic",
+    "ordinal": 1726,
+    "theorem": "Graphiti.CFG.Operation.Oshrl.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.CombinationalStream",
+    "ordinal": 1751,
+    "theorem": "Graphiti.CombModule.List.scanl_drop.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.CombinationalStream",
+    "ordinal": 1776,
+    "theorem": "Graphiti.CombModule.FlipFlop.Refinement.error_filter_characterization"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.CombinationalStream",
+    "ordinal": 1801,
+    "theorem": "Graphiti.CombModule.FlipFlop.Refinement.instMatchInterfaceStringLhsModuleTypeRhsModuleTypeLhsModuleRhsModule"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.CombinationalStream",
+    "ordinal": 1826,
+    "theorem": "Graphiti.CombModule.List.getElem_succ_scanl_drop"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.CombinationalStream",
+    "ordinal": 1851,
+    "theorem": "Graphiti.CombModule.FlipFlop.Refinement.sim_good_all"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.Flushability.ConfluentModule",
+    "ordinal": 1876,
+    "theorem": "Graphiti.LocallyConfluent.inputs"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.Flushability.FlushedModule",
+    "ordinal": 1901,
+    "theorem": "Graphiti.preserves_input_types"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.Flushability.FlushedModule",
+    "ordinal": 1926,
+    "theorem": "Graphiti.instSimulationRelationFlushed"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+    "ordinal": 1951,
+    "theorem": "Graphiti.JoinRewrite.product_is_list_zip"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+    "ordinal": 1976,
+    "theorem": "Graphiti.JoinRewrite.append_iff"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.Flushability.SimulationRelation",
+    "ordinal": 2001,
+    "theorem": "Graphiti.WeakSimulationRelation.initial_state_preserves"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.Noc.CorrectNocProof",
+    "ordinal": 2026,
+    "theorem": "Graphiti.Projects.Noc.Buffer.Unbounded.bag.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.Noc.Spec",
+    "ordinal": 2051,
+    "theorem": "Graphiti.Projects.Noc.Noc.mk_spec_router_output_rule_s.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Graphiti.Projects.Noc.Topology.Torus",
+    "ordinal": 2076,
+    "theorem": "Graphiti.Projects.Noc.DirectedTorus.relative_mkhead.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.Noc.Utils",
+    "ordinal": 2101,
+    "theorem": "Graphiti.Projects.Noc.vec_set_reconstruct"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.Noc.Utils",
+    "ordinal": 2126,
+    "theorem": "Graphiti.Projects.Noc.vec_set_in_flatten"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.Noc.Utils",
+    "ordinal": 2151,
+    "theorem": "Graphiti.Projects.Noc.list_mem_concat_either"
+  },
+  {
+    "batch": "closure-batch-1",
+    "generated_excluded": false,
+    "module": "Graphiti.Core.Trace",
+    "ordinal": 1,
+    "theorem": "Graphiti.Module.existSR_implies_empty_steps"
+  },
+  {
+    "batch": "closure-batch-1",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+    "ordinal": 26,
+    "theorem": "gcompf_steps_holds"
+  },
+  {
+    "batch": "closure-batch-2",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.Liveness.ComposedLivenessDecreasing",
+    "ordinal": 1,
+    "theorem": "gcompf_in_eq_out_plus_n_step"
+  },
+  {
+    "batch": "closure-batch-2",
+    "generated_excluded": false,
+    "module": "Graphiti.Projects.Liveness.ComposedLivenessDecreasing",
+    "ordinal": 26,
+    "theorem": "gcompf_weight_of_s1_imp_weight_of_s2"
+  },
+  {
+    "batch": "closure-batch-3",
+    "generated_excluded": true,
+    "module": "Graphiti.Core.Dataflow.Rewrites.LoopRewrite",
+    "ordinal": 1,
+    "theorem": "Graphiti.LoopRewrite.rhsGhostLower.eq_1"
+  }
+]

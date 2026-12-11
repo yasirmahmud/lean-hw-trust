@@ -1,0 +1,21 @@
+{
+  "project": "sparkle-ip",
+  "exit_code": 0,
+  "wall_seconds": 45.769,
+  "modules": 3,
+  "documented_modules": 0,
+  "command": [
+    "/usr/bin/python3",
+    "-B",
+    "$ROOT/tools/lean-hw-audit/lean_hw_audit.py",
+    "$ROOT/artifacts/sparkle",
+    "--modules",
+    "IP.Crypto.Proof.Ed25519FieldTheorems",
+    "Sparkle.Verification.Divider.Bridge",
+    "Sparkle.Verification.LoopProps",
+    "--out",
+    "$ROOT/tools/lean-hw-audit/test/results_all/sparkle-ip",
+    "--jobs",
+    "2"
+  ]
+}

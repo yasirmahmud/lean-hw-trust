@@ -1,0 +1,1680 @@
+{
+  "batches": [
+    {
+      "crosschecks": 351,
+      "mismatches": 0,
+      "modules": [
+        "ALUCircuit",
+        "AcceptCircuit",
+        "Circuit",
+        "ControlCircuit",
+        "DecodeFields",
+        "DecodeSpec",
+        "DecoderCircuit",
+        "DecoderTable",
+        "Diagnosis",
+        "DispatchCircuit",
+        "Events",
+        "Forwarding",
+        "ISA",
+        "ImportCertificate",
+        "ImportedData",
+        "LeanRTL",
+        "LeanRTL.Core.Backend",
+        "LeanRTL.Core.BackendSem",
+        "LeanRTL.Core.Check",
+        "LeanRTL.Core.CheckWidth",
+        "LeanRTL.Core.CheckWidthFast",
+        "LeanRTL.Core.Compiler",
+        "LeanRTL.Core.CompilerCorrect",
+        "LeanRTL.Core.CompilerCorrectSeq",
+        "LeanRTL.Core.CompilerDeterministic",
+        "LeanRTL.Core.CompilerModuleCorrect",
+        "LeanRTL.Core.Coverage",
+        "LeanRTL.Core.DSL",
+        "LeanRTL.Core.FourState",
+        "LeanRTL.Core.FourStateArithmeticCorrect",
+        "LeanRTL.Core.FourStateClocked",
+        "LeanRTL.Core.FourStateComparisonCorrect",
+        "LeanRTL.Core.FourStateCompilerCorrect",
+        "LeanRTL.Core.FourStateControl",
+        "LeanRTL.Core.FourStateDAG",
+        "LeanRTL.Core.FourStateEncoding",
+        "LeanRTL.Core.FourStateEncodingCorrect",
+        "LeanRTL.Core.FourStateEnvironmentCorrect",
+        "LeanRTL.Core.FourStateModuleCorrect",
+        "LeanRTL.Core.FourStateNBA",
+        "LeanRTL.Core.FourStateNetlist",
+        "LeanRTL.Core.FourStatePmuxCorrect",
+        "LeanRTL.Core.FourStateProcedural",
+        "LeanRTL.Core.FourStateResolved",
+        "LeanRTL.Core.FourStateShiftCorrect",
+        "LeanRTL.Core.FourStateStructuralCorrect",
+        "LeanRTL.Core.FourStateSubstitution",
+        "LeanRTL.Core.FourStateSystem",
+        "LeanRTL.Core.FourStateTimed",
+        "LeanRTL.Core.FourStateTransition",
+        "LeanRTL.Core.FourStateVerilog",
+        "LeanRTL.Core.HierCorrect",
+        "LeanRTL.Core.HierRefine",
+        "LeanRTL.Core.HierSeqBridge",
+        "LeanRTL.Core.HierSeqCorrect",
+        "LeanRTL.Core.MemSemantics",
+        "LeanRTL.Core.NativeMemory",
+        "LeanRTL.Core.NetTrace",
+        "LeanRTL.Core.Optimize",
+        "LeanRTL.Core.PModule",
+        "LeanRTL.Core.ParamBackend",
+        "LeanRTL.Core.ParamTemplates",
+        "LeanRTL.Core.ProcVerilog",
+        "LeanRTL.Core.Refine",
+        "LeanRTL.Core.Semantics",
+        "LeanRTL.Core.Spec",
+        "LeanRTL.Core.Spec.Model",
+        "LeanRTL.Core.Symbolic",
+        "LeanRTL.Core.Syntax",
+        "LeanSpec",
+        "LeanSpec.Core",
+        "LeanSpec.Handoff",
+        "LeanSpec.Property",
+        "MemALUCircuit",
+        "MemControlCircuit",
+        "MemDecode",
+        "MemDecoderCircuit",
+        "MemEvents",
+        "MemExecuteCircuit",
+        "MemFrontCircuit",
+        "MemISA",
+        "MemMemoryCircuit",
+        "MemMemoryCommit",
+        "MemMetadata",
+        "MemNativeLanes",
+        "MemNativeMemory",
+        "MemNativeStore",
+        "MemNetlistStep",
+        "MemPhysical",
+        "MemPipeline",
+        "MemRaw",
+        "MemRawBridge",
+        "MemRawProof",
+        "MemRefinement",
+        "MemRelation",
+        "MemStageRefinement",
+        "MemStorageCircuit",
+        "MemWordRefinement",
+        "MemoryCircuit",
+        "MemoryDiagnosis",
+        "MemoryShallow",
+        "Mutants",
+        "NativeCertificate",
+        "NativeImported",
+        "NetFacts",
+        "NetlistStep",
+        "PacketPC",
+        "Physical",
+        "Pipeline",
+        "RawCPU",
+        "Refinement",
+        "Shallow",
+        "SourceRefinement",
+        "SpecIR.Machine",
+        "SpecIR.Val",
+        "StorageCircuit",
+        "Trace",
+        "WordMath"
+      ],
+      "stem": "closure-batch-0"
+    },
+    {
+      "crosschecks": 6,
+      "mismatches": 0,
+      "modules": [
+        "MemAcceptRefinement",
+        "MemCircuitRefinement",
+        "MemDecodeFields",
+        "MemDispatchRelation",
+        "MemIssueCircuit",
+        "MemOutputRefinement",
+        "MemPortRefinement",
+        "MemTraceRefinement"
+      ],
+      "stem": "closure-batch-1"
+    }
+  ],
+  "counts": {
+    "bv_decide": 85,
+    "custom_axiom": 0,
+    "kernel": 3339,
+    "kernel_skipped": 0,
+    "native_decide": 1208,
+    "sorry": 0
+  },
+  "counts_by_kind": {
+    "documented": {
+      "bv_decide": 85,
+      "custom_axiom": 0,
+      "kernel": 3331,
+      "kernel_skipped": 0,
+      "native_decide": 1208,
+      "sorry": 0
+    },
+    "supplemental": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "counts_by_module": {
+    "ALUCircuit": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 33,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "AcceptCircuit": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 4,
+      "sorry": 0
+    },
+    "Circuit": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "ControlCircuit": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "DecodeFields": {
+      "bv_decide": 3,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 2,
+      "sorry": 0
+    },
+    "DecodeSpec": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "DecoderCircuit": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "DecoderTable": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 2,
+      "sorry": 0
+    },
+    "Diagnosis": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 13,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "DispatchCircuit": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 1,
+      "sorry": 0
+    },
+    "Events": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 21,
+      "sorry": 0
+    },
+    "Forwarding": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "ISA": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "ImportCertificate": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 2,
+      "sorry": 0
+    },
+    "ImportedData": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.Backend": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.BackendSem": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.Check": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.CheckWidth": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.CheckWidthFast": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.Compiler": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.CompilerCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 104,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.CompilerCorrectSeq": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.CompilerDeterministic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.CompilerModuleCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 69,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.Coverage": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 11,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.DSL": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourState": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateArithmeticCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 19,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateClocked": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateComparisonCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateCompilerCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateControl": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateDAG": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateEncoding": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateEncodingCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateEnvironmentCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateModuleCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateNBA": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateNetlist": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStatePmuxCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateProcedural": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateResolved": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateShiftCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateStructuralCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateSubstitution": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateSystem": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateTimed": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateTransition": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.FourStateVerilog": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.HierCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 21,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.HierRefine": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.HierSeqBridge": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 82,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.HierSeqCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.MemSemantics": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.NativeMemory": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.NetTrace": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 28,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.Optimize": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 30,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.PModule": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.ParamBackend": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.ParamTemplates": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.ProcVerilog": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.Refine": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 30,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.Semantics": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 11,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.Spec": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.Spec.Model": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.Symbolic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanRTL.Core.Syntax": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanSpec": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanSpec.Core": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanSpec.Handoff": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LeanSpec.Property": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemALUCircuit": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 32,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemAcceptRefinement": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 4,
+      "sorry": 0
+    },
+    "MemCircuitRefinement": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 5,
+      "sorry": 0
+    },
+    "MemControlCircuit": {
+      "bv_decide": 3,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemDecode": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 3,
+      "sorry": 0
+    },
+    "MemDecodeFields": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 3,
+      "sorry": 0
+    },
+    "MemDecoderCircuit": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemDispatchRelation": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 3,
+      "sorry": 0
+    },
+    "MemEvents": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemExecuteCircuit": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemFrontCircuit": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 1,
+      "sorry": 0
+    },
+    "MemISA": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemIssueCircuit": {
+      "bv_decide": 11,
+      "custom_axiom": 0,
+      "kernel": 11,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemMemoryCircuit": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemMemoryCommit": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 1,
+      "sorry": 0
+    },
+    "MemMetadata": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemNativeLanes": {
+      "bv_decide": 11,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 4,
+      "sorry": 0
+    },
+    "MemNativeMemory": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 2,
+      "sorry": 0
+    },
+    "MemNativeStore": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 5,
+      "sorry": 0
+    },
+    "MemNetlistStep": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 30,
+      "kernel_skipped": 0,
+      "native_decide": 16,
+      "sorry": 0
+    },
+    "MemOutputRefinement": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 9,
+      "sorry": 0
+    },
+    "MemPhysical": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 24,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemPipeline": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemPortRefinement": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 11,
+      "sorry": 0
+    },
+    "MemRaw": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemRawBridge": {
+      "bv_decide": 5,
+      "custom_axiom": 0,
+      "kernel": 20,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemRawProof": {
+      "bv_decide": 3,
+      "custom_axiom": 0,
+      "kernel": 28,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemRefinement": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemRelation": {
+      "bv_decide": 8,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemStageRefinement": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 3,
+      "sorry": 0
+    },
+    "MemStorageCircuit": {
+      "bv_decide": 6,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemTraceRefinement": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 2,
+      "sorry": 0
+    },
+    "MemWordRefinement": {
+      "bv_decide": 4,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemoryCircuit": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemoryDiagnosis": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "MemoryShallow": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1523,
+      "kernel_skipped": 0,
+      "native_decide": 732,
+      "sorry": 0
+    },
+    "Mutants": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "NativeCertificate": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 1,
+      "sorry": 0
+    },
+    "NativeImported": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "NetFacts": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "NetlistStep": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 32,
+      "kernel_skipped": 0,
+      "native_decide": 20,
+      "sorry": 0
+    },
+    "PacketPC": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 1,
+      "sorry": 0
+    },
+    "Physical": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Pipeline": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "RawCPU": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Refinement": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 28,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Shallow": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 725,
+      "kernel_skipped": 0,
+      "native_decide": 343,
+      "sorry": 0
+    },
+    "SourceRefinement": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 7,
+      "sorry": 0
+    },
+    "SpecIR.Machine": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "SpecIR.Val": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "StorageCircuit": {
+      "bv_decide": 6,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Trace": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "WordMath": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "crosschecks": {
+    "count": 357,
+    "mismatches": 0
+  },
+  "custom_axioms": {},
+  "documented_modules": [
+    "ALUCircuit",
+    "AcceptCircuit",
+    "Circuit",
+    "ControlCircuit",
+    "DecodeFields",
+    "DecodeSpec",
+    "DecoderCircuit",
+    "DecoderTable",
+    "Diagnosis",
+    "DispatchCircuit",
+    "Events",
+    "Forwarding",
+    "ISA",
+    "ImportCertificate",
+    "ImportedData",
+    "LeanRTL",
+    "LeanRTL.Core.Backend",
+    "LeanRTL.Core.BackendSem",
+    "LeanRTL.Core.Check",
+    "LeanRTL.Core.CheckWidth",
+    "LeanRTL.Core.CheckWidthFast",
+    "LeanRTL.Core.Compiler",
+    "LeanRTL.Core.CompilerCorrect",
+    "LeanRTL.Core.CompilerCorrectSeq",
+    "LeanRTL.Core.CompilerDeterministic",
+    "LeanRTL.Core.CompilerModuleCorrect",
+    "LeanRTL.Core.Coverage",
+    "LeanRTL.Core.DSL",
+    "LeanRTL.Core.FourState",
+    "LeanRTL.Core.FourStateArithmeticCorrect",
+    "LeanRTL.Core.FourStateClocked",
+    "LeanRTL.Core.FourStateComparisonCorrect",
+    "LeanRTL.Core.FourStateCompilerCorrect",
+    "LeanRTL.Core.FourStateControl",
+    "LeanRTL.Core.FourStateDAG",
+    "LeanRTL.Core.FourStateEncoding",
+    "LeanRTL.Core.FourStateEncodingCorrect",
+    "LeanRTL.Core.FourStateEnvironmentCorrect",
+    "LeanRTL.Core.FourStateModuleCorrect",
+    "LeanRTL.Core.FourStateNBA",
+    "LeanRTL.Core.FourStateNetlist",
+    "LeanRTL.Core.FourStatePmuxCorrect",
+    "LeanRTL.Core.FourStateProcedural",
+    "LeanRTL.Core.FourStateResolved",
+    "LeanRTL.Core.FourStateShiftCorrect",
+    "LeanRTL.Core.FourStateStructuralCorrect",
+    "LeanRTL.Core.FourStateSubstitution",
+    "LeanRTL.Core.FourStateSystem",
+    "LeanRTL.Core.FourStateTimed",
+    "LeanRTL.Core.FourStateTransition",
+    "LeanRTL.Core.FourStateVerilog",
+    "LeanRTL.Core.HierCorrect",
+    "LeanRTL.Core.HierRefine",
+    "LeanRTL.Core.HierSeqBridge",
+    "LeanRTL.Core.HierSeqCorrect",
+    "LeanRTL.Core.MemSemantics",
+    "LeanRTL.Core.NativeMemory",
+    "LeanRTL.Core.NetTrace",
+    "LeanRTL.Core.Optimize",
+    "LeanRTL.Core.PModule",
+    "LeanRTL.Core.ParamBackend",
+    "LeanRTL.Core.ParamTemplates",
+    "LeanRTL.Core.ProcVerilog",
+    "LeanRTL.Core.Refine",
+    "LeanRTL.Core.Semantics",
+    "LeanRTL.Core.Spec",
+    "LeanRTL.Core.Spec.Model",
+    "LeanRTL.Core.Symbolic",
+    "LeanRTL.Core.Syntax",
+    "LeanSpec",
+    "LeanSpec.Core",
+    "LeanSpec.Handoff",
+    "LeanSpec.Property",
+    "MemALUCircuit",
+    "MemAcceptRefinement",
+    "MemCircuitRefinement",
+    "MemControlCircuit",
+    "MemDecode",
+    "MemDecodeFields",
+    "MemDecoderCircuit",
+    "MemDispatchRelation",
+    "MemEvents",
+    "MemExecuteCircuit",
+    "MemFrontCircuit",
+    "MemISA",
+    "MemIssueCircuit",
+    "MemMemoryCircuit",
+    "MemMemoryCommit",
+    "MemMetadata",
+    "MemNativeLanes",
+    "MemNativeMemory",
+    "MemNativeStore",
+    "MemNetlistStep",
+    "MemOutputRefinement",
+    "MemPhysical",
+    "MemPipeline",
+    "MemPortRefinement",
+    "MemRaw",
+    "MemRawBridge",
+    "MemRawProof",
+    "MemRefinement",
+    "MemRelation",
+    "MemStageRefinement",
+    "MemStorageCircuit",
+    "MemTraceRefinement",
+    "MemWordRefinement",
+    "MemoryCircuit",
+    "MemoryDiagnosis",
+    "MemoryShallow",
+    "Mutants",
+    "NativeCertificate",
+    "NativeImported",
+    "NetFacts",
+    "NetlistStep",
+    "PacketPC",
+    "Physical",
+    "Pipeline",
+    "RawCPU",
+    "Refinement",
+    "Shallow",
+    "SourceRefinement",
+    "StorageCircuit",
+    "Trace",
+    "WordMath"
+  ],
+  "exit_code": 2,
+  "generated_excluded": 4270,
+  "import_conflict_splits": [
+    {
+      "import": "MemDecodeFields",
+      "moved": [
+        "MemAcceptRefinement",
+        "MemCircuitRefinement",
+        "MemDecodeFields",
+        "MemDispatchRelation",
+        "MemIssueCircuit",
+        "MemOutputRefinement",
+        "MemPortRefinement",
+        "MemTraceRefinement"
+      ],
+      "other": "AcceptCircuit"
+    }
+  ],
+  "kernel_skipped": [],
+  "missing_sources": [],
+  "modules": [
+    "ALUCircuit",
+    "AcceptCircuit",
+    "Circuit",
+    "ControlCircuit",
+    "DecodeFields",
+    "DecodeSpec",
+    "DecoderCircuit",
+    "DecoderTable",
+    "Diagnosis",
+    "DispatchCircuit",
+    "Events",
+    "Forwarding",
+    "ISA",
+    "ImportCertificate",
+    "ImportedData",
+    "LeanRTL",
+    "LeanRTL.Core.Backend",
+    "LeanRTL.Core.BackendSem",
+    "LeanRTL.Core.Check",
+    "LeanRTL.Core.CheckWidth",
+    "LeanRTL.Core.CheckWidthFast",
+    "LeanRTL.Core.Compiler",
+    "LeanRTL.Core.CompilerCorrect",
+    "LeanRTL.Core.CompilerCorrectSeq",
+    "LeanRTL.Core.CompilerDeterministic",
+    "LeanRTL.Core.CompilerModuleCorrect",
+    "LeanRTL.Core.Coverage",
+    "LeanRTL.Core.DSL",
+    "LeanRTL.Core.FourState",
+    "LeanRTL.Core.FourStateArithmeticCorrect",
+    "LeanRTL.Core.FourStateClocked",
+    "LeanRTL.Core.FourStateComparisonCorrect",
+    "LeanRTL.Core.FourStateCompilerCorrect",
+    "LeanRTL.Core.FourStateControl",
+    "LeanRTL.Core.FourStateDAG",
+    "LeanRTL.Core.FourStateEncoding",
+    "LeanRTL.Core.FourStateEncodingCorrect",
+    "LeanRTL.Core.FourStateEnvironmentCorrect",
+    "LeanRTL.Core.FourStateModuleCorrect",
+    "LeanRTL.Core.FourStateNBA",
+    "LeanRTL.Core.FourStateNetlist",
+    "LeanRTL.Core.FourStatePmuxCorrect",
+    "LeanRTL.Core.FourStateProcedural",
+    "LeanRTL.Core.FourStateResolved",
+    "LeanRTL.Core.FourStateShiftCorrect",
+    "LeanRTL.Core.FourStateStructuralCorrect",
+    "LeanRTL.Core.FourStateSubstitution",
+    "LeanRTL.Core.FourStateSystem",
+    "LeanRTL.Core.FourStateTimed",
+    "LeanRTL.Core.FourStateTransition",
+    "LeanRTL.Core.FourStateVerilog",
+    "LeanRTL.Core.HierCorrect",
+    "LeanRTL.Core.HierRefine",
+    "LeanRTL.Core.HierSeqBridge",
+    "LeanRTL.Core.HierSeqCorrect",
+    "LeanRTL.Core.MemSemantics",
+    "LeanRTL.Core.NativeMemory",
+    "LeanRTL.Core.NetTrace",
+    "LeanRTL.Core.Optimize",
+    "LeanRTL.Core.PModule",
+    "LeanRTL.Core.ParamBackend",
+    "LeanRTL.Core.ParamTemplates",
+    "LeanRTL.Core.ProcVerilog",
+    "LeanRTL.Core.Refine",
+    "LeanRTL.Core.Semantics",
+    "LeanRTL.Core.Spec",
+    "LeanRTL.Core.Spec.Model",
+    "LeanRTL.Core.Symbolic",
+    "LeanRTL.Core.Syntax",
+    "LeanSpec",
+    "LeanSpec.Core",
+    "LeanSpec.Handoff",
+    "LeanSpec.Property",
+    "MemALUCircuit",
+    "MemAcceptRefinement",
+    "MemCircuitRefinement",
+    "MemControlCircuit",
+    "MemDecode",
+    "MemDecodeFields",
+    "MemDecoderCircuit",
+    "MemDispatchRelation",
+    "MemEvents",
+    "MemExecuteCircuit",
+    "MemFrontCircuit",
+    "MemISA",
+    "MemIssueCircuit",
+    "MemMemoryCircuit",
+    "MemMemoryCommit",
+    "MemMetadata",
+    "MemNativeLanes",
+    "MemNativeMemory",
+    "MemNativeStore",
+    "MemNetlistStep",
+    "MemOutputRefinement",
+    "MemPhysical",
+    "MemPipeline",
+    "MemPortRefinement",
+    "MemRaw",
+    "MemRawBridge",
+    "MemRawProof",
+    "MemRefinement",
+    "MemRelation",
+    "MemStageRefinement",
+    "MemStorageCircuit",
+    "MemTraceRefinement",
+    "MemWordRefinement",
+    "MemoryCircuit",
+    "MemoryDiagnosis",
+    "MemoryShallow",
+    "Mutants",
+    "NativeCertificate",
+    "NativeImported",
+    "NetFacts",
+    "NetlistStep",
+    "PacketPC",
+    "Physical",
+    "Pipeline",
+    "RawCPU",
+    "Refinement",
+    "Shallow",
+    "SourceRefinement",
+    "SpecIR.Machine",
+    "SpecIR.Val",
+    "StorageCircuit",
+    "Trace",
+    "WordMath"
+  ],
+  "native_impl_findings": [],
+  "project": "$ROOT/artifacts/LeanHardware",
+  "runtime_seconds": 163.758,
+  "sorry_theorems": [],
+  "source_scan": {
+    "counts": {
+      "admit": 0,
+      "axiom_decl": 0,
+      "bv_decide": 92,
+      "debug_skipKernelTC": 0,
+      "decide_native": 0,
+      "extern_attr": 0,
+      "implemented_by": 0,
+      "maxHeartbeats_0": 0,
+      "native_decide": 6,
+      "ofReduceBool": 0,
+      "sorry": 0,
+      "unsafe_decl": 0
+    },
+    "files": [
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/bridge/ALUCircuit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/bridge/AcceptCircuit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/bridge/ControlCircuit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/bridge/DecodeFields.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/bridge/DecoderCircuit.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/bridge/DecoderTable.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/bridge/DispatchCircuit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/bridge/Events.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/bridge/Forwarding.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/bridge/ImportCertificate.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/bridge/Shallow.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/bridge/StorageCircuit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/bridge/WordMath.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemALUCircuit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemAcceptRefinement.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemControlCircuit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemDecodeFields.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemDecoderCircuit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemDispatchRelation.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemExecuteCircuit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemFrontCircuit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 20
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemIssueCircuit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemMemoryCircuit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 14
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemNativeLanes.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemNativeMemory.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemOutputRefinement.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemPortRefinement.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemRawBridge.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 4
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemRawProof.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 8
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemRelation.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemStorageCircuit.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/MemoryShallow.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/LeanHardware/case_cpu/memory/lean/NativeCertificate.lean"
+      }
+    ],
+    "lean_files": 165
+  }
+}

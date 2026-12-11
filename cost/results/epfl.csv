@@ -1,0 +1,21 @@
+design,ands_a,ands_b,cnf_clauses,proof_mb,abc,abc_status,cadical,cadical_status,kissat,kissat_status,cadical_lrat,lrat_status,cake_lpr,cake_status,lrat_check,lean_check,lean_base,lean_check_net,lean_status,lean_rss_mb,cake_rss_mb,ext_total,lean_total,ext_over_raw,lean_over_raw,lean_over_ext,lean_over_abc,lean_axioms,host,reps
+ctrl,174,108,900,0.03,0.04,ok,0.0,ok,0.02,ok,0.0,ok,0.0,ok,0.0,3.35,3.52,0.0,ok,2201.0,11.8,0.0,3.35,,,,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+router,257,177,1364,0.02,0.03,ok,0.0,ok,0.0,ok,0.0,ok,0.0,ok,0.0,3.45,3.52,0.0,ok,2195.1,11.6,0.0,3.45,,,,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+int2float,260,214,1438,0.06,0.03,ok,0.0,ok,0.02,ok,0.0,ok,0.0,ok,0.0,3.27,3.52,0.0,ok,2200.8,13.6,0.0,3.27,,,,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+dec,304,304,2338,0.57,0.02,ok,0.01,ok,0.01,ok,0.02,ok,0.02,ok,0.01,3.38,3.52,0.0,ok,2205.6,33.8,0.04,3.4,,,,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+cavlc,693,662,4089,0.41,0.04,ok,0.03,ok,0.04,ok,0.04,ok,0.02,ok,0.01,3.42,3.52,0.0,ok,2200.7,29.8,0.06,3.46,,,,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+priority,978,676,4980,0.94,0.14,ok,0.07,ok,0.06,ok,0.08,ok,0.04,ok,0.02,3.54,3.52,0.02,ok,2209.7,49.7,0.12,3.62,,,,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+adder,1020,1019,6377,1.21,0.05,ok,0.05,ok,0.05,ok,0.06,ok,0.05,ok,0.03,3.58,3.52,0.06,ok,2208.3,67.8,0.11,3.64,,,,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+i2c,1342,1162,7798,0.42,0.07,ok,0.05,ok,0.06,ok,0.05,ok,0.02,ok,0.01,3.58,3.52,0.06,ok,2211.8,35.7,0.07,3.63,,,,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+max,2865,2834,17359,3.68,0.21,ok,0.29,ok,0.26,ok,0.33,ok,0.19,ok,0.08,3.91,3.52,0.39,ok,2222.6,165.1,0.52,4.24,,,,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+bar,3336,3141,19689,7.36,0.27,ok,1.86,ok,1.44,ok,1.94,ok,0.37,ok,0.16,3.98,3.52,0.46,ok,2247.3,303.7,2.31,5.92,1.24,3.18,2.56,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+sin,5416,5039,31417,,1.79,ok,,TO,902.0,ok,,TO,,-,,,7.29,,-,,,,,,,,,,host-b,1
+arbiter,11839,11839,71294,7.43,0.04,ok,0.4,ok,0.04,ok,0.51,ok,0.49,ok,0.18,5.17,3.52,1.65,ok,2274.6,397.7,1.0,5.68,,,5.68,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+voter,13758,9756,70546,51.54,1.99,ok,5.97,ok,3.0,ok,6.38,ok,2.56,ok,1.0,6.97,3.52,3.45,ok,2453.6,1735.6,8.94,13.35,1.5,2.24,1.49,6.71,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+square,18484,16623,105579,16953.42,11.05,ok,1352.23,ok,565.94,ok,1312.7,ok,1090.0,ok,312.21,2271.61,7.29,2264.32,ok,96617.2,4101.6,2402.7,3584.31,1.78,2.65,1.49,324.37,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-b,1
+sqrt,24618,19437,132295,,3.49,ok,,TO,,TO,,TO,,-,,,7.29,,-,,,,,,,,,,host-b,1
+multiplier,27062,24556,155112,5112.92,2.63,ok,600.58,ok,595.09,ok,640.16,ok,281.45,ok,88.16,444.13,3.52,440.61,ok,30498.2,4103.7,921.61,1084.29,1.53,1.81,1.18,412.28,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+log2,32060,29370,184356,,14.78,ok,,TO,,TO,,TO,,-,,,7.29,,-,,,,,,,,,,host-b,1
+mem_ctrl,46836,45614,279814,126.07,5.33,ok,34.18,ok,45.12,ok,38.58,ok,6.74,ok,2.51,16.93,3.52,13.41,ok,3058.4,4105.8,45.32,55.51,1.33,1.62,1.22,10.41,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",host-a,3
+div,57247,40772,294315,,6.69,ok,,TO,,TO,,TO,,-,,,7.29,,-,,,,,,,,,,host-b,1
+hyp,214335,211330,1277253,,29.34,ok,,TO,,TO,,TO,,-,,,7.29,,-,,,,,,,,,,host-b,1

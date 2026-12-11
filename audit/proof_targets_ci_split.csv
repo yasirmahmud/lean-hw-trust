@@ -1,0 +1,15 @@
+name,documented_targets_result,documented_command_source,supplemental_failures,supplemental_failure_classification
+sparkle,success,".github/workflows/build.yml:123-135 (ISAProps CDCProps CounterProps SparkleProof); build.yml:79 (IP.RV32)","ALUProps; CSRProps; Divider.Bridge+States33","ALUProps: Unknown constant BitVec.toNat_lt (API drift at pinned toolchain). Divider.States33: deterministic heartbeat timeout + kernel unknown constant (genuine at pinned toolchain). CSRProps: 'invalid environment extension hardwareModuleAttr has already been used' on per-module build; possible artifact of separate +module invocation, OPEN DOUBT. Initial IP.BitNet link error resolved after building LoopProps dynlib (ordering artifact of per-module builds)."
+sparkle-sidecar,success,proofs/README.md Build (separate v4.32.1 package),none,
+sparkle-ip,success (IP.RV32; Ed25519FieldTheorems),.github/workflows/build.yml:79,"CSRProps; Divider (same as sparkle row)",see sparkle row
+lean-mlir,success,"README.md:25; lake build SSA CIRCT; SSA.Projects.LLVMRiscV.Tests.Tests per evaluation.yml:320","Pipeline/thesis_ex; LLVM-bug-reports/thesis_ex; LLVM-tests/alu16; CIRCT/HandshakeToDC/Add; Blase/Fast/dataset2","None referenced in CI; evaluation steps use continue-on-error. thesis_ex (x2): Unknown constant List.llvm + unsolved goals (stale). alu16: simp made no progress (evaluation benchmark). HandshakeToDC.Add: #eval cannot synthesize ToExpr/Repr/ToString (outside CIRCT target). dataset2: imports SSA.Experimental.Bits.* which no longer exists (stale). Note: three hyphenated modules first failed with 'unknown module [anonymous]' because of missing «» quoting in OUR command; re-run quoted (audit/stage2/lean-mlir-quoted.log): issue_59876 builds, thesis_ex and alu16 fail as above."
+LeanHardware,success,README / case_cpu,none,
+graphiti,success,CI proof + regression targets,none,
+LNSym,success,Makefile/lakefile (Specs built directly),none,AArch64 conformance and AWS-LC ELF ingestion out of scope
+wavelet,success,lake build Thm,none,
+ruby-lean,success,lake build (README/CI),none,
+lambda-hdl,success,documented build,none,
+HDLean,success,documented build,none,
+sail-riscv-lean,success (type-checking only),README How to build,none,No correctness proof suite documented
+systolic-abft-checker,success,lean/check.sh,none,
+kaufmann_saccomani,success (library + one 4-bit multiplier),Zenodo scripts/build-lean.sh,none,Headline theorem depends on native_decide axiom (L1b) as the paper states; 192-multiplier campaign not run

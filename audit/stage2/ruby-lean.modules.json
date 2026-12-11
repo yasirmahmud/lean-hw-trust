@@ -1,0 +1,185 @@
+{
+  "queries": [
+    {
+      "target": "Ruby",
+      "exit": 0,
+      "modules": [
+        "Ruby.Shape",
+        "Ruby.Core",
+        "Ruby.Vec",
+        "Ruby.Sorting.Networks",
+        "Ruby.Combinators",
+        "Ruby.Latency",
+        "Ruby.Layout",
+        "Ruby.Netlist",
+        "Ruby.SystemVerilog",
+        "Ruby.NetlistLayout",
+        "Ruby.NetlistSemantics",
+        "Ruby.Sorting.ZeroOne",
+        "Ruby.Sorting.Merge",
+        "Ruby.Sorting.Laws",
+        "Ruby.Sorting.Refinement",
+        "Ruby.Sorting.Periodic",
+        "Ruby.Sorting.Derivation",
+        "Ruby.Sorting",
+        "Ruby.Sorter.Cell",
+        "Ruby.Sorter.CellProof",
+        "Ruby.Sorter.Correctness",
+        "Ruby.Sorter.Layout",
+        "Ruby.Summary",
+        "Ruby"
+      ]
+    },
+    {
+      "target": "SquareOfSum",
+      "exit": 0,
+      "modules": [
+        "SquareOfSum"
+      ]
+    },
+    {
+      "target": "SquareofSumAristotle",
+      "exit": 0,
+      "modules": [
+        "SquareofSumAristotle"
+      ]
+    },
+    {
+      "target": "BirdMeertens",
+      "exit": 0,
+      "modules": [
+        "BirdMeertens.Kadane",
+        "BirdMeertens.CRC",
+        "BirdMeertens.Adder",
+        "BirdMeertens.Sorters",
+        "BirdMeertens"
+      ]
+    }
+  ],
+  "modules": {
+    "BirdMeertens": {
+      "path": "$ROOT/artifacts/ruby-lean/bird-meertens/BirdMeertens.lean",
+      "bv_decide": false
+    },
+    "BirdMeertens.Adder": {
+      "path": "$ROOT/artifacts/ruby-lean/bird-meertens/BirdMeertens/Adder.lean",
+      "bv_decide": false
+    },
+    "BirdMeertens.CRC": {
+      "path": "$ROOT/artifacts/ruby-lean/bird-meertens/BirdMeertens/CRC.lean",
+      "bv_decide": true
+    },
+    "BirdMeertens.Kadane": {
+      "path": "$ROOT/artifacts/ruby-lean/bird-meertens/BirdMeertens/Kadane.lean",
+      "bv_decide": false
+    },
+    "BirdMeertens.Sorters": {
+      "path": "$ROOT/artifacts/ruby-lean/bird-meertens/BirdMeertens/Sorters.lean",
+      "bv_decide": false
+    },
+    "Ruby": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby.lean",
+      "bv_decide": false
+    },
+    "Ruby.Combinators": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Combinators.lean",
+      "bv_decide": false
+    },
+    "Ruby.Core": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Core.lean",
+      "bv_decide": false
+    },
+    "Ruby.Latency": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Latency.lean",
+      "bv_decide": false
+    },
+    "Ruby.Layout": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Layout.lean",
+      "bv_decide": false
+    },
+    "Ruby.Netlist": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Netlist.lean",
+      "bv_decide": false
+    },
+    "Ruby.NetlistLayout": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/NetlistLayout.lean",
+      "bv_decide": false
+    },
+    "Ruby.NetlistSemantics": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/NetlistSemantics.lean",
+      "bv_decide": false
+    },
+    "Ruby.Shape": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Shape.lean",
+      "bv_decide": false
+    },
+    "Ruby.Sorter.Cell": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Sorter/Cell.lean",
+      "bv_decide": false
+    },
+    "Ruby.Sorter.CellProof": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Sorter/CellProof.lean",
+      "bv_decide": false
+    },
+    "Ruby.Sorter.Correctness": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Sorter/Correctness.lean",
+      "bv_decide": false
+    },
+    "Ruby.Sorter.Layout": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Sorter/Layout.lean",
+      "bv_decide": false
+    },
+    "Ruby.Sorting": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Sorting.lean",
+      "bv_decide": false
+    },
+    "Ruby.Sorting.Derivation": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Sorting/Derivation.lean",
+      "bv_decide": false
+    },
+    "Ruby.Sorting.Laws": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Sorting/Laws.lean",
+      "bv_decide": false
+    },
+    "Ruby.Sorting.Merge": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Sorting/Merge.lean",
+      "bv_decide": false
+    },
+    "Ruby.Sorting.Networks": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Sorting/Networks.lean",
+      "bv_decide": false
+    },
+    "Ruby.Sorting.Periodic": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Sorting/Periodic.lean",
+      "bv_decide": false
+    },
+    "Ruby.Sorting.Refinement": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Sorting/Refinement.lean",
+      "bv_decide": false
+    },
+    "Ruby.Sorting.ZeroOne": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Sorting/ZeroOne.lean",
+      "bv_decide": false
+    },
+    "Ruby.Summary": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Summary.lean",
+      "bv_decide": false
+    },
+    "Ruby.SystemVerilog": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/SystemVerilog.lean",
+      "bv_decide": false
+    },
+    "Ruby.Vec": {
+      "path": "$ROOT/artifacts/ruby-lean/Ruby/Vec.lean",
+      "bv_decide": false
+    },
+    "SquareOfSum": {
+      "path": "$ROOT/artifacts/ruby-lean/SquareOfSum.lean",
+      "bv_decide": false
+    },
+    "SquareofSumAristotle": {
+      "path": "$ROOT/artifacts/ruby-lean/SquareofSumAristotle.lean",
+      "bv_decide": false
+    }
+  }
+}

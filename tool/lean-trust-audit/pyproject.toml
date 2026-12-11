@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lean-trust-audit"
+version = "0.1.0"
+description = "Trust profiles and kernel replay for built Lean 4 Lake projects"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {file = "LICENSE"}
+authors = [{name = "Yasir Mahmud"}]
+dependencies = []
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Software Development :: Quality Assurance"]
+
+[project.urls]
+Homepage = "https://github.com/yasirmahmud/lean-hw-trust"
+Repository = "https://github.com/yasirmahmud/lean-hw-trust"
+Issues = "https://github.com/yasirmahmud/lean-hw-trust/issues"
+
+[project.scripts]
+lean-trust-audit = "lean_trust_audit.cli:main"
+lean-hw-audit = "lean_trust_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["lean_trust_audit*"]
+
+[tool.setuptools.package-data]
+lean_trust_audit = ["resources/*.lean"]

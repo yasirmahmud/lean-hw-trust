@@ -1,0 +1,10 @@
+{"host": "host-b", "rep": 0, "cpu": 7.29, "wall": 28.58, "rss_mb": 2148.6, "exit": 0, "when": "2026-12-07T02:11:50"}
+{"host": "host-b", "rep": 1, "cpu": 7.02, "wall": 24.81, "rss_mb": 2144.8, "exit": 0, "when": "2026-12-07T02:12:15"}
+{"host": "host-a", "rep": 0, "cpu": 4.07, "wall": 43.68, "rss_mb": 2172.4, "exit": 0, "when": "2026-12-07T02:12:33"}
+{"host": "host-b", "rep": 2, "cpu": 6.87, "wall": 23.97, "rss_mb": 2143.6, "exit": 0, "when": "2026-12-07T02:12:39"}
+{"host": "host-b", "rep": 3, "cpu": 8.01, "wall": 20.47, "rss_mb": 2143.7, "exit": 0, "when": "2026-12-07T02:12:59"}
+{"host": "host-a", "rep": 1, "cpu": 3.4, "wall": 30.59, "rss_mb": 2170.3, "exit": 0, "when": "2026-12-07T02:13:04"}
+{"host": "host-b", "rep": 4, "cpu": 11.26, "wall": 28.43, "rss_mb": 2144.7, "exit": 0, "when": "2026-12-07T02:13:28"}
+{"host": "host-a", "rep": 2, "cpu": 3.77, "wall": 30.08, "rss_mb": 2169.4, "exit": 0, "when": "2026-12-07T02:13:34"}
+{"host": "host-a", "rep": 3, "cpu": 3.46, "wall": 29.73, "rss_mb": 2171.3, "exit": 0, "when": "2026-12-07T02:14:04"}
+{"host": "host-a", "rep": 4, "cpu": 3.52, "wall": 31.13, "rss_mb": 2169.1, "exit": 0, "when": "2026-12-07T02:14:35"}

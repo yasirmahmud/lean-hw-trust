@@ -1,0 +1,23 @@
+{
+  "host": "host-a",
+  "os": "Red Hat Enterprise Linux release 8.10 (Ootpa)",
+  "glibc": "glibc 2.28",
+  "architecture": "x86_64",
+  "compiler": "gcc (GCC) 12.2.1 20221121 (Red Hat 12.2.1-7)",
+  "archiver": "GNU ar version 2.30-128.el8_10",
+  "LEAN_CC": "$ROOT/tools/bin/lean-cc-wrap",
+  "wrapper_sha256": "0886e51a5487e5066a239a5d3285a365f8630f920348fad744cf97f6db2c6ccb",
+  "wrapper": "#!/bin/bash\n# Substitute C compiler for Lean toolchains whose bundled clang needs glibc >= 2.29 (host is RHEL 8, glibc 2.28).\n# Uses gcc-toolset-12 and adds the active toolchain's lib dirs (libc++, libc++abi, libuv). Used via LEAN_CC.\nP=\"${LEAN_TOOLCHAIN_PREFIX:-$(\"$HOME/.elan/bin/lean\" --print-prefix 2>/dev/null)}\"\nexec /opt/rh/gcc-toolset-12/root/usr/bin/gcc \"$@\" -L\"$P/lib\" -L\"$P/lib/lean\"\n",
+  "LEAN_AR": "/usr/bin/ar",
+  "SSL_CERT_FILE": "/etc/pki/tls/certs/ca-bundle.crt",
+  "max_aggregate_cores": 12,
+  "initial_scopes": {
+    "max_concurrent": 3,
+    "threads_per_scope": 4
+  },
+  "last_lean_mlir_continuation": {
+    "max_concurrent": 1,
+    "threads": 12,
+    "affinity": "0-11"
+  }
+}

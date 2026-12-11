@@ -1,0 +1,1070 @@
+{
+  "LNSym_sorry": [
+    {
+      "module": "Proofs.AES-GCM.AESGCMEncKernelSym",
+      "theorem": "AESGCMEncKernelProgram.aes_gcm_enc_kernel_program_run_xx",
+      "profile": "C0"
+    },
+    {
+      "module": "Proofs.AES-GCM.GCMGmultV8Sym",
+      "theorem": "GCMGmultV8Program.DPSFP.polynomial_mult_append",
+      "profile": "C0"
+    },
+    {
+      "module": "Proofs.AES-GCM.GCMGmultV8Sym",
+      "theorem": "GCMGmultV8Program.gcm_gmult_v8_program_run_27",
+      "profile": "C0"
+    },
+    {
+      "module": "Proofs.AES-GCM.GCMGmultV8Sym",
+      "theorem": "GCMGmultV8Program.gcm_polyval_mul_eq_polynomial_mult",
+      "profile": "C0"
+    },
+    {
+      "module": "Proofs.Experiments.AddLoop.AddLoop",
+      "theorem": "AddLoop.termination",
+      "profile": "C0"
+    },
+    {
+      "module": "Proofs.Experiments.Memcpy.MemCpyVCG",
+      "theorem": "Memcpy.termination",
+      "profile": "C0"
+    },
+    {
+      "module": "Proofs.Experiments.MemoryAliasing",
+      "theorem": "ExprVisitor.MemOptions.test_fail_if_unchanged",
+      "profile": "C0"
+    },
+    {
+      "module": "Proofs.Experiments.MemoryAliasing",
+      "theorem": "ExprVisitor.MemOptions.test_no_fail_if_unchanged",
+      "profile": "C0"
+    },
+    {
+      "module": "Proofs.Experiments.MemoryAliasing",
+      "theorem": "MemSeparate.separate_7",
+      "profile": "C0"
+    },
+    {
+      "module": "Proofs.Experiments.MemoryAliasing",
+      "theorem": "MemSeparate.separate_8",
+      "profile": "C0"
+    },
+    {
+      "module": "Proofs.Experiments.MemoryAliasing",
+      "theorem": "ReadOverlappingWrite.test_write_zero",
+      "profile": "C0"
+    },
+    {
+      "module": "Proofs.SHA512.SHA512BlockSym",
+      "theorem": "SHA512.sha512_loop_sym",
+      "profile": "C0"
+    },
+    {
+      "module": "Proofs.SHA512.SHA512Loop",
+      "theorem": "SHA512.sha512_block_armv8_loop_2",
+      "profile": "C0"
+    },
+    {
+      "module": "Proofs.SHA512.SHA512Prelude",
+      "theorem": "SHA512.sha512_block_armv8_prelude",
+      "profile": "C0"
+    }
+  ],
+  "sparkle_sorry": [
+    {
+      "module": "IP.BitNet.Spec.FixedPoint",
+      "theorem": "Sparkle.IP.BitNet.Spec.asr_eq_div",
+      "profile": "C0"
+    },
+    {
+      "module": "IP.BitNet.Spec.FixedPoint",
+      "theorem": "Sparkle.IP.BitNet.Spec.mul_width_bound",
+      "profile": "C0"
+    },
+    {
+      "module": "IP.BitNet.Spec.FixedPoint",
+      "theorem": "Sparkle.IP.BitNet.Spec.sext_add_no_overflow",
+      "profile": "C0"
+    },
+    {
+      "module": "IP.BitNet.Spec.FixedPoint",
+      "theorem": "Sparkle.IP.BitNet.Spec.signExtend_preserves_toInt",
+      "profile": "C0"
+    },
+    {
+      "module": "Sparkle.Verification.CounterProps",
+      "theorem": "counter8_en.Verify.auto_assert_0",
+      "profile": "C0"
+    },
+    {
+      "module": "Sparkle.Verification.ISAProps",
+      "theorem": "Sparkle.Verification.ISAProps.branch_opcode",
+      "profile": "C0"
+    },
+    {
+      "module": "Sparkle.Verification.ISAProps",
+      "theorem": "Sparkle.Verification.ISAProps.decode_valid",
+      "profile": "C0"
+    },
+    {
+      "module": "Sparkle.Verification.ISAProps",
+      "theorem": "Sparkle.Verification.ISAProps.encode_decode_id",
+      "profile": "C0"
+    },
+    {
+      "module": "Sparkle.Verification.ISAProps",
+      "theorem": "Sparkle.Verification.ISAProps.encode_preserves_dest",
+      "profile": "C0"
+    },
+    {
+      "module": "Sparkle.Verification.ISAProps",
+      "theorem": "Sparkle.Verification.ISAProps.ldi_format",
+      "profile": "C0"
+    },
+    {
+      "module": "Sparkle.Verification.ISAProps",
+      "theorem": "Sparkle.Verification.ISAProps.opcode_decode_total",
+      "profile": "C0"
+    }
+  ],
+  "lean-mlir_sorry": [
+    {
+      "module": "Blase.SingleWidth.Tests",
+      "theorem": "TestsSingleWidth.sext",
+      "profile": "C0"
+    },
+    {
+      "module": "Blase.SingleWidth.Tests",
+      "theorem": "TestsSingleWidth.test_symbolic_abstraction",
+      "profile": "C0"
+    },
+    {
+      "module": "Blase.SingleWidth.Tests",
+      "theorem": "TestsSingleWidth.zext",
+      "profile": "C0"
+    },
+    {
+      "module": "Blase.WidthGeneralize.Tactic",
+      "theorem": "WidthGeneralize.Tactic.test_bv_generalize",
+      "profile": "C0"
+    },
+    {
+      "module": "Blase.WidthGeneralize.Tactic",
+      "theorem": "WidthGeneralize.Tactic.test_bv_generalize_simple",
+      "profile": "C0"
+    },
+    {
+      "module": "Blase.WidthGeneralize.Tactic",
+      "theorem": "WidthGeneralize.Tactic.test_bv_generalize_spec",
+      "profile": "C0"
+    },
+    {
+      "module": "Blase.WidthGeneralize.Tactic",
+      "theorem": "WidthGeneralize.Tactic.test_no_generalize_1",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.QualitativeExamples",
+      "theorem": "five.generic",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.QualitativeExamples",
+      "theorem": "four.generic",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.QualitativeExamples",
+      "theorem": "one.generic",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.QualitativeExamples",
+      "theorem": "three.generic",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.add_assoc_1",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.add_assoc_2",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.add_assoc_3",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.add_assoc_4",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.add_right_shift",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.commutativity_mult",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.dist_over_add",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.left_shift_add_1",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.left_shift_add_2",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.left_shift_mult",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.merge_left_shift",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.merge_right_shift",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mul_one",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mul_two",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mult_assoc_1",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mult_assoc_2",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mult_assoc_3",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mult_assoc_4",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mult_sum_same",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.one_to_two_mult",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.sub_to_neg",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.sum_same",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan",
+      "theorem": "HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_add_eq_not_sub",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan",
+      "theorem": "HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_add_one_eq_not_sub_one",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan",
+      "theorem": "HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_and_eq_not_or_not",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan",
+      "theorem": "HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_neg_eq_sub_one",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan",
+      "theorem": "HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_or_eq_not_and_not",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan",
+      "theorem": "HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_sub_eq_not_add",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan",
+      "theorem": "HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_sub_one_eq_not_add_one",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan",
+      "theorem": "HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_xor_eq_not_xor",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan",
+      "theorem": "HackersDelight.Ch2Basics.DeMorgansLawsExtended.q_not_xor",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.add_eq_mul_or_neg_xor",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.add_eq_or_add_and",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.add_eq_sub_not_sub_one",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.add_eq_xor_add_mul_and",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.and_eq_not_or_sub_not",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.and_not_eq_or_sub",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.and_not_eq_sub_add",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.neg_eq_neg_not_one",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.neg_eq_not_add_one",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.neg_not_eq_add_one",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.not_eq_neg_sub_one",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.not_neg_eq_sub_one",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.not_sub_eq_not_add",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.not_sub_eq_sub_sub_one",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.not_xor_eq_and_add_not_or",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.not_xor_eq_and_sub_or_sub_one",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.or_eq_and_not_add",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.sub_eq_add_not_add_one",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.sub_eq_and_not_sub_not_and",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.sub_eq_mul_and_not_sub_xor",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.sub_eq_xor_sub_mul_not_and",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+      "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.xor_eq_or_sub_and",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.LeanMlirCommon.SimplyTyped.Substitution",
+      "theorem": "MLIR.SimplyTyped.Expr.WellTyped_of_substitute",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.Tensor1D.Tensor1D",
+      "theorem": "Tensor1D.Tensor1d.extract_fill",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.Tensor1D.Tensor1D",
+      "theorem": "Tensor1D.Tensor1d.extract_map",
+      "profile": "C0"
+    },
+    {
+      "module": "SSA.Projects.Tensor1D.Tensor1D",
+      "theorem": "Tensor1D.extractslice_insertslice",
+      "profile": "C0"
+    }
+  ],
+  "graphiti_sorry": [
+    {
+      "module": "Graphiti.Core.Graph.Environment",
+      "theorem": "Graphiti.FinEnv.exists_fresh",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Core.Graph.Environment",
+      "theorem": "Graphiti.FinEnv.select_fresh'_spec",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Core.Graph.Environment",
+      "theorem": "Graphiti.FinEnv.select_fresh_spec",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Core.Graph.ExprLowLemmas",
+      "theorem": "Graphiti.ExprLow.build_module_connect_foldr",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Core.Graph.ExprLowLemmas",
+      "theorem": "Graphiti.ExprLow.well_typed_well_typed'",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Core.Graph.ModuleLemmas",
+      "theorem": "Graphiti.Module.foldr_acc_plist_2",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.DeadlockRefinement",
+      "theorem": "Graphiti.refines_\u03d52",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.ConfluentModule",
+      "theorem": "Graphiti.strong_is_global",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.flushed_idempotent",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.flushesTo_implies_flushable",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.instDeterministicFlushedOfDeterministicInputsOfDeterministicOutputsOfGloballyConfluent",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.instDeterministicInputsFlushedOfGloballyConfluent",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.instDeterministicOfFlushed",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.instWeakSimulationRelation\u03c6\u2081",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.nonflushed_refines_flushed",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.find?_join1_data",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.find?_join1_data2",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.find?_join2_data",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.find?_join2_data2",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.find?_pure_data2",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.f\u2086",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.instQuasiConfluentStringLhsModuleTypeLhsModule",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.refines\u2080''",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.refines\u2084",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Flushability.ModuleRefinement",
+      "theorem": "Graphiti.refines\u2081",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_computational_equiv",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_input_star_maps",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_input_transitive",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_liveness2",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_liveness_simp",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_reachable_states",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_reachness_empty",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_reachness_empty_2",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_steps_holds",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_steps_holds_",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "input_output_single_tpe",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Liveness.StateTransitionLiveness",
+      "theorem": "Graphiti.star_eq_star_rev",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.CorrectNocProof",
+      "theorem": "Graphiti.Projects.Noc.correct",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.CorrectNocProof",
+      "theorem": "Graphiti.Projects.Noc.refines_initial",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.CorrectNocProof",
+      "theorem": "Graphiti.Projects.Noc.refines_\u03c6",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Lemmas",
+      "theorem": "Graphiti.Projects.Noc.conns_getConnDir_out",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Lemmas",
+      "theorem": "Graphiti.Projects.Noc.conns_isConn_inp",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Lemmas",
+      "theorem": "Graphiti.Projects.Noc.conns_isConn_out",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Spec",
+      "theorem": "Graphiti.Projects.Noc.instMatchInterfaceNatNamedSpec_bagTSpec_mqueueTSpec_bagSpec_mqueue",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Spec",
+      "theorem": "Graphiti.Projects.Noc.instMatchInterfaceNatNamedSpec_bagTStateSpec_bagBuild_module",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Spec",
+      "theorem": "Graphiti.Projects.Noc.instMatchInterfaceNatNamedSpec_mqueueTSpec_bagTSpec_mqueueSpec_bag",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Spec",
+      "theorem": "Graphiti.Projects.Noc.instMatchInterfaceNatNamedSpec_mqueueTStateSpec_mqueueBuild_module",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Spec",
+      "theorem": "Graphiti.Projects.Noc.instMatchInterfaceNatStateNamedSpec_bagTBuild_moduleSpec_bag",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Spec",
+      "theorem": "Graphiti.Projects.Noc.instMatchInterfaceNatStateNamedSpec_mqueueTBuild_moduleSpec_mqueue",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Topology.Torus",
+      "theorem": "Graphiti.Projects.Noc.DirectedTorus.neigh_inp_uniform",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Topology.Torus",
+      "theorem": "Graphiti.Projects.Noc.DirectedTorus.neigh_ok",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Topology.Torus",
+      "theorem": "Graphiti.Projects.Noc.DirectedTorus.neigh_out_uniform",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.RelIO.liftFinf_get",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.RelIO.liftFinf_in",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.RelIO.mapVal",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.RelInt.liftFinf_in",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.RelInt.liftFinf_in'",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.Vector.mapIdx_eq_map",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.add_mul",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.fin_range_get",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.idx_in_vec",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_Perm_eraseIdx",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_Perm_insertIdx",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_insertIdx_length",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_mem_concat_either'",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_mem_eraseIdx",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_perm_in",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_set_eraseIdx",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_set_flatten",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_set_sum",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.perm_eraseIdx",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_in_if_idx",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_point_eq",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_concat_in",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_concat_perm",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_cons_in",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_cons_perm",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_cons_remove_in",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_map",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_reconstruct",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_toList",
+      "profile": "C0"
+    }
+  ],
+  "Test.Rover.AxBoundedModelCheck": [
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.add_assoc_1'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.add_assoc_2'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.add_assoc_3'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.add_assoc_4'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.commutativity_mult'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.dist_over_add'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mul_one'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mul_two'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mult_assoc_1'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mult_assoc_2'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mult_assoc_3'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mult_assoc_4'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.mult_same_same'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.one_to_two_mult'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.sub_to_neg'",
+      "profile": "C0"
+    },
+    {
+      "module": "BlaseTest.Rover",
+      "theorem": "Test.Rover.sum_same'",
+      "profile": "C0"
+    }
+  ],
+  "hashMap_missing": [
+    {
+      "module": "Blase.SingleWidth.Tests",
+      "theorem": "TestsSingleWidth.check_axioms_presburger",
+      "profile": "C0"
+    }
+  ],
+  "WidthGeneralize.Tactic.specializeAxiom": [
+    {
+      "module": "Blase.WidthGeneralize.Tactic",
+      "theorem": "WidthGeneralize.Tactic.test_bv_generalize_simple_spec",
+      "profile": "C0"
+    }
+  ],
+  "Graphiti.ExprLow.AssocList.bijectivePortRenaming_inverse": [
+    {
+      "module": "Graphiti.Core.Graph.ExprLowLemmas",
+      "theorem": "Graphiti.ExprLow.build_module_interface'_unique",
+      "profile": "C0"
+    },
+    {
+      "module": "Graphiti.Core.Graph.ExprLowLemmas",
+      "theorem": "Graphiti.ExprLow.build_module_interface_build_module_interface'",
+      "profile": "C0"
+    }
+  ],
+  "sorry_emitting_macro": {
+    "axiom_types": {},
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "category": "sorry",
+    "class": "sorry",
+    "custom": [],
+    "kind": "documented",
+    "module": "Sparkle.Verification.CounterProps",
+    "native_overrides": [],
+    "native_unresolved": false,
+    "profile": "C0",
+    "project": "sparkle",
+    "scope": "sparkle",
+    "theorem": "counter8_en.Verify.auto_assert_0",
+    "uninterpreted_constants": [],
+    "unproved_axioms": [],
+    "unproved_overrides": []
+  },
+  "sail": {
+    "axiom_declarations": 75,
+    "theorem": {
+      "axiom_types": {},
+      "axioms": [],
+      "category": "kernel",
+      "class": "kernel",
+      "custom": [],
+      "kind": "documented",
+      "module": "LeanRV64D.Defs",
+      "native_overrides": [],
+      "native_unresolved": false,
+      "profile": "C3",
+      "theorem": "LeanRV64D.Register.ofNat_ctorIdx",
+      "uninterpreted_constants": [],
+      "unproved_axioms": [],
+      "unproved_overrides": []
+    }
+  },
+  "legacy_native_override": {
+    "axiom_types": {},
+    "axioms": [
+      "Classical.choice",
+      "Lean.ofReduceBool",
+      "Lean.trustCompiler",
+      "MARK.impl.Com.rec'",
+      "Quot.sound",
+      "propext"
+    ],
+    "category": "native_decide",
+    "class": "native_decide",
+    "custom": [],
+    "kind": "documented",
+    "module": "SSA.Projects.PaperExamples.PaperExamples",
+    "native_overrides": [
+      "Com.rec'"
+    ],
+    "native_unresolved": false,
+    "profile": "C1",
+    "project": "lean-mlir",
+    "scope": "lean-mlir",
+    "theorem": "ToyRegion.P2.rewriteDidSomething",
+    "uninterpreted_constants": [],
+    "unproved_axioms": [],
+    "unproved_overrides": [
+      "Com.rec'"
+    ]
+  },
+  "legacy_bv_decide": {
+    "count": 34,
+    "profiles": {
+      "C2": 34
+    }
+  },
+  "ci": {
+    "exit_code": 1,
+    "require_replay": false,
+    "rejected": "counter8_en.Verify.auto_assert_0"
+  }
+}

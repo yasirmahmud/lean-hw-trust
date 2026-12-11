@@ -1,0 +1,110 @@
+{
+ "LeanHardware": {
+  "kernel": 3339,
+  "bv_decide": 85,
+  "native_decide": 1208,
+  "custom_axiom": 0,
+  "kernel_skipped": 0,
+  "sorry": 0,
+  "theorems": 4632
+ },
+ "LNSym": {
+  "kernel": 2696,
+  "bv_decide": 196,
+  "native_decide": 1,
+  "custom_axiom": 0,
+  "kernel_skipped": 0,
+  "sorry": 14,
+  "theorems": 2907
+ },
+ "Sparkle": {
+  "kernel": 2081,
+  "bv_decide": 104,
+  "native_decide": 92,
+  "custom_axiom": 0,
+  "kernel_skipped": 0,
+  "sorry": 11,
+  "theorems": 2288
+ },
+ "Graphiti": {
+  "kernel": 1041,
+  "bv_decide": 0,
+  "native_decide": 0,
+  "custom_axiom": 2,
+  "kernel_skipped": 0,
+  "sorry": 81,
+  "theorems": 1124
+ },
+ "HDLean": {
+  "kernel": 880,
+  "bv_decide": 0,
+  "native_decide": 0,
+  "custom_axiom": 0,
+  "kernel_skipped": 0,
+  "sorry": 0,
+  "theorems": 880
+ },
+ "Lean-MLIR": {
+  "kernel": 641,
+  "bv_decide": 34,
+  "native_decide": 1,
+  "custom_axiom": 18,
+  "kernel_skipped": 0,
+  "sorry": 68,
+  "theorems": 762
+ },
+ "ruby-lean": {
+  "kernel": 583,
+  "bv_decide": 2,
+  "native_decide": 0,
+  "custom_axiom": 0,
+  "kernel_skipped": 0,
+  "sorry": 0,
+  "theorems": 585
+ },
+ "Wavelet": {
+  "kernel": 564,
+  "bv_decide": 0,
+  "native_decide": 0,
+  "custom_axiom": 0,
+  "kernel_skipped": 0,
+  "sorry": 0,
+  "theorems": 564
+ },
+ "LambdaHDL": {
+  "kernel": 304,
+  "bv_decide": 0,
+  "native_decide": 0,
+  "custom_axiom": 0,
+  "kernel_skipped": 0,
+  "sorry": 0,
+  "theorems": 304
+ },
+ "PacSat (K--S)": {
+  "kernel": 227,
+  "bv_decide": 0,
+  "native_decide": 1,
+  "custom_axiom": 0,
+  "kernel_skipped": 0,
+  "sorry": 0,
+  "theorems": 228
+ },
+ "systolic-abft": {
+  "kernel": 19,
+  "bv_decide": 0,
+  "native_decide": 0,
+  "custom_axiom": 0,
+  "kernel_skipped": 0,
+  "sorry": 0,
+  "theorems": 19
+ },
+ "sail-riscv-lean": {
+  "kernel": 1,
+  "bv_decide": 0,
+  "native_decide": 0,
+  "custom_axiom": 0,
+  "kernel_skipped": 0,
+  "sorry": 0,
+  "theorems": 1
+ }
+}

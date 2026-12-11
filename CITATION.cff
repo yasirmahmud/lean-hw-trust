@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "How Much Can You Trust a Lean 4 Hardware Proof? Trust Boundaries, Ecosystem Audit, and Certificate-Checking Costs"
+message: "If you use lean-trust-audit, the Lean 4 hardware works registry, or the audit/cost datasets from this repository, please cite this work."
+type: software
+authors:
+  - family-names: Mahmud
+    given-names: Yasir
+repository-code: "https://github.com/yasirmahmud/lean-hw-trust"
+url: "https://github.com/yasirmahmud/lean-hw-trust"
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-12-11"
+keywords:
+  - Lean 4
+  - hardware verification
+  - trusted computing base
+  - proof auditing
+  - proof certificates
+  - interactive theorem proving

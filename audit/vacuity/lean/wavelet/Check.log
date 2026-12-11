@@ -1,0 +1,18 @@
+@Compile.sim_compile_fn : ∀ {Op : Type u_1} {V : Type u_2} {χ : Type u_3} {m n : ℕ} [inst : Arity Op]
+  [inst_1 : InterpConsts V] [inst_2 : DecidableEq χ] [inst_3 : NeZero m] [inst_4 : NeZero n] (fn : Fn Op χ V m n),
+  fn.AffineVar → fn.semantics ≲ᵣ (Compile.compileFn fn).semantics
+Compile.sim_compile_fn
+  identityFn : identityFn.AffineVar → identityFn.semantics ≲ᵣ (Compile.compileFn identityFn).semantics
+@compile_forward_sim : ∀ {Op T : Type u_1} {χ : Type u_2} {V : Type u_3} {k : ℕ} [inst : Arity Op]
+  [inst_1 : NeZeroArity Op] [inst_2 : Determinacy.PCM T] [Determinacy.PCM.Lawful T] [inst_4 : DecidableEq χ]
+  [inst_5 : InterpConsts V] {sigs : Sigs k} {opSpec : Determinacy.OpSpec Op V T} {progSpec : ProgSpec V T sigs}
+  (prog : ProgWithSpec opSpec progSpec χ),
+  Prog.AffineVar prog →
+    Prog.AffineInrOp prog →
+      ∀ (i : Fin k),
+        Semantics.guard (opSpec.Guard (progSpec i)) (Prog.semantics prog i) ≲ᵣ
+          Semantics.guard (opSpec.TrivGuard (progSpec i)) (Compile.compileProg prog i).semantics
+def Wavelet.Semantics.Lts.SimilaritySt.{u_1, u_2, u_3} : {C₁ : Type u_1} →
+  {C₂ : Type u_2} → {E : Type u_3} → (C₁ → C₂ → Prop) → Lts C₁ E → Lts C₂ E → C₁ → C₂ → Prop :=
+fun {C₁} {C₂} {E} R lts₁ lts₂ c₁ c₂ =>
+  ∃ Sim, lts₁.Simulation lts₂ Sim c₁ c₂ ∧ ∀ (c₁ : C₁) (c₂ : C₂), Sim c₁ c₂ → R c₁ c₂

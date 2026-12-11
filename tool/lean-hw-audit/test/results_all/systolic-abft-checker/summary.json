@@ -1,0 +1,86 @@
+{
+  "batches": [
+    {
+      "crosschecks": 2,
+      "mismatches": 0,
+      "modules": [
+        "AbftChecker"
+      ],
+      "stem": "closure-batch-0"
+    }
+  ],
+  "counts": {
+    "bv_decide": 0,
+    "custom_axiom": 0,
+    "kernel": 19,
+    "kernel_skipped": 0,
+    "native_decide": 0,
+    "sorry": 0
+  },
+  "counts_by_kind": {
+    "documented": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 19,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "supplemental": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "counts_by_module": {
+    "AbftChecker": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 19,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "crosschecks": {
+    "count": 2,
+    "mismatches": 0
+  },
+  "custom_axioms": {},
+  "documented_modules": [
+    "AbftChecker"
+  ],
+  "exit_code": 0,
+  "generated_excluded": 8,
+  "import_conflict_splits": [],
+  "kernel_skipped": [],
+  "missing_sources": [],
+  "modules": [
+    "AbftChecker"
+  ],
+  "native_impl_findings": [],
+  "project": "$ROOT/artifacts/systolic-abft-checker/lean",
+  "runtime_seconds": 25.127,
+  "sorry_theorems": [],
+  "source_scan": {
+    "counts": {
+      "admit": 0,
+      "axiom_decl": 0,
+      "bv_decide": 0,
+      "debug_skipKernelTC": 0,
+      "decide_native": 0,
+      "extern_attr": 0,
+      "implemented_by": 0,
+      "maxHeartbeats_0": 0,
+      "native_decide": 0,
+      "ofReduceBool": 0,
+      "sorry": 0,
+      "unsafe_decl": 0
+    },
+    "files": [],
+    "lean_files": 1
+  }
+}

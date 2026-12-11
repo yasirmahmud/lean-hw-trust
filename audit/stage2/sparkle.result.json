@@ -1,0 +1,262 @@
+{
+  "name": "sparkle",
+  "scope": "artifacts/sparkle",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "Sparkle.Verification.ISAProps",
+        "Sparkle.Verification.CDCProps",
+        "Sparkle.Verification.CounterProps",
+        "SparkleProof"
+      ],
+      "exit": 0,
+      "wall_time_s": 205.217
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.ALUProps"
+      ],
+      "exit": 1,
+      "wall_time_s": 14.448
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.ArbiterProps"
+      ],
+      "exit": 0,
+      "wall_time_s": 14.696
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.Basic"
+      ],
+      "exit": 0,
+      "wall_time_s": 8.64
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.CDCProps"
+      ],
+      "exit": 0,
+      "wall_time_s": 8.636
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.CSRProps"
+      ],
+      "exit": 1,
+      "wall_time_s": 414.803
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.CoSim"
+      ],
+      "exit": 0,
+      "wall_time_s": 21.357
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.Cost"
+      ],
+      "exit": 0,
+      "wall_time_s": 25.464
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.CostCmd"
+      ],
+      "exit": 0,
+      "wall_time_s": 41.962
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.CostTargets"
+      ],
+      "exit": 0,
+      "wall_time_s": 10.088
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.CounterProps"
+      ],
+      "exit": 0,
+      "wall_time_s": 11.391
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.Divider.BitProof"
+      ],
+      "exit": 0,
+      "wall_time_s": 18.009
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.Divider.Bridge"
+      ],
+      "exit": 1,
+      "wall_time_s": 13.9
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.Divider.Correct"
+      ],
+      "exit": 0,
+      "wall_time_s": 39.408
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.Divider.Math"
+      ],
+      "exit": 0,
+      "wall_time_s": 9.787
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.Divider.States33"
+      ],
+      "exit": 1,
+      "wall_time_s": 138.393
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.Equivalence"
+      ],
+      "exit": 0,
+      "wall_time_s": 9.783
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.FixedPointProps"
+      ],
+      "exit": 0,
+      "wall_time_s": 11.34
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.ISAProps"
+      ],
+      "exit": 0,
+      "wall_time_s": 11.638
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.LoopProps"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.934
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.MulProps"
+      ],
+      "exit": 0,
+      "wall_time_s": 8.436
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.PipelineProps"
+      ],
+      "exit": 0,
+      "wall_time_s": 14.599
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.RV32Props"
+      ],
+      "exit": 0,
+      "wall_time_s": 17.897
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.SignalDSLProps"
+      ],
+      "exit": 0,
+      "wall_time_s": 26.33
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.Temporal"
+      ],
+      "exit": 0,
+      "wall_time_s": 10.082
+    }
+  ],
+  "wall_time_s": 1114.361,
+  "complete": true,
+  "log_path": "audit/stage2/sparkle.log"
+}

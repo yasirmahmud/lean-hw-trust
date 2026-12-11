@@ -1,0 +1,5 @@
+design,width,kind,ands,amulet_verify,verify_status,certify_lean,lean_file_mb,lean_check,lean_base,host,lean_check_net,lean_status,lean_rss_mb,substituted,sub_lrat,sub_cake,pac_certify,pacheck2,pacheck_status,pac_mb,ext_total,lean_total,ext_over_raw,lean_over_raw,lean_over_ext,lean_axioms
+4:array,4,array,109,0.03,ok,0.08,0.43,12.37,7.29,host-b,5.08,ok,2471.4,True,0.0,0.0,0.06,0.09,ok,0.44,0.15,12.45,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"
+4:booth,4,booth,161,,fail,,,,7.29,host-b,,-,,False,,,,,-,,,,,,,
+6:array,6,array,293,0.0,ok,0.0,0.05,9.46,7.29,host-b,2.17,ok,2474.0,True,0.0,0.0,0.0,0.0,ok,0.04,0.0,9.46,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"
+8:array,8,array,573,0.02,ok,0.04,0.29,8.82,7.29,host-b,1.53,ok,2515.3,True,0.0,0.0,0.03,0.03,ok,0.26,0.06,8.86,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"

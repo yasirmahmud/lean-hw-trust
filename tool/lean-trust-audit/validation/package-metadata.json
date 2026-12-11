@@ -1,0 +1,11 @@
+{
+  "name": "lean-trust-audit",
+  "version": "0.1.0",
+  "requires_python": ">=3.8",
+  "author": "Yasir Mahmud",
+  "runtime_dependencies": [],
+  "console_scripts": {
+    "lean-hw-audit": "lean_trust_audit.cli:main",
+    "lean-trust-audit": "lean_trust_audit.cli:main"
+  }
+}

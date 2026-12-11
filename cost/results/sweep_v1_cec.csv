@@ -1,0 +1,4 @@
+design,ands_a,ands_b,cnf_clauses,proof_mb,abc,abc_status,cadical,cadical_status,kissat,kissat_status,cadical_lrat,lrat_status,cake_lpr,cake_status,lrat_check,lean_check,lean_base,lean_check_net,lean_status,lean_rss_mb,cake_rss_mb,ext_total,lean_total,ext_over_raw,lean_over_raw,lean_over_ext,lean_over_abc,lean_axioms,width
+4:cec,109,161,828,0.19,0.08,ok,0.01,ok,0.02,ok,0.02,ok,0.02,ok,0.02,7.44,7.29,0.15,ok,2172.6,17.7,0.04,7.46,,,,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",4
+6:cec,293,358,1979,5.45,1.74,ok,0.45,ok,0.59,ok,0.56,ok,0.5,ok,0.24,7.75,7.29,0.46,ok,2198.6,209.6,1.06,8.31,,,7.84,4.78,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",6
+8:cec,573,585,3508,124.37,22.62,ok,8.04,ok,6.61,ok,8.46,ok,7.66,ok,3.59,16.2,7.29,8.91,ok,2899.7,3819.1,16.12,24.66,2.0,3.07,1.53,1.09,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",8

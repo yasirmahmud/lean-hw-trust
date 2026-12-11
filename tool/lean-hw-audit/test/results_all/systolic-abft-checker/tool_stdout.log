@@ -1,0 +1,2 @@
+Auditing 1 modules in $ROOT/artifacts/systolic-abft-checker/lean (one Lean process at a time)
+{"counts": {"kernel": 19, "bv_decide": 0, "native_decide": 0, "custom_axiom": 0, "kernel_skipped": 0, "sorry": 0}, "runtime_seconds": 25.127, "exit_code": 0}

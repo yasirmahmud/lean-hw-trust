@@ -1,0 +1,947 @@
+LambdaHDL.Backend.SMT2.MemoryProbe.mk.sizeOf_spec	LambdaHDL.Backend.SMT2	documented	
+LambdaHDL.Backend.SMT2.MemoryProbe.mk.inj	LambdaHDL.Backend.SMT2	documented	
+LambdaHDL.Backend.SMT2.MemoryProbe.mk.injEq	LambdaHDL.Backend.SMT2	documented	propext
+LambdaHDL.Backend.XDC.TimingConfig.mk.injEq	LambdaHDL.Backend.XDC	documented	propext
+LambdaHDL.Backend.XDC.CDCStyle.maxDelay.sizeOf_spec	LambdaHDL.Backend.XDC	documented	
+LambdaHDL.Backend.XDC.SyncCapture.mk.sizeOf_spec	LambdaHDL.Backend.XDC	documented	
+LambdaHDL.Backend.XDC.SyncCapture.mk.inj	LambdaHDL.Backend.XDC	documented	
+LambdaHDL.Backend.XDC.TimingConfig.mk.inj	LambdaHDL.Backend.XDC	documented	
+LambdaHDL.Backend.XDC.CDCStyle.ofNat_ctorIdx	LambdaHDL.Backend.XDC	documented	
+LambdaHDL.Backend.XDC.CDCStyle.asyncGroups.sizeOf_spec	LambdaHDL.Backend.XDC	documented	
+LambdaHDL.Backend.XDC.TimingConfig.mk.sizeOf_spec	LambdaHDL.Backend.XDC	documented	
+LambdaHDL.Backend.XDC.SyncCapture.mk.injEq	LambdaHDL.Backend.XDC	documented	propext
+LambdaHDL.AutoPipeline.substRefs.eq_27	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_26	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_17	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_25	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_6	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_19	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_12	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_5	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_28	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_21	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_13	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_5	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_7	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_20	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_15	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_4	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_4	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_15	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_3	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_25	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_3	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_2	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_20	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_6	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_27	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_12	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_8	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_23	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_18	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_26	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_18	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_def	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_1	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_11	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_14	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_19	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_2	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_10	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_14	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_13	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_28	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.stageOf_mono	LambdaHDL.Core.AutoPipeline	documented	propext
+LambdaHDL.AutoPipeline.substRefs_eval	LambdaHDL.Core.AutoPipeline	documented	propext,Quot.sound
+LambdaHDL.HExpr.freeRefs.eq_7	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_16	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_9	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_16	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_11	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_24	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_23	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_21	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_9	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_22	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_24	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_8	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_10	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_1	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_22	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.HExpr.freeRefs.eq_def	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoPipeline.substRefs.eq_17	LambdaHDL.Core.AutoPipeline	documented	
+LambdaHDL.AutoSchedule.stepRule_commute_of_disjoint_writes	LambdaHDL.Core.AutoSchedule	documented	propext,Quot.sound
+LambdaHDL.AutoSchedule.regUpdate_commute_of_ne	LambdaHDL.Core.AutoSchedule	documented	propext,Quot.sound
+LambdaHDL.AutoSchedule.autoSchedule_reverse_sound	LambdaHDL.Core.AutoSchedule	documented	propext,Quot.sound
+LambdaHDL.AutoSchedule.foldl_perm_of_pairwise_commute	LambdaHDL.Core.AutoSchedule	documented	propext
+LambdaHDL.Schedule.ruleWriteRegs.eq_1	LambdaHDL.Core.AutoSchedule	documented	
+LambdaHDL.HRule.targets.eq_1	LambdaHDL.Core.AutoSchedule	documented	
+LambdaHDL.AutoSchedule.autoSchedule_pair_commutes	LambdaHDL.Core.AutoSchedule	documented	propext,Quot.sound
+LambdaHDL.AutoSchedule.autoSchedule_conflict_mutex	LambdaHDL.Core.AutoSchedule	documented	propext,Quot.sound
+LambdaHDL.Schedule.intersects.eq_1	LambdaHDL.Core.AutoSchedule	documented	
+LambdaHDL.Schedule.classifyPair.eq_1	LambdaHDL.Core.AutoSchedule	documented	
+LambdaHDL.AutoSchedule.stepModule_autoSchedule_perm_eq	LambdaHDL.Core.AutoSchedule	documented	propext,Quot.sound
+LambdaHDL.RegUpdate.targetName.eq_2	LambdaHDL.Core.AutoSchedule	documented	
+LambdaHDL.AutoSchedule.autoSchedule_pairwise_commute	LambdaHDL.Core.AutoSchedule	documented	propext,Quot.sound
+LambdaHDL.AutoSchedule.autoSchedule_perm_sound	LambdaHDL.Core.AutoSchedule	documented	propext,Quot.sound
+LambdaHDL.RegUpdate.targetName.eq_1	LambdaHDL.Core.AutoSchedule	documented	
+LambdaHDL.AutoSchedule.suppressConflicts_mutex	LambdaHDL.Core.AutoSchedule	documented	propext,Quot.sound
+LambdaHDL.Builder.portListHas.eq_def	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.HType.eqb.eq_4	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.RVOut.mk.inj	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Builder.outListHas.eq_1	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.RVIn.mk.inj	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Builder.TypedSubMod.mk.inj	LambdaHDL.Core.Builder	documented	
+LambdaHDL.HType.eqb.eq_1	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.outListHas.eq_def	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.BuildState.mk.sizeOf_spec	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Builder.portListHas.eq_1	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.VecRegRef.mk.injEq	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.portListHas_sound	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.MemRef.mk.inj	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Builder.Sig.mk.inj	LambdaHDL.Core.Builder	documented	
+LambdaHDL.HModule.hasInputB_sound	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.HType.eqb.eq_3	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.TypedSubMod.mk.injEq	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.outListHas.eq_2	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.MemRef.mk.sizeOf_spec	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Builder.RegRef.mk.injEq	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.BuildState.mk.injEq	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.Sig.mk.injEq	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.SubModHandle.mk.sizeOf_spec	LambdaHDL.Core.Builder	documented	
+LambdaHDL.HType.eqb_iff	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.TypedSubMod.mk.sizeOf_spec	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Builder.SubModHandle.mk.inj	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Builder.MemRef.mk.injEq	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.RVOut.mk.sizeOf_spec	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Builder.RegRef.mk.inj	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Builder.RVIn.mk.sizeOf_spec	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Builder.portListHas.eq_2	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.RVIn.mk.injEq	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.VecRegRef.mk.sizeOf_spec	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Builder.outListHas_sound	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.RVOut.mk.injEq	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.HModule.hasOutputB_sound	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.SubModHandle.mk.injEq	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.BuildState.mk.inj	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Builder.VecRegRef.mk.inj	LambdaHDL.Core.Builder	documented	
+LambdaHDL.HType.eqb.eq_def	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.HType.eqb.eq_2	LambdaHDL.Core.Builder	documented	propext
+LambdaHDL.Builder.Sig.mk.sizeOf_spec	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Builder.RegRef.mk.sizeOf_spec	LambdaHDL.Core.Builder	documented	
+LambdaHDL.Bundle.BundleField.flip.eq_1	LambdaHDL.Core.Bundle	documented	
+LambdaHDL.Bundle.PortDir.flip_flip	LambdaHDL.Core.Bundle	documented	
+LambdaHDL.Bundle.BundleSpec.mk.sizeOf_spec	LambdaHDL.Core.Bundle	documented	
+LambdaHDL.Bundle.BundleField.mk.sizeOf_spec	LambdaHDL.Core.Bundle	documented	
+LambdaHDL.Bundle.BundleField.mk.inj	LambdaHDL.Core.Bundle	documented	
+LambdaHDL.Bundle.BundleSpec.mk.inj	LambdaHDL.Core.Bundle	documented	
+LambdaHDL.Bundle.PortDir.rev.sizeOf_spec	LambdaHDL.Core.Bundle	documented	
+LambdaHDL.Bundle.BundleSpec.flip_flip	LambdaHDL.Core.Bundle	documented	propext
+LambdaHDL.Bundle.BundleSpec.flip.eq_1	LambdaHDL.Core.Bundle	documented	
+LambdaHDL.Bundle.PortDir.fwd.sizeOf_spec	LambdaHDL.Core.Bundle	documented	
+LambdaHDL.Bundle.BundleSpec.mk.injEq	LambdaHDL.Core.Bundle	documented	propext
+LambdaHDL.Bundle.BundleField.mk.injEq	LambdaHDL.Core.Bundle	documented	propext
+LambdaHDL.Bundle.PortDir.ofNat_ctorIdx	LambdaHDL.Core.Bundle	documented	
+LambdaHDL.Bundle.BundleField.flip_flip	LambdaHDL.Core.Bundle	documented	propext
+LambdaHDL.Check.subOutputDepsWith_eq	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound
+LambdaHDL.Check.combOutputSupport.eq_1	LambdaHDL.Core.CheckSupport	documented	propext
+LambdaHDL.Check.peelWith.eq_2	LambdaHDL.Core.CheckSupport	documented	propext
+LambdaHDL.Check.refDeps_rel	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.assocGet?.eq_def	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.peelWith_eq	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound
+LambdaHDL.Check.supportCore_eq	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound
+LambdaHDL.Check.supRounds.eq_def	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.assocInsert.eq_2	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.combOutputSupportFast.eq_1	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound
+LambdaHDL.Check.combOutputSupportWith_eq	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound
+LambdaHDL.Check.peelWith.eq_1	LambdaHDL.Core.CheckSupport	documented	propext
+LambdaHDL.Check.combOutputSupportWith.eq_2	LambdaHDL.Core.CheckSupport	documented	propext
+LambdaHDL.Check.wireAcyclicWith_eq	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound
+LambdaHDL.Check.subOutputDepsFast.eq_1	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound
+LambdaHDL.Check.MapImpl.mk.injEq	LambdaHDL.Core.CheckSupport	documented	propext
+LambdaHDL.Check.supRounds.eq_2	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.peelAll_eq	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound
+LambdaHDL.Check.hashImpl_lawful	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Check.nodeStep_rel	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.subOutputDepsWith.eq_1	LambdaHDL.Core.CheckSupport	documented	propext
+LambdaHDL.Check.subOutputDepsWith.eq_2	LambdaHDL.Core.CheckSupport	documented	propext
+LambdaHDL.Check.MapImpl.Lawful.get?_empty	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.combOutputSupportWith.eq_1	LambdaHDL.Core.CheckSupport	documented	propext
+LambdaHDL.Check.assocInsert.eq_1	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.cachePorts_eq	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound
+LambdaHDL.Check.setOf_rel	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.MRel.insert	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.assocGet?.eq_2	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.MapImpl.mk.inj	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.wireAcyclicFast.eq_1	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound
+LambdaHDL.Check.wireAcyclic_eq_fast	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Check.MapImpl.Lawful.get?_insert	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.supRounds_rel	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.wireAcyclic.eq_1	LambdaHDL.Core.CheckSupport	documented	propext
+LambdaHDL.Check.subOutputDeps_eq_fast	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Check.osAdd_rel	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.cacheAdd_rel	LambdaHDL.Core.CheckSupport	documented	propext
+LambdaHDL.Check.subOutputDeps.eq_1	LambdaHDL.Core.CheckSupport	documented	propext
+LambdaHDL.Check.peelWith.eq_def	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound
+LambdaHDL.Check.combOutputSupport_eq_fast	LambdaHDL.Core.CheckSupport	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Check.assocGet?_assocInsert	LambdaHDL.Core.CheckSupport	documented	propext,Classical.choice,Quot.sound
+LambdaHDL.Check.foldl_rel	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.MapImpl.mk.sizeOf_spec	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.assocInsert.eq_def	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.cache_rel	LambdaHDL.Core.CheckSupport	documented	propext
+LambdaHDL.Check.supRounds.eq_1	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.combOutputSupportWith.eq_def	LambdaHDL.Core.CheckSupport	documented	propext
+LambdaHDL.Check.assocGet?.eq_1	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.Check.assocImpl_lawful	LambdaHDL.Core.CheckSupport	documented	propext,Classical.choice,Quot.sound
+LambdaHDL.Check.MRel.empty	LambdaHDL.Core.CheckSupport	documented	
+LambdaHDL.DAG.structEq.eq_8	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.not_hasCsePrefix_of_csePrefixB	LambdaHDL.Core.DAG	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.DAG.structEq.eq_14	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.stateExt_refl	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.cseOutList.eq_1	LambdaHDL.Core.DAG	documented	propext,Quot.sound
+LambdaHDL.DAG.cseRewrite_sound	LambdaHDL.Core.DAG	documented	propext,Quot.sound
+LambdaHDL.DAG.structEq.eq_21	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq_heq	LambdaHDL.Core.DAG	documented	propext,Quot.sound
+LambdaHDL.DAG.structEq.eq_6	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.eval_preserved_by_ext	LambdaHDL.Core.DAG	documented	propext,Quot.sound
+LambdaHDL.DAG.structEq.eq_27	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.eval_setVal_of_not_mem	LambdaHDL.Core.DAG	documented	propext,Quot.sound
+LambdaHDL.DAG.structEq.eq_3	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_5	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_22	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.stateExt_sub	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_17	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_23	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq_sound	LambdaHDL.Core.DAG	documented	propext,Quot.sound
+LambdaHDL.DAG.cseOutList.eq_2	LambdaHDL.Core.DAG	documented	propext,Quot.sound
+LambdaHDL.DAG.cseOutList.eq_def	LambdaHDL.Core.DAG	documented	propext,Quot.sound
+LambdaHDL.DAG.structEq.eq_def	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_12	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_2	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_19	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.cseOutList_sound	LambdaHDL.Core.DAG	documented	propext,Quot.sound
+LambdaHDL.DAG.structEq.eq_16	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_15	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_25	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_20	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_18	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_1	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.safeRef_mono	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_7	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_24	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.CSEState.mk.inj	LambdaHDL.Core.DAG	documented	
+LambdaHDL.DAG.structEq.eq_10	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.CSEState.mk.injEq	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_28	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.eval_evalWires_of_fresh	LambdaHDL.Core.DAG	documented	propext,Quot.sound
+LambdaHDL.DAG.cseWireDecl_sound	LambdaHDL.Core.DAG	documented	propext,Quot.sound
+LambdaHDL.DAG.CSEState.mk.sizeOf_spec	LambdaHDL.Core.DAG	documented	
+LambdaHDL.DAG.structEq.eq_26	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.cseExpr_sound	LambdaHDL.Core.DAG	documented	propext,Quot.sound
+StateT.get.eq_1	LambdaHDL.Core.DAG	documented	
+LambdaHDL.DAG.evalWires_append	LambdaHDL.Core.DAG	documented	propext,Quot.sound
+LambdaHDL.DAG.exprSafe_mono	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_9	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_11	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_4	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.stateExt_trans	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DAG.structEq.eq_13	LambdaHDL.Core.DAG	documented	propext
+LambdaHDL.DCE.TopSorted.eq_def	LambdaHDL.Core.DCE	documented	
+LambdaHDL.DCE.topSortedB_iff	LambdaHDL.Core.DCE	documented	propext,Quot.sound
+LambdaHDL.DCE.TopSorted.eq_1	LambdaHDL.Core.DCE	documented	
+LambdaHDL.Check.topSortedB.eq_def	LambdaHDL.Core.DCE	documented	
+LambdaHDL.DCE.checkModule_topSorted	LambdaHDL.Core.DCE	documented	propext,Quot.sound
+LambdaHDL.Check.topSortedB.eq_1	LambdaHDL.Core.DCE	documented	
+LambdaHDL.DCE.dceWiresStep.eq_1	LambdaHDL.Core.DCE	documented	
+LambdaHDL.DCE.stepModule_cseOutputs_eq	LambdaHDL.Core.DCE	documented	propext,Quot.sound
+LambdaHDL.Check.topSortedB.eq_2	LambdaHDL.Core.DCE	documented	
+LambdaHDL.DCE.TopSorted.eq_2	LambdaHDL.Core.DCE	documented	
+LambdaHDL.DCE.eval_eq_of_envAgreeOn	LambdaHDL.Core.DCE	documented	propext,Quot.sound
+LambdaHDL.DCE.evalWires_idempotent	LambdaHDL.Core.DCE	documented	propext,Quot.sound
+LambdaHDL.DCE.dceWires_sound	LambdaHDL.Core.DCE	documented	propext,Quot.sound
+LambdaHDL.Check.checkModule.eq_1	LambdaHDL.Core.DCE	documented	propext,Quot.sound
+LambdaHDL.DCE.dceWires_eval_expr_sound	LambdaHDL.Core.DCE	documented	propext,Quot.sound
+LambdaHDL.DCE.stepModule_dce_eq	LambdaHDL.Core.DCE	documented	propext,Quot.sound
+LambdaHDL.Domain.DSig.mk.injEq	LambdaHDL.Core.Domain	documented	propext
+LambdaHDL.Domain.DSig.add_eval	LambdaHDL.Core.Domain	documented	propext,Quot.sound
+LambdaHDL.Domain.DSig.mk.inj	LambdaHDL.Core.Domain	documented	
+LambdaHDL.Domain.DSig.mk.sizeOf_spec	LambdaHDL.Core.Domain	documented	
+LambdaHDL.EHR.ehr2_oraat_sound	LambdaHDL.Core.EHR	documented	propext,Quot.sound
+LambdaHDL.EHR.EHR3.mk.inj	LambdaHDL.Core.EHR	documented	
+LambdaHDL.EHR.EHR2.mk.sizeOf_spec	LambdaHDL.Core.EHR	documented	
+LambdaHDL.EHR.EHR3.mk.injEq	LambdaHDL.Core.EHR	documented	propext
+LambdaHDL.EHR.EHR2.mk.injEq	LambdaHDL.Core.EHR	documented	propext
+LambdaHDL.EHR.ehr3_oraat_sound	LambdaHDL.Core.EHR	documented	propext,Quot.sound
+LambdaHDL.EHR.EHR2.mk.inj	LambdaHDL.Core.EHR	documented	
+LambdaHDL.EHR.ehr2_r1_oraat	LambdaHDL.Core.EHR	documented	propext,Quot.sound
+LambdaHDL.EHR.EHR3.mk.sizeOf_spec	LambdaHDL.Core.EHR	documented	
+LambdaHDL.Estimate.ModuleEstimate.mk.injEq	LambdaHDL.Core.Estimate	documented	propext
+LambdaHDL.Estimate.ModuleEstimate.mk.sizeOf_spec	LambdaHDL.Core.Estimate	documented	
+LambdaHDL.Estimate.ModuleEstimate.mk.inj	LambdaHDL.Core.Estimate	documented	
+LambdaHDL.HExpr.bOr.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.eval.eq_20	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.eval.eq_13	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bXor.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.bvShl.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.eval.eq_14	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bNot.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvSext.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.vecGet.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvShl.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvSlt.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvXor.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.bvAdd.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.bAnd.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.eval.eq_10	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.eval.eq_def	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.indexedMux.eq_def	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.vecLit.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.litBV.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.eval.eq_25	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bvSlt.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.litBit.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_3	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bvUlt.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvOr.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bXor.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvNot.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvUlt.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.bvShr.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.vecIdx.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.brecOn.eq	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.vecIdx.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_9	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.indexedMux.eq_1	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.ref.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.bvSub.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_4	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bvAdd.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvOr.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvSlice.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bAnd.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bNot.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.mux.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.bvZext.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvZext.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.mux.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_18	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bvMul.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_16	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.eval.eq_26	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.eval.eq_1	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.eval.eq_6	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bvSub.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.eval.eq_11	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HEnv.mk.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_17	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bvSlice.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.eval.eq_27	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.litBit.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_12	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.litBV.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bOr.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval_indexedMux	LambdaHDL.Core.Expr	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.HExpr.bvSext.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.bvMul.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.bvSub.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.bvShlExact_eq_bvShlSat	LambdaHDL.Core.Expr	documented	Quot.sound,propext
+LambdaHDL.HExpr.eval.eq_23	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bvShr.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvSlt.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvAdd.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvUlt.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvOr.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.mux.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_21	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.eval.eq_19	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bvCat.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.bvCat.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_15	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.eval.eq_28	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.litBit.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.bvAnd.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvAnd.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.bvShlSat_eq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.bvBit.eq_1	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.vecIdx.congr_simp	LambdaHDL.Core.Expr	documented	
+LambdaHDL.extractLsb'_eq_fast	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.litBV.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvEq.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bAnd.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.ref.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvEq.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvXor.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.vecGet.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_5	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.vecLit.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bNot.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_2	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bOr.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.vecLit.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvNot.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.ref.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_8	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bvMul.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvAshr.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.vecIdx.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvEq.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HEnv.mk.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvZext.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.extractLsbFast'.extractLsb_lt	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.eval.eq_24	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bXor.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvCat.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_22	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.vecGet.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.bvAshr.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvSext.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvNot.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.indexedMux.eq_2	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.HExpr.bvSlice.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvAnd.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HEnv.mk.injEq	LambdaHDL.Core.Expr	documented	propext
+LambdaHDL.HExpr.bvShr.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvShl.inj	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvXor.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.bvAshr.sizeOf_spec	LambdaHDL.Core.Expr	documented	
+LambdaHDL.HExpr.eval.eq_7	LambdaHDL.Core.Expr	documented	propext,Quot.sound
+LambdaHDL.FSM.FSMHandle.mk.injEq	LambdaHDL.Core.FSM	documented	propext
+LambdaHDL.FSM.muxCase_nil	LambdaHDL.Core.FSM	documented	
+LambdaHDL.FSM.muxCase.eq_1	LambdaHDL.Core.FSM	documented	
+LambdaHDL.FSM.switchExpr_nil	LambdaHDL.Core.FSM	documented	
+LambdaHDL.FSM.FSMHandle.mk.inj	LambdaHDL.Core.FSM	documented	
+LambdaHDL.FSM.muxCase_cons_true	LambdaHDL.Core.FSM	documented	propext,Quot.sound
+LambdaHDL.FSM.FSMHandle.mk.sizeOf_spec	LambdaHDL.Core.FSM	documented	
+LambdaHDL.ModState.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.stepModuleDomainFast.eq_1	LambdaHDL.Core.Module	documented	propext,Quot.sound
+LambdaHDL.SubInputWire.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.HDesign.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.MemRuntime.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.HAssume.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.RegUpdate.apply.eq_2	LambdaHDL.Core.Module	documented	propext,Quot.sound
+LambdaHDL.Settle.applyF.eq_1	LambdaHDL.Core.Module	documented	propext,Quot.sound
+LambdaHDL.Settle.applyF.eq_2	LambdaHDL.Core.Module	documented	propext,Quot.sound
+LambdaHDL.SubInputWire.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.SubInputWire.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.SubModInst.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.MemDecl.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.HAssert.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.stepModuleFast.eq_1	LambdaHDL.Core.Module	documented	propext,Quot.sound
+LambdaHDL.RegUpdate.setVecElem.congr_simp	LambdaHDL.Core.Module	documented	
+LambdaHDL.PortDecl.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.RegUpdate.setReg.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.RegUpdate.setVecElem.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.MemRuntime.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.BlackBoxInst.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.Settle.stepModule_succ	LambdaHDL.Core.Module	documented	propext,Quot.sound
+LambdaHDL.Settle.combRoundF_agreeOff	LambdaHDL.Core.Module	documented	propext,Quot.sound
+LambdaHDL.stepModuleFast.eq_def	LambdaHDL.Core.Module	documented	propext,Quot.sound
+LambdaHDL.HRule.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.Settle.wiresFF_view	LambdaHDL.Core.Module	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.BlackBoxInst.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.ModState.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.PortDecl.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.Settle.combRoundFF_view	LambdaHDL.Core.Module	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.RegUpdate.apply.eq_1	LambdaHDL.Core.Module	documented	propext,Quot.sound
+LambdaHDL.stepModuleFast.eq_2	LambdaHDL.Core.Module	documented	propext,Quot.sound
+LambdaHDL.RegDecl.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.MemDecl.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.HAssume.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.HRule.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.Settle.stepTailF_eq	LambdaHDL.Core.Module	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.HAssert.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.RegUpdate.setReg.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.MemReadPort.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.RegUpdate.setVecElem.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.HModule.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.stepModuleDomain_eq_fast	LambdaHDL.Core.Module	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.RegDecl.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.WireDecl.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.Settle.stepModule_zero	LambdaHDL.Core.Module	documented	propext,Quot.sound
+LambdaHDL.OutAssign.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.MemDecl.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.HModule.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.HCover.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.Settle.combRoundFX_view	LambdaHDL.Core.Module	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.OutAssign.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.BlackBoxInst.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.MemReadPort.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.HAssume.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.Settle.env1FF_view	LambdaHDL.Core.Module	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.HDesign.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.HCover.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.Settle.applyF_view	LambdaHDL.Core.Module	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.HAssert.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.HModule.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.HDesign.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.ModState.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.WireDecl.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.SubModInst.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.WireDecl.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.HRule.mk.injEq	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.RegUpdate.setVecElem.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.OutAssign.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.stepModule_eq_fast	LambdaHDL.Core.Module	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.ModState.brecOn.eq	LambdaHDL.Core.Module	documented	
+LambdaHDL.HCover.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.Settle.stepRuleF_view	LambdaHDL.Core.Module	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.RegUpdate.setReg.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.MemReadPort.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.RegDecl.mk.sizeOf_spec	LambdaHDL.Core.Module	documented	
+LambdaHDL.ModState.brecOn_2.eq	LambdaHDL.Core.Module	documented	
+LambdaHDL.Settle.combSlots.eq_1	LambdaHDL.Core.Module	documented	propext
+LambdaHDL.ModState.brecOn_1.eq	LambdaHDL.Core.Module	documented	
+LambdaHDL.PortDecl.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.SubModInst.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.Settle.readEnvF_view	LambdaHDL.Core.Module	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.MemRuntime.mk.inj	LambdaHDL.Core.Module	documented	
+LambdaHDL.Settle.stepModuleDomain_unfold	LambdaHDL.Core.Module	documented	propext,Quot.sound
+LambdaHDL.Pipeline.pipe2_refines_spec	LambdaHDL.Core.Pipeline	documented	
+LambdaHDL.Pipeline.delaySpec.eq_def	LambdaHDL.Core.Pipeline	documented	
+LambdaHDL.Pipeline.Pipe2Spec.mk.sizeOf_spec	LambdaHDL.Core.Pipeline	documented	
+LambdaHDL.Pipeline.Pipe4Spec.mk.inj	LambdaHDL.Core.Pipeline	documented	
+LambdaHDL.Pipeline.Pipe2Spec.mk.inj	LambdaHDL.Core.Pipeline	documented	
+LambdaHDL.Pipeline.delaySpec.eq_2	LambdaHDL.Core.Pipeline	documented	
+LambdaHDL.Pipeline.pipe4_refines_spec	LambdaHDL.Core.Pipeline	documented	
+LambdaHDL.Pipeline.delaySpec.eq_3	LambdaHDL.Core.Pipeline	documented	
+LambdaHDL.Pipeline.Pipe4Spec.mk.sizeOf_spec	LambdaHDL.Core.Pipeline	documented	
+LambdaHDL.Pipeline.delaySpec_eq	LambdaHDL.Core.Pipeline	documented	
+LambdaHDL.Pipeline.Pipe4Spec.mk.injEq	LambdaHDL.Core.Pipeline	documented	propext
+LambdaHDL.Pipeline.Pipe2Spec.mk.injEq	LambdaHDL.Core.Pipeline	documented	propext
+LambdaHDL.Pipeline.delaySpec.eq_1	LambdaHDL.Core.Pipeline	documented	
+LambdaHDL.Refinement.cacheMemories.eq_1	LambdaHDL.Core.Refinement	documented	
+LambdaHDL.ModState.mems.eq_1	LambdaHDL.Core.Refinement	documented	
+LambdaHDL.Refinement.cacheMemories_eq	LambdaHDL.Core.Refinement	documented	Quot.sound,propext
+LambdaHDL.Refinement.run_refines	LambdaHDL.Core.Refinement	documented	
+LambdaHDL.ModState.children.eq_1	LambdaHDL.Core.Refinement	documented	
+LambdaHDL.ModState.regs.eq_1	LambdaHDL.Core.Refinement	documented	
+LambdaHDL.Schedule.ConflictRel.C.sizeOf_spec	LambdaHDL.Core.Schedule	documented	
+LambdaHDL.Schedule.ScheduleSummary.mk.sizeOf_spec	LambdaHDL.Core.Schedule	documented	
+LambdaHDL.Schedule.ScheduleSummary.mk.inj	LambdaHDL.Core.Schedule	documented	
+LambdaHDL.Schedule.ScheduleSummary.mk.injEq	LambdaHDL.Core.Schedule	documented	propext
+LambdaHDL.Schedule.ConflictRel.ofNat_ctorIdx	LambdaHDL.Core.Schedule	documented	
+LambdaHDL.Schedule.ConflictRel.CF.sizeOf_spec	LambdaHDL.Core.Schedule	documented	
+LambdaHDL.Schedule.ConflictRel.SA.sizeOf_spec	LambdaHDL.Core.Schedule	documented	
+LambdaHDL.Schedule.conflictFree_writes_disjoint	LambdaHDL.Core.Schedule	documented	propext
+LambdaHDL.Schedule.ConflictRel.SB.sizeOf_spec	LambdaHDL.Core.Schedule	documented	
+LambdaHDL.Settle.materializeB.eq_def	LambdaHDL.Core.Settle	documented	propext
+LambdaHDL.HExpr.evalF.eq_8	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HExpr.evalF.eq_7	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.FEnv.mk.inj	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.valBEq.eq_3	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.valBEq.eq_2	LambdaHDL.Core.Settle	documented	
+LambdaHDL.HEnv.setVal.eq_2	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.lookup_setVal_other	LambdaHDL.Core.Settle	documented	propext
+LambdaHDL.Settle.FEnv.get.eq_1	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.settleRounds_eq	LambdaHDL.Core.Settle	documented	Quot.sound,propext
+LambdaHDL.HExpr.evalF.eq_10	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.FEnv.getIn.eq_2	LambdaHDL.Core.Settle	documented	
+LambdaHDL.HExpr.evalF.eq_2	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.settle1F.eq_2	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.valBEq_eq	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.FEnv.view_ofEnv	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HExpr.evalF.eq_20	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HExpr.evalF.eq_23	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.FEnv.view_set	LambdaHDL.Core.Settle	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Settle.FnBox.mk.sizeOf_spec	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.valBEq.eq_1	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.repeat_fix	LambdaHDL.Core.Settle	documented	propext
+LambdaHDL.HExpr.evalF.eq_18	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.settleRounds.eq_def	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.materialize_eq	LambdaHDL.Core.Settle	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Settle.FEnv.mk.injEq	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.settle1F.eq_1	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.repeat_succ'	LambdaHDL.Core.Settle	documented	
+LambdaHDL.HExpr.evalF.eq_25	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.settle1F_view	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HExpr.evalF.eq_14	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.AgreeOff.setVal	LambdaHDL.Core.Settle	documented	propext
+LambdaHDL.Settle.settleRoundsF.eq_1	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.AgreeOff.foldl_snd	LambdaHDL.Core.Settle	documented	
+LambdaHDL.HExpr.evalF.eq_15	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HExpr.evalF.eq_11	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.materializeB_fn	LambdaHDL.Core.Settle	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Settle.materializeB.eq_2	LambdaHDL.Core.Settle	documented	propext
+LambdaHDL.HExpr.evalF.eq_21	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HExpr.evalF.eq_12	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HExpr.evalF.eq_27	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.FEnv.mk.sizeOf_spec	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.settleRoundsF_exit	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.FEnv.ofEnv.eq_1	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.settleRoundsF.eq_2	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.materializeB.eq_1	LambdaHDL.Core.Settle	documented	propext
+LambdaHDL.Settle.lookup_setVal_same	LambdaHDL.Core.Settle	documented	Quot.sound,propext
+LambdaHDL.Settle.FEnv.view_setBV	LambdaHDL.Core.Settle	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Settle.settle1F_exit	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HExpr.evalF.eq_26	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.settleRoundsF_view	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.agreeOn.eq_1	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.FEnv.getIn.eq_1	LambdaHDL.Core.Settle	documented	
+LambdaHDL.HExpr.evalF.eq_28	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.FEnv.foldl_view_pair	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HEnv.setVal.eq_3	LambdaHDL.Core.Settle	documented	
+LambdaHDL.HExpr.evalF.eq_1	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.henv_ext	LambdaHDL.Core.Settle	documented	Quot.sound
+LambdaHDL.Settle.settleRounds.eq_1	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.AgreeOff.foldl	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.cacheFnB_fn	LambdaHDL.Core.Settle	documented	Quot.sound,propext
+LambdaHDL.Settle.FEnv.set.eq_1	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.materializeB.arrFn.eq_1	LambdaHDL.Core.Settle	documented	
+LambdaHDL.HExpr.evalF.eq_17	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.FnBox.mk.injEq	LambdaHDL.Core.Settle	documented	propext
+LambdaHDL.Settle.FnBox.mk.inj	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.FEnv.lookup_view	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HExpr.evalF.eq_22	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.AgreeOff.trans	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.FEnv.getIn_filter	LambdaHDL.Core.Settle	documented	propext
+LambdaHDL.HExpr.evalF.eq_13	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.FEnv.foldl_view'	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HExpr.evalF.eq_4	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HExpr.evalF.eq_5	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.settleRoundsF.eq_def	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HEnv.setBit.eq_1	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.materializeB.eq_3	LambdaHDL.Core.Settle	documented	propext
+LambdaHDL.HExpr.evalF.eq_3	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.AgreeOff.refl	LambdaHDL.Core.Settle	documented	
+LambdaHDL.HExpr.evalF.eq_6	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HEnv.setVec.eq_1	LambdaHDL.Core.Settle	documented	
+LambdaHDL.HExpr.evalF.eq_def	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.cacheOn_eq	LambdaHDL.Core.Settle	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Settle.FEnv.getIn.eq_def	LambdaHDL.Core.Settle	documented	
+LambdaHDL.HEnv.setBV.eq_1	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.setVal_lookup_self	LambdaHDL.Core.Settle	documented	Quot.sound,propext
+LambdaHDL.HExpr.evalF.eq_24	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.materializeB.arrFn.congr_simp	LambdaHDL.Core.Settle	documented	
+LambdaHDL.HEnv.setVal.eq_1	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.FEnv.foldl_view_pair'	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.valBEq.eq_def	LambdaHDL.Core.Settle	documented	
+LambdaHDL.HExpr.evalF.eq_9	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.settleRounds.eq_2	LambdaHDL.Core.Settle	documented	
+LambdaHDL.Settle.eq_of_agreeOn	LambdaHDL.Core.Settle	documented	Quot.sound,propext
+LambdaHDL.HExpr.evalF.eq_19	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Settle.FEnv.foldl_view	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HExpr.evalF_eq	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.HExpr.evalF.eq_16	LambdaHDL.Core.Settle	documented	propext,Quot.sound
+LambdaHDL.Struct.FieldSpec.mk.injEq	LambdaHDL.Core.Struct	documented	propext
+LambdaHDL.Struct.FieldSpec.mk.sizeOf_spec	LambdaHDL.Core.Struct	documented	
+LambdaHDL.Struct.PackedStruct.mk.inj	LambdaHDL.Core.Struct	documented	
+LambdaHDL.Struct.PackedStruct.mk.injEq	LambdaHDL.Core.Struct	documented	propext
+LambdaHDL.Struct.FieldSpec.mk.inj	LambdaHDL.Core.Struct	documented	
+LambdaHDL.Struct.PackedStruct.mk.sizeOf_spec	LambdaHDL.Core.Struct	documented	
+LambdaHDL.Struct.PackedStruct.getField_eval_eq_spec	LambdaHDL.Core.Struct	documented	propext,Quot.sound
+LambdaHDL.HType.bit.sizeOf_spec	LambdaHDL.Core.Type	documented	
+LambdaHDL.HType.vec.injEq	LambdaHDL.Core.Type	documented	propext
+LambdaHDL.HType.vec.inj	LambdaHDL.Core.Type	documented	
+LambdaHDL.HType.bv.sizeOf_spec	LambdaHDL.Core.Type	documented	
+LambdaHDL.MemKind.ofNat_ctorIdx	LambdaHDL.Core.Type	documented	
+LambdaHDL.ClockDomain.mk.sizeOf_spec	LambdaHDL.Core.Type	documented	
+LambdaHDL.ClockDomain.mk.injEq	LambdaHDL.Core.Type	documented	propext
+LambdaHDL.HType.brecOn.eq	LambdaHDL.Core.Type	documented	
+LambdaHDL.HType.bv.inj	LambdaHDL.Core.Type	documented	
+LambdaHDL.MemKind.combLUT.sizeOf_spec	LambdaHDL.Core.Type	documented	
+LambdaHDL.HType.bv.injEq	LambdaHDL.Core.Type	documented	propext
+LambdaHDL.ReadyValidSpec.mk.injEq	LambdaHDL.Core.Type	documented	propext
+LambdaHDL.HType.vec.sizeOf_spec	LambdaHDL.Core.Type	documented	
+LambdaHDL.ReadyValidSpec.mk.sizeOf_spec	LambdaHDL.Core.Type	documented	
+LambdaHDL.ReadyValidSpec.mk.inj	LambdaHDL.Core.Type	documented	
+LambdaHDL.MemKind.syncBRAM.sizeOf_spec	LambdaHDL.Core.Type	documented	
+LambdaHDL.ClockDomain.mk.inj	LambdaHDL.Core.Type	documented	
+LambdaHDL.Regress.SimReg.mk.injEq	LambdaHDL.Examples.Regressions	documented	propext
+LambdaHDL.Regress.SimReg.mk.sizeOf_spec	LambdaHDL.Examples.Regressions	documented	
+LambdaHDL.Regress.SimReg.mk.inj	LambdaHDL.Examples.Regressions	documented	
+LambdaHDL.Examples.pipelinedMAC4_refines_spec	LambdaHDL.Examples.Showcase	documented	propext,Quot.sound
+LambdaHDL.Examples.StreamingExamples.manchesterTx8_emits	LambdaHDL.Examples.StreamingExamples	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Examples.StreamingExamples.sum16Checker_correct	LambdaHDL.Examples.StreamingExamples	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Examples.StreamingExamples.sum16_impl	LambdaHDL.Examples.StreamingExamples	documented	propext,Quot.sound
+LambdaHDL.Examples.StreamingExamples.mix_impl	LambdaHDL.Examples.StreamingExamples	documented	propext,Quot.sound
+LambdaHDL.Examples.StreamingExamples.mixChecker_correct	LambdaHDL.Examples.StreamingExamples	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Examples.SupportExample.dualCoreTopDesign_wf	LambdaHDL.Examples.SupportExample	documented	propext,Quot.sound
+LambdaHDL.Examples.SupportExample.twoLane_flat	LambdaHDL.Examples.SupportExample	documented	
+LambdaHDL.Examples.SupportExample.lane0Inputs.eq_1	LambdaHDL.Examples.SupportExample	documented	
+LambdaHDL.Examples.SupportExample.lane1_not_isolated	LambdaHDL.Examples.SupportExample	documented	
+LambdaHDL.Examples.SupportExample.lane0_noninterference	LambdaHDL.Examples.SupportExample	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Examples.SupportExample.twoLane_wf	LambdaHDL.Examples.SupportExample	documented	propext,Quot.sound
+LambdaHDL.Examples.SupportExample.lane0Regs.eq_1	LambdaHDL.Examples.SupportExample	documented	
+LambdaHDL.Examples.SupportExample.agreesWithCheck_twoLane	LambdaHDL.Examples.SupportExample	documented	propext
+LambdaHDL.Examples.SupportExample.lane0_isolated	LambdaHDL.Examples.SupportExample	documented	
+LambdaHDL.Support.InS.eq_1	LambdaHDL.Examples.SupportExample	documented	
+LambdaHDL.Explore.Alternative.correct	LambdaHDL.Explore	documented	propext,Quot.sound
+LambdaHDL.Explore.Alternative.mk.injEq	LambdaHDL.Explore	documented	propext,Quot.sound
+LambdaHDL.Explore.Study.mk.sizeOf_spec	LambdaHDL.Explore	documented	propext,Quot.sound
+LambdaHDL.Explore.Study.mk.injEq	LambdaHDL.Explore	documented	propext,Quot.sound
+LambdaHDL.Explore.Study.mk.inj	LambdaHDL.Explore	documented	propext,Quot.sound
+LambdaHDL.Explore.Alternative.mk.sizeOf_spec	LambdaHDL.Explore	documented	propext,Quot.sound
+LambdaHDL.Explore.Alternative.mk.inj	LambdaHDL.Explore	documented	propext,Quot.sound
+LambdaHDL.Explore.Routing.reference.eq_1	LambdaHDL.Explore.Routing	documented	
+LambdaHDL.HExpr.priorityMux.eq_1	LambdaHDL.Explore.Routing	documented	
+LambdaHDL.Explore.Routing.eval_reference	LambdaHDL.Explore.Routing	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.CSEModule.evalWires_agree_all	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound
+LambdaHDL.DAG.cseWireList.eq_1	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound
+LambdaHDL.CSEModule.Inv.eq_1	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound
+LambdaHDL.CSEModule.cseWireDecl_step	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound
+LambdaHDL.DAG.cseWireList.eq_2	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound
+LambdaHDL.CSEModule.stepModule_cseModule_eq_of_safeB	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.CSEModule.exprSafeP_mono_pred	LambdaHDL.Proofs.CSEModule	documented	propext
+LambdaHDL.CSEModule.cseWireList_sound	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound
+LambdaHDL.CSEModule.cseModuleSafeB.eq_1	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.CSEModule.Inv.stateGood	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound
+LambdaHDL.CSEModule.stateGoodP_mono_pred	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound
+LambdaHDL.CSEModule.stepModule_cseModule_eq	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.DAG.cseAction.eq_1	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound
+LambdaHDL.CSEModule.evalWires_cse_names	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound
+LambdaHDL.CSEModule.evalWires_self	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound
+LambdaHDL.CSEModule.lookup_setVal_lookup	LambdaHDL.Proofs.CSEModule	documented	Quot.sound,propext
+LambdaHDL.DAG.cseWireList.eq_def	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound
+LambdaHDL.CSEModule.freeRefs_opt_sub	LambdaHDL.Proofs.CSEModule	documented	propext,Quot.sound
+LambdaHDL.DesignOpt.traceDesign_opt_eq	LambdaHDL.Proofs.DesignOpt	documented	propext,Quot.sound
+LambdaHDL.DesignOpt.optLookup.eq_1	LambdaHDL.Proofs.DesignOpt	documented	propext,Quot.sound
+LambdaHDL.DesignOpt.runDesign_opt_eq	LambdaHDL.Proofs.DesignOpt	documented	propext,Quot.sound
+LambdaHDL.DesignOpt.stepDesign_opt_eq	LambdaHDL.Proofs.DesignOpt	documented	propext,Quot.sound
+LambdaHDL.HDesign.opt.eq_1	LambdaHDL.Proofs.DesignOpt	documented	propext,Quot.sound
+LambdaHDL.DesignOpt.findModule_opt	LambdaHDL.Proofs.DesignOpt	documented	propext,Quot.sound
+LambdaHDL.DesignOpt.initModState_opt_hier_eq	LambdaHDL.Proofs.DesignOpt	documented	propext,Quot.sound
+LambdaHDL.StepCongr.subStepFn.eq_1	LambdaHDL.Proofs.DesignOpt	documented	propext,Quot.sound
+LambdaHDL.DesignOpt.initDesignState_opt_eq	LambdaHDL.Proofs.DesignOpt	documented	propext,Quot.sound
+LambdaHDL.HDesign.findModule.eq_1	LambdaHDL.Proofs.DesignOpt	documented	
+LambdaHDL.DesignOpt.stepModule_opt_hier_eq	LambdaHDL.Proofs.DesignOpt	documented	propext,Quot.sound
+LambdaHDL.ScheduleORAAT.suppressConflicts_eval	LambdaHDL.Proofs.ScheduleORAAT	documented	propext,Quot.sound
+LambdaHDL.AutoSchedule.autoScheduleGo.eq_1	LambdaHDL.Proofs.ScheduleORAAT	documented	
+LambdaHDL.AutoSchedule.autoScheduleGo.eq_2	LambdaHDL.Proofs.ScheduleORAAT	documented	
+LambdaHDL.ScheduleORAAT.autoSchedule_fires_iff	LambdaHDL.Proofs.ScheduleORAAT	documented	propext,Quot.sound
+LambdaHDL.ScheduleORAAT.autoSchedule_oraat	LambdaHDL.Proofs.ScheduleORAAT	documented	propext,Quot.sound
+LambdaHDL.ScheduleORAAT.autoScheduleRules_getElem	LambdaHDL.Proofs.ScheduleORAAT	documented	propext
+LambdaHDL.ScheduleORAAT.overlayRegs_lookup	LambdaHDL.Proofs.ScheduleORAAT	documented	propext
+LambdaHDL.AutoSchedule.autoScheduleGo.eq_def	LambdaHDL.Proofs.ScheduleORAAT	documented	
+LambdaHDL.ScheduleORAAT.overlayRegs.eq_1	LambdaHDL.Proofs.ScheduleORAAT	documented	
+LambdaHDL.ScheduleORAAT.stepModule_autoSchedule_oraat	LambdaHDL.Proofs.ScheduleORAAT	documented	propext,Quot.sound
+LambdaHDL.ScheduleORAAT.oraat_eq_parallel	LambdaHDL.Proofs.ScheduleORAAT	documented	propext,Quot.sound
+LambdaHDL.ScheduleORAAT.autoScheduleRules_length	LambdaHDL.Proofs.ScheduleORAAT	documented	propext
+LambdaHDL.Proofs.find_map_name_eq	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_1	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HModule.opt.eq_1	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.Proofs.autoPipe_delayChain_all_cycles	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBXor.eq_1	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.HExpr.optBNot.eq_1	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.initModState.eq_def	LambdaHDL.Proofs.Soundness	documented	
+LambdaHDL.Proofs.setBV_commute	LambdaHDL.Proofs.Soundness	documented	Quot.sound,propext
+LambdaHDL.HExpr.optBXor.eq_5	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.HExpr.opt.eq_19	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBOr.eq_5	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.HExpr.optBAnd.eq_2	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.HExpr.opt.eq_def	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_25	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBOr.eq_2	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.Proofs.pipe4_refines_spec	LambdaHDL.Proofs.Soundness	documented	
+LambdaHDL.Proofs.stepRule_false	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_18	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.Proofs.optMemDecl.eq_1	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.asLitBV?.eq_2	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.HExpr.opt.eq_15	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBOr.eq_1	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.HExpr.opt.eq_7	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBAnd.eq_1	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.Proofs.runModule_opt_eq	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBOr.eq_3	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.HExpr.optBAnd.eq_3	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.HExpr.opt.eq_12	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_5	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.RegUpdate.opt.eq_2	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBAnd.eq_4	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.Proofs.autoPipe_delayChain_step	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_21	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.Proofs.autoPipeElastic_stall_holds	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBNot.eq_3	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.Proofs.eval_opt	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_6	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_9	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_2	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_13	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.combPortCount.eq_1	LambdaHDL.Proofs.Soundness	documented	
+LambdaHDL.Proofs.advCount.eq_1	LambdaHDL.Proofs.Soundness	documented	
+LambdaHDL.stepRule.eq_1	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBXor.eq_4	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.Proofs.setVec_commute	LambdaHDL.Proofs.Soundness	documented	Quot.sound,propext
+LambdaHDL.stepModule.eq_def	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBXor.eq_2	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.HExpr.opt.eq_10	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.Proofs.regUpdate_apply_opt	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBXor.eq_3	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.Proofs.autoPipeElastic_step	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.asLitBV?.eq_1	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.HExpr.opt.eq_3	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.Proofs.setBit_commute	LambdaHDL.Proofs.Soundness	documented	Quot.sound,propext
+LambdaHDL.Proofs.advCount.eq_2	LambdaHDL.Proofs.Soundness	documented	
+LambdaHDL.HExpr.opt.eq_4	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.Proofs.stepModule_opt_eq	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.RegUpdate.opt.eq_1	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.Proofs.pipeSigName.eq_1	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.HExpr.opt.eq_16	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.Proofs.autoPipeElastic_retiming_sound	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBAnd.eq_5	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.Proofs.pipe2_refines_spec	LambdaHDL.Proofs.Soundness	documented	
+LambdaHDL.Proofs.autoPipeElastic_all_cycles	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_23	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBNot.eq_2	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.Proofs.stepRule_opt	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_20	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_8	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_24	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_11	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.optBOr.eq_4	LambdaHDL.Proofs.Soundness	documented	propext
+LambdaHDL.HExpr.opt.eq_28	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_22	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_26	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_17	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.HExpr.opt.eq_27	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.Proofs.advCount.eq_def	LambdaHDL.Proofs.Soundness	documented	
+LambdaHDL.HExpr.opt.eq_14	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.Proofs.autoPipe_retiming_sound	LambdaHDL.Proofs.Soundness	documented	propext,Quot.sound
+LambdaHDL.RegUpdate.freeRefs.eq_1	LambdaHDL.Proofs.StepCongr	documented	
+LambdaHDL.StepCongr.lookup_setVal_self	LambdaHDL.Proofs.StepCongr	documented	Quot.sound,propext
+LambdaHDL.StepCongr.combRound_congr	LambdaHDL.Proofs.StepCongr	documented	propext,Quot.sound
+LambdaHDL.RegUpdate.freeRefs.eq_2	LambdaHDL.Proofs.StepCongr	documented	
+LambdaHDL.StepCongr.eval_congr	LambdaHDL.Proofs.StepCongr	documented	propext,Quot.sound
+LambdaHDL.StepCongr.subStep_congr	LambdaHDL.Proofs.StepCongr	documented	propext,Quot.sound
+LambdaHDL.StepCongr.rules_congr	LambdaHDL.Proofs.StepCongr	documented	propext,Quot.sound
+LambdaHDL.StepCongr.Agree.symm	LambdaHDL.Proofs.StepCongr	documented	
+LambdaHDL.StepCongr.stepModule_eq	LambdaHDL.Proofs.StepCongr	documented	propext,Quot.sound
+LambdaHDL.StepCongr.outFold_congr	LambdaHDL.Proofs.StepCongr	documented	propext,Quot.sound
+LambdaHDL.StepCongr.Agree.setBV	LambdaHDL.Proofs.StepCongr	documented	Quot.sound,propext
+LambdaHDL.StepCongr.lookup_setVal_ne	LambdaHDL.Proofs.StepCongr	documented	Quot.sound,propext
+LambdaHDL.StepCongr.memRefs.eq_1	LambdaHDL.Proofs.StepCongr	documented	
+LambdaHDL.StepCongr.stepRule_congr	LambdaHDL.Proofs.StepCongr	documented	propext,Quot.sound
+LambdaHDL.StepCongr.Agree.setVal	LambdaHDL.Proofs.StepCongr	documented	Quot.sound,propext
+LambdaHDL.StepCongr.combLoad.eq_1	LambdaHDL.Proofs.StepCongr	documented	propext,Quot.sound
+LambdaHDL.StepCongr.Agree.trans	LambdaHDL.Proofs.StepCongr	documented	
+LambdaHDL.StepCongr.Agree.mono	LambdaHDL.Proofs.StepCongr	documented	
+LambdaHDL.StepCongr.combLoad_congr	LambdaHDL.Proofs.StepCongr	documented	propext,Quot.sound
+LambdaHDL.StepCongr.nextMems_congr	LambdaHDL.Proofs.StepCongr	documented	propext,Quot.sound
+LambdaHDL.StepCongr.lookup_setVal_congr	LambdaHDL.Proofs.StepCongr	documented	Quot.sound,propext
+LambdaHDL.StepCongr.stepModule_congr	LambdaHDL.Proofs.StepCongr	documented	propext,Quot.sound
+LambdaHDL.Support.env0_agree	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.outputSeeds.eq_1	LambdaHDL.Proofs.Support	documented	
+LambdaHDL.Support.stepModule_flat	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.updates_agree	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.isolatedB.eq_1	LambdaHDL.Proofs.Support	documented	
+LambdaHDL.StepCongr.combRound.eq_1	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.lookup_setVal_other	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.mem_eraseDups'	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.rules_agree	LambdaHDL.Proofs.Support	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Support.subset_coneB	LambdaHDL.Proofs.Support	documented	
+LambdaHDL.Support.cone_spec	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.StepCongr.subStep.eq_1	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.closed_of_closedB	LambdaHDL.Proofs.Support	documented	Quot.sound,propext
+LambdaHDL.Support.stepN.eq_1	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.updates_other	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.stepN.eq_def	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.evalWires_agree_closed	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.noninterference	LambdaHDL.Proofs.Support	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Support.lookup_inputs_fold	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.stepModule_reg_support	LambdaHDL.Proofs.Support	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Support.apply_agree	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.coneB.eq_1	LambdaHDL.Proofs.Support	documented	
+LambdaHDL.DAG.evalWires.eq_1	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.StepCongr.combRound.eq_2	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.eval_eq_of_exprSupport	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.apply_other	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.StepCongr.syncLoad.eq_1	LambdaHDL.Proofs.Support	documented	propext
+LambdaHDL.Support.agreeAt_of_allowed	LambdaHDL.Proofs.Support	documented	Quot.sound,propext
+LambdaHDL.Support.stepN.eq_2	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.evalWires_agree_sorted	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Support.stepModule_output_support	LambdaHDL.Proofs.Support	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Support.outFold_agree	LambdaHDL.Proofs.Support	documented	propext,Quot.sound
+LambdaHDL.Protocols.AXI4.expandWordMaskSpec.eq_1	LambdaHDL.Protocols.AXI4	documented	propext,Quot.sound
+LambdaHDL.Protocols.AXI4.burstTagInject_beat	LambdaHDL.Protocols.AXI4	documented	propext,Quot.sound
+LambdaHDL.Protocols.AXI4.expandWordMaskToStrb16.eq_1	LambdaHDL.Protocols.AXI4	documented	
+LambdaHDL.Protocols.AXI4.expandWordMaskToStrb16_eq_spec	LambdaHDL.Protocols.AXI4	documented	propext,Quot.sound
+LambdaHDL.Protocols.AXI4Burst.wordToByteAddrExpr_eq_spec	LambdaHDL.Protocols.AXI4Burst	documented	propext,Quot.sound
+LambdaHDL.Protocols.AXI4Burst.wordToByteAddr_aligned	LambdaHDL.Protocols.AXI4Burst	documented	propext,Quot.sound
+LambdaHDL.Protocols.AXI4Crossbar.xbarId_tag_roundtrip	LambdaHDL.Protocols.AXI4Crossbar	documented	propext,Quot.sound
+LambdaHDL.Protocols.AXI4Crossbar.xbarIdMasterSpec.eq_1	LambdaHDL.Protocols.AXI4Crossbar	documented	
+LambdaHDL.Protocols.AXI4Crossbar.xbarIdTagSpec.eq_1	LambdaHDL.Protocols.AXI4Crossbar	documented	
+LambdaHDL.Protocols.AXI4Crossbar.xbarIdWidenSpec.eq_1	LambdaHDL.Protocols.AXI4Crossbar	documented	propext,Quot.sound
+LambdaHDL.Protocols.AXI4Crossbar.xbarId_master_roundtrip	LambdaHDL.Protocols.AXI4Crossbar	documented	propext,Quot.sound
+LambdaHDL.Protocols.AXI4Lite.CSRAccess.rw.sizeOf_spec	LambdaHDL.Protocols.AXI4Lite	documented	
+LambdaHDL.Protocols.AXI4Lite.CSRDecl.mk.sizeOf_spec	LambdaHDL.Protocols.AXI4Lite	documented	
+LambdaHDL.Protocols.AXI4Lite.CSRAccess.w1p.sizeOf_spec	LambdaHDL.Protocols.AXI4Lite	documented	
+LambdaHDL.Protocols.AXI4Lite.CSRAccess.rw.injEq	LambdaHDL.Protocols.AXI4Lite	documented	propext
+LambdaHDL.Protocols.AXI4Lite.CSRDecl.mk.inj	LambdaHDL.Protocols.AXI4Lite	documented	
+LambdaHDL.Protocols.AXI4Lite.CSRAccess.ro.sizeOf_spec	LambdaHDL.Protocols.AXI4Lite	documented	
+LambdaHDL.Protocols.AXI4Lite.CSRAccess.rw.inj	LambdaHDL.Protocols.AXI4Lite	documented	
+LambdaHDL.Protocols.AXI4Lite.CSRDecl.mk.injEq	LambdaHDL.Protocols.AXI4Lite	documented	propext
+LambdaHDL.Protocols.AXI4Mux4.axi4IdWiden_tag_roundtrip	LambdaHDL.Protocols.AXI4Mux4	documented	propext,Quot.sound
+LambdaHDL.Protocols.AXI4Mux4.axi4IdWiden_master_roundtrip	LambdaHDL.Protocols.AXI4Mux4	documented	propext,Quot.sound
+LambdaHDL.Protocols.AXI4Mux4.axi4IdMasterSpec.eq_1	LambdaHDL.Protocols.AXI4Mux4	documented	
+LambdaHDL.Protocols.AXI4Mux4.axi4IdWidenSpec.eq_1	LambdaHDL.Protocols.AXI4Mux4	documented	propext,Quot.sound
+LambdaHDL.Protocols.AXI4Mux4.axi4IdTagSpec.eq_1	LambdaHDL.Protocols.AXI4Mux4	documented	
+LambdaHDL.Protocols.AsyncFIFO.gray3_roundtrip	LambdaHDL.Protocols.AsyncFIFO	documented	propext,Quot.sound
+LambdaHDL.Streaming.foldChecker_from_reset	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Streaming.foldChecker_run	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Streaming.manchesterTx.eq_1	LambdaHDL.Protocols.Streaming	documented	propext
+LambdaHDL.Streaming.manchesterTx_step	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Streaming.foldChecker_step	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Support.readEnvOf.eq_1	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound
+LambdaHDL.Streaming.foldChecker.eq_1	LambdaHDL.Protocols.Streaming	documented	propext
+LambdaHDL.Streaming.manchester_getElem?	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound
+LambdaHDL.Streaming.length_manchester	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound
+LambdaHDL.Streaming.manchester_bits_getElem	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound
+LambdaHDL.Streaming.fedWords.eq_1	LambdaHDL.Protocols.Streaming	documented	
+LambdaHDL.Streaming.foldChecker_acc	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Streaming.manchesterTx_emits	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Streaming.stepModule_plain	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound
+LambdaHDL.Streaming.bitsLSB_getElem?	LambdaHDL.Protocols.Streaming	documented	propext
+LambdaHDL.Streaming.extractLsb'_zero_one_eq	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound
+LambdaHDL.Streaming.txState_load	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Streaming.txState_next	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Streaming.fedWords.eq_def	LambdaHDL.Protocols.Streaming	documented	
+LambdaHDL.Streaming.fedWords.eq_2	LambdaHDL.Protocols.Streaming	documented	
+LambdaHDL.StepCongr.outFold.eq_1	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound
+LambdaHDL.Streaming.manchester.eq_1	LambdaHDL.Protocols.Streaming	documented	
+LambdaHDL.StepCongr.env0Of.eq_1	LambdaHDL.Protocols.Streaming	documented	
+LambdaHDL.Streaming.stepN_add	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound
+LambdaHDL.Streaming.ushiftRight_ushiftRight'	LambdaHDL.Protocols.Streaming	documented	propext,Quot.sound
+LambdaHDL.Protocols.Xilinx.PrimHandle.mk.sizeOf_spec	LambdaHDL.Protocols.Xilinx	documented	
+LambdaHDL.Protocols.Xilinx.PrimHandle.mk.inj	LambdaHDL.Protocols.Xilinx	documented	
+LambdaHDL.Protocols.Xilinx.HBMAxi3Master.mk.sizeOf_spec	LambdaHDL.Protocols.Xilinx	documented	
+LambdaHDL.Protocols.Xilinx.PrimSpec.mk.injEq	LambdaHDL.Protocols.Xilinx	documented	propext
+LambdaHDL.Protocols.Xilinx.PrimSpec.mk.sizeOf_spec	LambdaHDL.Protocols.Xilinx	documented	
+LambdaHDL.Protocols.Xilinx.HBMAxi3Master.mk.inj	LambdaHDL.Protocols.Xilinx	documented	
+LambdaHDL.Protocols.Xilinx.HBMAxi3Master.mk.injEq	LambdaHDL.Protocols.Xilinx	documented	propext
+LambdaHDL.Protocols.Xilinx.PrimSpec.mk.inj	LambdaHDL.Protocols.Xilinx	documented	
+LambdaHDL.Protocols.Xilinx.PrimHandle.mk.injEq	LambdaHDL.Protocols.Xilinx	documented	propext
+LambdaHDL.StdLib.rrArb4Expr_eq_spec	LambdaHDL.StdLib	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.StdLib.gray8_roundtrip	LambdaHDL.StdLib	documented	propext,Quot.sound
+LambdaHDL.StdLib.gray8_step_one_bit	LambdaHDL.StdLib	documented	propext,Quot.sound
+LambdaHDL.StdLib.rrArb4_grant_is_req	LambdaHDL.StdLib	documented	propext,Quot.sound
+LambdaHDL.BitBlast.nat_lt_zero_cases	LambdaHDL.Tactics.BitBlast	documented	
+LambdaHDL.BitBlast.forall_lt_succ	LambdaHDL.Tactics.BitBlast	documented	propext,Quot.sound
+LambdaHDL.BitBlast.eq_iff_bits	LambdaHDL.Tactics.BitBlast	documented	propext,Quot.sound
+LambdaHDL.BitBlast.ne_iff_bits	LambdaHDL.Tactics.BitBlast	documented	propext,Quot.sound
+LambdaHDL.BitBlast.bv4_cases	LambdaHDL.Tactics.BitBlast	documented	propext,Quot.sound
+LambdaHDL.BitBlast.forall_lt_zero	LambdaHDL.Tactics.BitBlast	documented	Quot.sound,propext
+LambdaHDL.BitBlast.bv1_cases	LambdaHDL.Tactics.BitBlast	documented	propext,Quot.sound
+LambdaHDL.BitBlast.bv3_cases	LambdaHDL.Tactics.BitBlast	documented	propext,Quot.sound
+LambdaHDL.BitBlast.forall_bv_of_lt	LambdaHDL.Tactics.BitBlast	documented	propext
+LambdaHDL.BitBlast.bv2_cases	LambdaHDL.Tactics.BitBlast	documented	propext,Quot.sound
+LambdaHDL.BitBlast.nat_lt_succ_cases	LambdaHDL.Tactics.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.hexpr_cat_slice	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.popcount4_le	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.msb_cases	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.shiftLeft_eq_slice	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.cases_keeps_hyps	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.bv_cases_zero	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.xor_mask_cancel	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.demorgan	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound,Classical.choice
+LambdaHDL.Tests.BitBlast.byte_merge	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.halves_determine	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.swap_bytes_twice	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.HEnv.lookup.eq_2	LambdaHDL.Tests.BitBlast	documented	
+LambdaHDL.Tests.BitBlast.bv_cases_one	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.bv_cases_other_goals	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.bv4_cases_test	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.ushiftRight_eq_slice	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.bv2_cases_test	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.gray3_injective	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.Tests.BitBlast.nibbles_roundtrip	LambdaHDL.Tests.BitBlast	documented	propext,Quot.sound
+LambdaHDL.HEnv.lookup.eq_3	LambdaHDL.Tests.BitBlast	documented	
+LambdaHDL.HEnv.lookup.eq_1	LambdaHDL.Tests.BitBlast	documented	

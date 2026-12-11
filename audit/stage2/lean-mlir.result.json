@@ -1,0 +1,261 @@
+{
+  "name": "lean-mlir",
+  "scope": "artifacts/lean-mlir",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "SSA",
+        "CIRCT"
+      ],
+      "exit": 0,
+      "wall_time_s": 155.055
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+BlasewuzlaMain"
+      ],
+      "exit": 0,
+      "wall_time_s": 213.482
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+TacBench"
+      ],
+      "exit": 0,
+      "wall_time_s": 12.187
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.SLLVM.Tactic"
+      ],
+      "exit": 0,
+      "wall_time_s": 15.091
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.LLVMRiscV.Tests.Lowering"
+      ],
+      "exit": 0,
+      "wall_time_s": 209.63
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+BlaseTest.QualitativeExamples"
+      ],
+      "exit": 0,
+      "wall_time_s": 120.062
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+BlaseTest.Rover"
+      ],
+      "exit": 0,
+      "wall_time_s": 99.346
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.LLVMRiscV.Pipeline.icmp"
+      ],
+      "exit": 0,
+      "wall_time_s": 53.827
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.LLVMRiscV.Pipeline.mul"
+      ],
+      "exit": 0,
+      "wall_time_s": 48.095
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.LLVMRiscV.PeepholeRefine"
+      ],
+      "exit": 0,
+      "wall_time_s": 16.448
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.LLVMRiscV.Pipeline.tactics.SimpLowering"
+      ],
+      "exit": 0,
+      "wall_time_s": 14.147
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.LLVMRiscV.Pipeline.thesis_ex"
+      ],
+      "exit": 1,
+      "wall_time_s": 45.103
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.CIRCT.Stream.Test"
+      ],
+      "exit": 0,
+      "wall_time_s": 31.035
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.LLVMRiscV.Evaluation.LLVM-tests.alu16"
+      ],
+      "exit": 1,
+      "wall_time_s": 11.739
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.CIRCT.HandshakeToDC.Add"
+      ],
+      "exit": 1,
+      "wall_time_s": 39.678
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Blase.WidthGeneralize.Tactic"
+      ],
+      "exit": 0,
+      "wall_time_s": 16.1
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.LLVMRiscV.Evaluation.LLVM-bug-reports.issue_59876"
+      ],
+      "exit": 1,
+      "wall_time_s": 17.06
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.LLVMRiscV.Evaluation.LLVM-bug-reports.thesis_ex"
+      ],
+      "exit": 1,
+      "wall_time_s": 9.885
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Blase.Fast.BitStream"
+      ],
+      "exit": 0,
+      "wall_time_s": 16.391
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Blase.Fast.dataset2"
+      ],
+      "exit": 1,
+      "wall_time_s": 12.04
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Blase.Fast.FiniteStateMachine"
+      ],
+      "exit": 0,
+      "wall_time_s": 16.754
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Blase.SingleWidth.Tests"
+      ],
+      "exit": 0,
+      "wall_time_s": 87.086
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Blase.SingleWidth.Tactic"
+      ],
+      "exit": 0,
+      "wall_time_s": 16.449
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Blase.Fast.Circuit"
+      ],
+      "exit": 0,
+      "wall_time_s": 14.44
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.InstCombine.TacticAuto"
+      ],
+      "exit": 0,
+      "wall_time_s": 14.251
+    }
+  ],
+  "wall_time_s": 1305.381,
+  "complete": true,
+  "log_path": "audit/stage2/lean-mlir.log",
+  "finished_by": "claude stage2_finish_claude.py (A3 stopped at Codex usage limit)"
+}

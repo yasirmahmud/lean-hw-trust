@@ -1,0 +1,20 @@
+warning: manifest out of date: git revision of dependency 'Cli' changed; use `lake update Cli` to update it
+@denote_rewritePeepholeAt : ∀ {d : Dialect} [inst : DialectSignature d] [inst_1 : TyDenote d.Ty]
+  [inst_2 : DialectDenote d] [inst_3 : Monad d.m] [inst_4 : DecidableEq d.Ty] [inst_5 : DecidableEq d.Op]
+  [(t : d.Ty) → Inhabited ⟦t⟧] [LawfulMonad d.m] {Γ t : List d.Ty} {Γ₂ : Ctxt d.Ty} {eff : EffectKind} {t₂ : List d.Ty}
+  (pr : PeepholeRewrite d Γ t) (pos : ℕ) (target : Com d Γ₂ eff t₂),
+  (rewritePeepholeAt pr pos target).denote = target.denote
+@AlivePaperExamples.shift_mul : ∀ {w : ℕ},
+  Com.var (Expr.mk (LLVM.Op.const w 1) ⋯ ⋯ HVector.nil HVector.nil)
+      (Com.var (Expr.mk (LLVM.Op.binary w MOp.BinaryOp.shl) ⋯ ⋯ (⟨0, ⋯⟩::ₕ⟨1, ⋯⟩::ₕHVector.nil) HVector.nil)
+        (Com.var (Expr.mk (LLVM.Op.binary w MOp.BinaryOp.mul) ⋯ ⋯ (⟨0, ⋯⟩::ₕ⟨3, ⋯⟩::ₕHVector.nil) HVector.nil)
+          (Com.rets (⟨0, ⋯⟩::ₕHVector.nil)))) ⊑
+    Com.var (Expr.mk (LLVM.Op.binary w MOp.BinaryOp.shl) ⋯ ⋯ (⟨1, ⋯⟩::ₕ⟨0, ⋯⟩::ₕHVector.nil) HVector.nil)
+      (Com.rets (⟨0, ⋯⟩::ₕHVector.nil))
+@AlivePaperExamples.bitvec_AddSub_1309 : ∀ {w : ℕ},
+  Com.var (Expr.mk (LLVM.Op.binary w MOp.BinaryOp.and) ⋯ ⋯ (⟨1, ⋯⟩::ₕ⟨0, ⋯⟩::ₕHVector.nil) HVector.nil)
+      (Com.var (Expr.mk (LLVM.Op.binary w MOp.BinaryOp.or) ⋯ ⋯ (⟨2, ⋯⟩::ₕ⟨1, ⋯⟩::ₕHVector.nil) HVector.nil)
+        (Com.var (Expr.mk (LLVM.Op.binary w MOp.BinaryOp.add) ⋯ ⋯ (⟨1, ⋯⟩::ₕ⟨0, ⋯⟩::ₕHVector.nil) HVector.nil)
+          (Com.rets (⟨0, ⋯⟩::ₕHVector.nil)))) ⊑
+    Com.var (Expr.mk (LLVM.Op.binary w MOp.BinaryOp.add) ⋯ ⋯ (⟨1, ⋯⟩::ₕ⟨0, ⋯⟩::ₕHVector.nil) HVector.nil)
+      (Com.rets (⟨0, ⋯⟩::ₕHVector.nil))

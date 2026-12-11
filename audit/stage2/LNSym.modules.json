@@ -1,0 +1,776 @@
+{
+  "queries": [
+    {
+      "target": "Specs",
+      "exit": 0,
+      "modules": [
+        "Specs.SHA512Common",
+        "Specs.SHA512",
+        "Specs.AESCommon",
+        "Specs.AESArm",
+        "Specs.GCM",
+        "Specs.GCMV8",
+        "Specs.AESV8",
+        "Specs.Specs",
+        "Specs"
+      ]
+    },
+    {
+      "target": "Correctness",
+      "exit": 0,
+      "modules": [
+        "Correctness.Iterate",
+        "Correctness.Basic",
+        "Correctness.Correctness",
+        "Correctness.ArmSpec",
+        "Correctness.VCGen",
+        "Correctness"
+      ]
+    },
+    {
+      "target": "Proofs",
+      "exit": 0,
+      "modules": [
+        "Proofs.MultiInsts",
+        "Proofs.SHA512.SHA512_block_armv8_rules",
+        "Proofs.SHA512.SHA512StepLemmas",
+        "Proofs.SHA512.SHA512Prelude",
+        "Proofs.SHA512.SHA512Loop",
+        "Proofs.SHA512.SHA512Sym",
+        "Proofs.SHA512.SHA512LoopBlocks",
+        "Proofs.SHA512.SHA512BlockSym",
+        "Proofs.SHA512.SHA512",
+        "Proofs.\u00abAES-GCM\u00bb.GCMGmultV8Sym",
+        "Proofs.\u00abAES-GCM\u00bb.GCMInitV8Pre",
+        "Proofs.\u00abAES-GCM\u00bb.GCMInitV8Sym",
+        "Proofs.\u00abAES-GCM\u00bb.AESHWEncryptSym",
+        "Proofs.\u00abAES-GCM\u00bb.AESGCMEncKernelPre",
+        "Proofs.\u00abAES-GCM\u00bb.AESGCMEncKernelSym",
+        "Proofs.\u00abAES-GCM\u00bb.GCM",
+        "Proofs.Popcount32",
+        "Proofs.Experiments.Summary1",
+        "Proofs.Experiments.MemoryAliasing",
+        "Proofs.Experiments.SHA512MemoryAliasing",
+        "Proofs.Experiments.Max.MaxProgram",
+        "Proofs.Experiments.Max.MaxTandem",
+        "Proofs.Experiments.Abs.Abs",
+        "Proofs.Experiments.Abs.AbsVCG",
+        "Proofs.Experiments.Abs.AbsVCGTandem",
+        "Proofs.Experiments.AddLoop.AddLoop",
+        "Proofs.Experiments.AddLoop.AddLoopTandem",
+        "Proofs.Experiments.Memcpy.MemCpyVCG",
+        "Proofs.Experiments.VCGen.Popcount32VCGen",
+        "Proofs.Experiments.VCGen.AddLoopVCGen",
+        "Proofs.Experiments.VCGen.SHA512Rounds",
+        "Proofs.Experiments.VCGen.SHA512Groups",
+        "Proofs.Experiments.VCGen.SHA512Groups0",
+        "Proofs.Experiments.VCGen.SHA512Groups1",
+        "Proofs.Experiments.VCGen.SHA512Groups2",
+        "Proofs.Experiments.VCGen.SHA512Groups3",
+        "Proofs.Experiments.VCGen.SHA512VCGen",
+        "Proofs.Proofs",
+        "Proofs"
+      ]
+    }
+  ],
+  "modules": {
+    "Correctness": {
+      "path": "$ROOT/artifacts/LNSym/Correctness.lean",
+      "bv_decide": false
+    },
+    "Correctness.ArmSpec": {
+      "path": "$ROOT/artifacts/LNSym/Correctness/ArmSpec.lean",
+      "bv_decide": false
+    },
+    "Correctness.Basic": {
+      "path": "$ROOT/artifacts/LNSym/Correctness/Basic.lean",
+      "bv_decide": false
+    },
+    "Correctness.Correctness": {
+      "path": "$ROOT/artifacts/LNSym/Correctness/Correctness.lean",
+      "bv_decide": false
+    },
+    "Correctness.Iterate": {
+      "path": "$ROOT/artifacts/LNSym/Correctness/Iterate.lean",
+      "bv_decide": false
+    },
+    "Correctness.VCGen": {
+      "path": "$ROOT/artifacts/LNSym/Correctness/VCGen.lean",
+      "bv_decide": false
+    },
+    "Proofs": {
+      "path": "$ROOT/artifacts/LNSym/Proofs.lean",
+      "bv_decide": false
+    },
+    "Proofs.Experiments.Abs.Abs": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/Abs/Abs.lean",
+      "bv_decide": true
+    },
+    "Proofs.Experiments.Abs.AbsVCG": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/Abs/AbsVCG.lean",
+      "bv_decide": true
+    },
+    "Proofs.Experiments.Abs.AbsVCGTandem": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/Abs/AbsVCGTandem.lean",
+      "bv_decide": true
+    },
+    "Proofs.Experiments.AddLoop.AddLoop": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/AddLoop/AddLoop.lean",
+      "bv_decide": true
+    },
+    "Proofs.Experiments.AddLoop.AddLoopTandem": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/AddLoop/AddLoopTandem.lean",
+      "bv_decide": true
+    },
+    "Proofs.Experiments.Max.MaxProgram": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/Max/MaxProgram.lean",
+      "bv_decide": false
+    },
+    "Proofs.Experiments.Max.MaxTandem": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/Max/MaxTandem.lean",
+      "bv_decide": true
+    },
+    "Proofs.Experiments.Memcpy.MemCpyVCG": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/Memcpy/MemCpyVCG.lean",
+      "bv_decide": false
+    },
+    "Proofs.Experiments.MemoryAliasing": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/MemoryAliasing.lean",
+      "bv_decide": false
+    },
+    "Proofs.Experiments.SHA512MemoryAliasing": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/SHA512MemoryAliasing.lean",
+      "bv_decide": false
+    },
+    "Proofs.Experiments.Summary1": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/Summary1.lean",
+      "bv_decide": false
+    },
+    "Proofs.Experiments.VCGen.AddLoopVCGen": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/AddLoopVCGen.lean",
+      "bv_decide": true
+    },
+    "Proofs.Experiments.VCGen.Popcount32VCGen": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/Popcount32VCGen.lean",
+      "bv_decide": true
+    },
+    "Proofs.Experiments.VCGen.SHA512Groups": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/SHA512Groups.lean",
+      "bv_decide": true
+    },
+    "Proofs.Experiments.VCGen.SHA512Groups0": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/SHA512Groups0.lean",
+      "bv_decide": false
+    },
+    "Proofs.Experiments.VCGen.SHA512Groups1": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/SHA512Groups1.lean",
+      "bv_decide": false
+    },
+    "Proofs.Experiments.VCGen.SHA512Groups2": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/SHA512Groups2.lean",
+      "bv_decide": false
+    },
+    "Proofs.Experiments.VCGen.SHA512Groups3": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/SHA512Groups3.lean",
+      "bv_decide": false
+    },
+    "Proofs.Experiments.VCGen.SHA512Rounds": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/SHA512Rounds.lean",
+      "bv_decide": true
+    },
+    "Proofs.Experiments.VCGen.SHA512VCGen": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/SHA512VCGen.lean",
+      "bv_decide": true
+    },
+    "Proofs.MultiInsts": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/MultiInsts.lean",
+      "bv_decide": false
+    },
+    "Proofs.Popcount32": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Popcount32.lean",
+      "bv_decide": true
+    },
+    "Proofs.Proofs": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/Proofs.lean",
+      "bv_decide": false
+    },
+    "Proofs.SHA512.SHA512": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/SHA512/SHA512.lean",
+      "bv_decide": false
+    },
+    "Proofs.SHA512.SHA512BlockSym": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/SHA512/SHA512BlockSym.lean",
+      "bv_decide": false
+    },
+    "Proofs.SHA512.SHA512Loop": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/SHA512/SHA512Loop.lean",
+      "bv_decide": false
+    },
+    "Proofs.SHA512.SHA512LoopBlocks": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/SHA512/SHA512LoopBlocks.lean",
+      "bv_decide": true
+    },
+    "Proofs.SHA512.SHA512Prelude": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/SHA512/SHA512Prelude.lean",
+      "bv_decide": true
+    },
+    "Proofs.SHA512.SHA512StepLemmas": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/SHA512/SHA512StepLemmas.lean",
+      "bv_decide": false
+    },
+    "Proofs.SHA512.SHA512Sym": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/SHA512/SHA512Sym.lean",
+      "bv_decide": false
+    },
+    "Proofs.SHA512.SHA512_block_armv8_rules": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/SHA512/SHA512_block_armv8_rules.lean",
+      "bv_decide": true
+    },
+    "Proofs.\u00abAES-GCM\u00bb.AESGCMEncKernelPre": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/AES-GCM/AESGCMEncKernelPre.lean",
+      "bv_decide": false
+    },
+    "Proofs.\u00abAES-GCM\u00bb.AESGCMEncKernelSym": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/AES-GCM/AESGCMEncKernelSym.lean",
+      "bv_decide": false
+    },
+    "Proofs.\u00abAES-GCM\u00bb.AESHWEncryptSym": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/AES-GCM/AESHWEncryptSym.lean",
+      "bv_decide": false
+    },
+    "Proofs.\u00abAES-GCM\u00bb.GCM": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/AES-GCM/GCM.lean",
+      "bv_decide": false
+    },
+    "Proofs.\u00abAES-GCM\u00bb.GCMGmultV8Sym": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/AES-GCM/GCMGmultV8Sym.lean",
+      "bv_decide": true
+    },
+    "Proofs.\u00abAES-GCM\u00bb.GCMInitV8Pre": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/AES-GCM/GCMInitV8Pre.lean",
+      "bv_decide": false
+    },
+    "Proofs.\u00abAES-GCM\u00bb.GCMInitV8Sym": {
+      "path": "$ROOT/artifacts/LNSym/Proofs/AES-GCM/GCMInitV8Sym.lean",
+      "bv_decide": true
+    },
+    "Specs": {
+      "path": "$ROOT/artifacts/LNSym/Specs.lean",
+      "bv_decide": false
+    },
+    "Specs.AESArm": {
+      "path": "$ROOT/artifacts/LNSym/Specs/AESArm.lean",
+      "bv_decide": false
+    },
+    "Specs.AESCommon": {
+      "path": "$ROOT/artifacts/LNSym/Specs/AESCommon.lean",
+      "bv_decide": false
+    },
+    "Specs.AESV8": {
+      "path": "$ROOT/artifacts/LNSym/Specs/AESV8.lean",
+      "bv_decide": false
+    },
+    "Specs.GCM": {
+      "path": "$ROOT/artifacts/LNSym/Specs/GCM.lean",
+      "bv_decide": false
+    },
+    "Specs.GCMV8": {
+      "path": "$ROOT/artifacts/LNSym/Specs/GCMV8.lean",
+      "bv_decide": false
+    },
+    "Specs.SHA512": {
+      "path": "$ROOT/artifacts/LNSym/Specs/SHA512.lean",
+      "bv_decide": false
+    },
+    "Specs.SHA512Common": {
+      "path": "$ROOT/artifacts/LNSym/Specs/SHA512Common.lean",
+      "bv_decide": false
+    },
+    "Specs.Specs": {
+      "path": "$ROOT/artifacts/LNSym/Specs/Specs.lean",
+      "bv_decide": false
+    },
+    "Arm": {
+      "path": "$ROOT/artifacts/LNSym/Arm.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Attr": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Attr.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.BVDecideEnums": {
+      "path": "$ROOT/artifacts/LNSym/Arm/BVDecideEnums.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.BitVec": {
+      "path": "$ROOT/artifacts/LNSym/Arm/BitVec.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Cfg.Cfg": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Cfg/Cfg.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Cosim": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Cosim.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Decode": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Decode.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Decode.BR": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Decode/BR.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Decode.DPI": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Decode/DPI.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Decode.DPR": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Decode/DPR.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Decode.DPSFP": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Decode/DPSFP.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Decode.LDST": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Decode/LDST.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Exec": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Exec.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.FromMathlib": {
+      "path": "$ROOT/artifacts/LNSym/Arm/FromMathlib.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.BR.Compare_branch": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/BR/Compare_branch.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.BR.Cond_branch_imm": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/BR/Cond_branch_imm.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.BR.Hints": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/BR/Hints.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.BR.Insts": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/BR/Insts.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.BR.Uncond_branch_imm": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/BR/Uncond_branch_imm.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.BR.Uncond_branch_reg": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/BR/Uncond_branch_reg.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.Common": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/Common.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.CosimM": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/CosimM.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPI.Add_sub_imm": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPI/Add_sub_imm.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPI.Bitfield": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPI/Bitfield.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPI.Insts": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPI/Insts.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPI.Logical_imm": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPI/Logical_imm.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPI.Move_wide_imm": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPI/Move_wide_imm.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPI.PC_rel_addressing": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPI/PC_rel_addressing.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPR.Add_sub_carry": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPR/Add_sub_carry.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPR.Add_sub_shifted_reg": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPR/Add_sub_shifted_reg.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPR.Conditional_select": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPR/Conditional_select.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPR.Data_processing_one_source": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPR/Data_processing_one_source.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPR.Data_processing_three_source": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPR/Data_processing_three_source.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPR.Data_processing_two_source": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPR/Data_processing_two_source.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPR.Insts": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPR/Insts.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPR.Logical_shifted_reg": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPR/Logical_shifted_reg.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_copy": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Advanced_simd_copy.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_extract": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Advanced_simd_extract.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_modified_immediate": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Advanced_simd_modified_immediate.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_permute": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Advanced_simd_permute.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_scalar_copy": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Advanced_simd_scalar_copy.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_scalar_shift_by_immediate": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Advanced_simd_scalar_shift_by_immediate.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_shift_by_immediate": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Advanced_simd_shift_by_immediate.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_table_lookup": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Advanced_simd_table_lookup.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_three_different": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Advanced_simd_three_different.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_three_same": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Advanced_simd_three_same.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_two_reg_misc": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Advanced_simd_two_reg_misc.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Conversion_between_FP_and_Int": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Conversion_between_FP_and_Int.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Crypto_aes": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Crypto_aes.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Crypto_four_reg": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Crypto_four_reg.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Crypto_three_reg_sha512": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Crypto_three_reg_sha512.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Crypto_two_reg_sha512": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Crypto_two_reg_sha512.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.DPSFP.Insts": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Insts.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.LDST.Advanced_simd_multiple_struct": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/LDST/Advanced_simd_multiple_struct.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.LDST.Insts": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/LDST/Insts.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.LDST.Reg_imm": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/LDST/Reg_imm.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.LDST.Reg_pair": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/LDST/Reg_pair.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Insts.LDST.Reg_unscaled_imm": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Insts/LDST/Reg_unscaled_imm.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Map": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Map.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Memory.AddressNormalization": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Memory/AddressNormalization.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Memory.Attr": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Memory/Attr.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Memory.Common": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Memory/Common.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Memory.MemOmega": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Memory/MemOmega.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Memory.MemoryProofs": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Memory/MemoryProofs.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Memory.Separate": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Memory/Separate.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Memory.SeparateAutomation": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Memory/SeparateAutomation.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Memory.SeparateProofs": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Memory/SeparateProofs.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.MinTheory": {
+      "path": "$ROOT/artifacts/LNSym/Arm/MinTheory.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.State": {
+      "path": "$ROOT/artifacts/LNSym/Arm/State.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Syntax": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Syntax.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Arm.Util": {
+      "path": "$ROOT/artifacts/LNSym/Arm/Util.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.Aggregate": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/Aggregate.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.Attr": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/Attr.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.BvOmegaBench": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/BvOmegaBench.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.CSE": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/CSE.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.ClearNamed": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/ClearNamed.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.Common": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/Common.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.FetchAndDecode": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/FetchAndDecode.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.IntroHyp": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/IntroHyp.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.Name": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/Name.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.PruneUpdates": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/PruneUpdates.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.PruneUpdatesLogic": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/PruneUpdatesLogic.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.Rename": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/Rename.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.Simp": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/Simp.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.SkipProof": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/SkipProof.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.StepThms": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/StepThms.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.Sym": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/Sym.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.Sym.AxEffects": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/Sym/AxEffects.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.Sym.Common": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/Sym/Common.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.Sym.Context": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/Sym/Context.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.Sym.LCtxSearch": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/Sym/LCtxSearch.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.Sym.MemoryEffects": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/Sym/MemoryEffects.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.Sym.ProgramInfo": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/Sym/ProgramInfo.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.SymBlock": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/SymBlock.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tactics.VCGen": {
+      "path": "$ROOT/artifacts/LNSym/Tactics/VCGen.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    }
+  },
+  "observed_expanded": true,
+  "observed_unresolved": []
+}

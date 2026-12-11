@@ -1,0 +1,2 @@
+{"counts": {"kernel": 5, "bv_decide": 0, "native_decide": 1, "custom_axiom": 0, "kernel_skipped": 0, "sorry": 1}, "profiles": {"C3": 5, "C2": 1, "C0": 1}, "crosschecks": {"count": 1, "mismatches": 0}}
+Policy rejected 1 theorem(s): counter8_en.Verify.auto_assert_0

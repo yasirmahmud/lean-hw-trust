@@ -1,0 +1,151 @@
+{
+  "batches": [
+    {
+      "crosschecks": 1,
+      "mismatches": 0,
+      "modules": [
+        "ConflictA"
+      ],
+      "stem": "closure-batch-0"
+    },
+    {
+      "crosschecks": 1,
+      "mismatches": 0,
+      "modules": [
+        "ConflictB"
+      ],
+      "stem": "closure-batch-1"
+    }
+  ],
+  "counts": {
+    "bv_decide": 0,
+    "custom_axiom": 2,
+    "kernel": 0,
+    "kernel_skipped": 0,
+    "native_decide": 0,
+    "sorry": 0
+  },
+  "counts_by_kind": {
+    "documented": {
+      "bv_decide": 0,
+      "custom_axiom": 2,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "supplemental": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "counts_by_module": {
+    "ConflictA": {
+      "bv_decide": 0,
+      "custom_axiom": 1,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "ConflictB": {
+      "bv_decide": 0,
+      "custom_axiom": 1,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "crosschecks": {
+    "count": 2,
+    "mismatches": 0
+  },
+  "custom_axioms": {
+    "sharedFixtureAxiom": [
+      {
+        "module": "ConflictA",
+        "theorem": "conflictATheorem"
+      },
+      {
+        "module": "ConflictB",
+        "theorem": "conflictBTheorem"
+      }
+    ]
+  },
+  "documented_modules": [
+    "ConflictA",
+    "ConflictB"
+  ],
+  "exit_code": 1,
+  "generated_excluded": 0,
+  "import_conflict_splits": [
+    {
+      "import": "ConflictB",
+      "moved": [
+        "ConflictB"
+      ],
+      "other": "ConflictA"
+    }
+  ],
+  "kernel_skipped": [],
+  "missing_sources": [],
+  "modules": [
+    "ConflictA",
+    "ConflictB"
+  ],
+  "native_impl_findings": [],
+  "project": "$ROOT/tools/lean-hw-audit/test/fixture",
+  "runtime_seconds": 58.903,
+  "sorry_theorems": [],
+  "source_scan": {
+    "counts": {
+      "admit": 0,
+      "axiom_decl": 3,
+      "bv_decide": 0,
+      "debug_skipKernelTC": 1,
+      "decide_native": 0,
+      "extern_attr": 0,
+      "implemented_by": 1,
+      "maxHeartbeats_0": 0,
+      "native_decide": 1,
+      "ofReduceBool": 0,
+      "sorry": 1,
+      "unsafe_decl": 0
+    },
+    "files": [
+      {
+        "counts": {
+          "axiom_decl": 1
+        },
+        "file": "$ROOT/tools/lean-hw-audit/test/fixture/ConflictA.lean"
+      },
+      {
+        "counts": {
+          "axiom_decl": 1
+        },
+        "file": "$ROOT/tools/lean-hw-audit/test/fixture/ConflictB.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1,
+          "native_decide": 1
+        },
+        "file": "$ROOT/tools/lean-hw-audit/test/fixture/NativeFixture.lean"
+      },
+      {
+        "counts": {
+          "axiom_decl": 1,
+          "debug_skipKernelTC": 1,
+          "sorry": 1
+        },
+        "file": "$ROOT/tools/lean-hw-audit/test/fixture/WeakFixture.lean"
+      }
+    ],
+    "lean_files": 4
+  }
+}

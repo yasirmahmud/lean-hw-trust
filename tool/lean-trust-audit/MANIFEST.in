@@ -1,0 +1,5 @@
+include LICENSE README.md CHANGELOG.md CONTRIBUTING.md VALIDATION.md
+recursive-include tests *.py *.lean *.toml lean-toolchain
+recursive-include examples *.yml
+include action.yml
+recursive-include validation *.json *.txt

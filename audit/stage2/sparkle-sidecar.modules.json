@@ -1,0 +1,82 @@
+{
+  "queries": [
+    {
+      "target": "SparkleProofs",
+      "exit": 0,
+      "modules": [
+        "SparkleProofs.Control.LQRDesign",
+        "SparkleProofs.Control.Transport",
+        "SparkleProofs.Control.Precision",
+        "SparkleProofs.Control.EstimatorDesign",
+        "SparkleProofs.Control.PIDDesign",
+        "SparkleProofs.Control.QuantizedGains",
+        "SparkleProofs.Control.StepError",
+        "SparkleProofs.Control.HinfTransport",
+        "SparkleProofs.Control.AlgebraicRewrite",
+        "SparkleProofs.Retype.Falsify",
+        "SparkleProofs.Retype.FixedPointTransport",
+        "SparkleProofs.Hft.MarketMaking",
+        "SparkleProofs.Retype.HftTransport",
+        "SparkleProofs"
+      ]
+    }
+  ],
+  "modules": {
+    "SparkleProofs": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs.lean",
+      "bv_decide": false
+    },
+    "SparkleProofs.Control.AlgebraicRewrite": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs/Control/AlgebraicRewrite.lean",
+      "bv_decide": false
+    },
+    "SparkleProofs.Control.EstimatorDesign": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs/Control/EstimatorDesign.lean",
+      "bv_decide": false
+    },
+    "SparkleProofs.Control.HinfTransport": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs/Control/HinfTransport.lean",
+      "bv_decide": false
+    },
+    "SparkleProofs.Control.LQRDesign": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs/Control/LQRDesign.lean",
+      "bv_decide": false
+    },
+    "SparkleProofs.Control.PIDDesign": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs/Control/PIDDesign.lean",
+      "bv_decide": false
+    },
+    "SparkleProofs.Control.Precision": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs/Control/Precision.lean",
+      "bv_decide": false
+    },
+    "SparkleProofs.Control.QuantizedGains": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs/Control/QuantizedGains.lean",
+      "bv_decide": false
+    },
+    "SparkleProofs.Control.StepError": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs/Control/StepError.lean",
+      "bv_decide": false
+    },
+    "SparkleProofs.Control.Transport": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs/Control/Transport.lean",
+      "bv_decide": false
+    },
+    "SparkleProofs.Hft.MarketMaking": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs/Hft/MarketMaking.lean",
+      "bv_decide": false
+    },
+    "SparkleProofs.Retype.Falsify": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs/Retype/Falsify.lean",
+      "bv_decide": false
+    },
+    "SparkleProofs.Retype.FixedPointTransport": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs/Retype/FixedPointTransport.lean",
+      "bv_decide": true
+    },
+    "SparkleProofs.Retype.HftTransport": {
+      "path": "$ROOT/artifacts/sparkle/proofs/SparkleProofs/Retype/HftTransport.lean",
+      "bv_decide": false
+    }
+  }
+}

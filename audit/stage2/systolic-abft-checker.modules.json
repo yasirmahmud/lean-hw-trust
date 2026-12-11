@@ -1,0 +1,12 @@
+{
+  "queries": [],
+  "modules": {
+    "AbftChecker": {
+      "path": "AbftChecker.lean",
+      "bv_decide": false,
+      "direct": true
+    }
+  },
+  "observed_expanded": true,
+  "observed_unresolved": []
+}

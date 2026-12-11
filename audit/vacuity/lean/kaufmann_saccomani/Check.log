@@ -1,0 +1,4 @@
+'Amulet.is_multiplier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ is_multiplier._native.native_decide.ax_1_1]

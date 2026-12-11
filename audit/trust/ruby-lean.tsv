@@ -1,0 +1,970 @@
+BirdMeertens.Adder.sklansky.eq_def	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.Sig.or.inj	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.Sig.xor.inj	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.foldl_later	BirdMeertens.Adder	documented	propext,Quot.sound
+BirdMeertens.Adder.scan1.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.carries.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.val.eq_2	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.scan_map_fusion	BirdMeertens.Adder	documented	Quot.sound
+BirdMeertens.Adder.sklansky.eq_2	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.Sig.and.sizeOf_spec	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.scanl_ne_nil	BirdMeertens.Adder	documented	propext
+BirdMeertens.Adder.sklansky_depth	BirdMeertens.Adder	documented	propext,Quot.sound
+BirdMeertens.Adder.scanl_assoc	BirdMeertens.Adder	documented	propext
+BirdMeertens.Adder.carry.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.row.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.row_fullAdd	BirdMeertens.Adder	documented	Quot.sound,propext
+BirdMeertens.Adder.map_sumBitsNet	BirdMeertens.Adder	documented	propext
+BirdMeertens.Adder.claNet.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.row_eq_scan	BirdMeertens.Adder	documented	propext
+BirdMeertens.Adder.map_scanl_carryNet	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.serial_depth	BirdMeertens.Adder	documented	propext,Quot.sound
+BirdMeertens.Adder.val.eq_def	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.refine_cla_from_ripple_carry	BirdMeertens.Adder	documented	Quot.sound,propext
+BirdMeertens.Adder.length_scanl	BirdMeertens.Adder	documented	propext
+BirdMeertens.Adder.scan_fusion	BirdMeertens.Adder	documented	Quot.sound,propext
+BirdMeertens.Adder.Sig.const.inj	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.carries_eq_ripple	BirdMeertens.Adder	documented	Quot.sound,propext,Classical.choice
+BirdMeertens.Adder.Sig.brecOn.eq	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.cla.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.Sig.xor.sizeOf_spec	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.carry_eq_ev	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.map_prefixNet	BirdMeertens.Adder	documented	propext,Quot.sound
+BirdMeertens.Adder.carryOut.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.carryOut_cons	BirdMeertens.Adder	documented	propext,Classical.choice,Quot.sound
+BirdMeertens.Adder.val_sumBits_ripple	BirdMeertens.Adder	documented	Quot.sound,propext
+BirdMeertens.Adder.sklansky.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.sumBitsNet.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.Sig.const.sizeOf_spec	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.claNet_correct	BirdMeertens.Adder	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Adder.length_cla	BirdMeertens.Adder	documented	Quot.sound,propext,Classical.choice
+BirdMeertens.Adder.sumBits.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.carryOut_eq_foldl	BirdMeertens.Adder	documented	Quot.sound,propext,Classical.choice
+BirdMeertens.Adder.cla_correct	BirdMeertens.Adder	documented	Quot.sound,propext,Classical.choice
+BirdMeertens.Adder.scanl_append	BirdMeertens.Adder	documented	propext
+BirdMeertens.Adder.Sig.input.sizeOf_spec	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.later.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.snoc.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.fullAdd.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.rippleNet.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.scan1.eq_2	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.val.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.row.eq_def	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.Sig.and.injEq	BirdMeertens.Adder	documented	propext
+BirdMeertens.Adder.adder.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.Sig.or.sizeOf_spec	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.Sig.and.inj	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.Sig.or.injEq	BirdMeertens.Adder	documented	propext
+BirdMeertens.Adder.Sig.input.injEq	BirdMeertens.Adder	documented	propext
+BirdMeertens.Adder.row.eq_2	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.dot_assoc	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.Sig.input.inj	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.lt_two_pow_levels	BirdMeertens.Adder	documented	propext,Quot.sound
+BirdMeertens.Adder.prefixNet.eq_1	BirdMeertens.Adder	documented	
+BirdMeertens.Adder.sumBits_cons	BirdMeertens.Adder	documented	Quot.sound,propext
+BirdMeertens.Adder.Sig.xor.injEq	BirdMeertens.Adder	documented	propext
+BirdMeertens.Adder.scan1_append	BirdMeertens.Adder	documented	propext
+BirdMeertens.Adder.carries_eq_prefixNet	BirdMeertens.Adder	documented	Quot.sound,propext,Classical.choice
+BirdMeertens.Adder.prefixNet_eq_scan1	BirdMeertens.Adder	documented	Quot.sound,propext
+BirdMeertens.Adder.sklansky_eq_scan1	BirdMeertens.Adder	documented	propext,Quot.sound
+BirdMeertens.Adder.prefixNet_depth	BirdMeertens.Adder	documented	propext,Quot.sound
+BirdMeertens.Adder.rippleNet_correct	BirdMeertens.Adder	documented	propext,Quot.sound
+BirdMeertens.Adder.getLast?_scanl	BirdMeertens.Adder	documented	propext
+BirdMeertens.Adder.Sig.const.injEq	BirdMeertens.Adder	documented	propext
+BirdMeertens.Adder.map_sklansky	BirdMeertens.Adder	documented	propext,Quot.sound
+BirdMeertens.CRC.toPoly_byteStep	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.foldl_horner	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.mod_fusion	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.bit_true	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.msgPoly_bitsOf	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.table.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound
+BirdMeertens.CRC.bit_false	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.toPoly_shiftLeft_one	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.tableStep.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound
+BirdMeertens.CRC.msgPoly.eq_2	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.byteStep_eq_tableStep	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.crc8_rtl_correct	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice,MARK.bv_decide,BirdMeertens.CRC.crc8Next_eq_lfsrStep._native.bv_decide.ax_1_7
+BirdMeertens.CRC.gen_monic	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.fold_map	BirdMeertens.CRC	documented	Quot.sound,propext
+BirdMeertens.CRC.bit.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.lfsr_from	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.crcBytes_eq_table	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.toPoly_zero	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.crc_eq_lfsr	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.crcFast.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound
+BirdMeertens.CRC.degree_gen	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.bit_xor	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.toPoly_injective	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.lfsrStep.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound
+BirdMeertens.CRC.modByMonic_mul_X_add	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.tableVec.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound
+BirdMeertens.CRC.horner.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.toPoly.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.toPoly_modByMonic	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.toPoly_xor	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.crcFast_correct	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.crc8Next.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound
+BirdMeertens.CRC.bitsOf.eq_1	BirdMeertens.CRC	documented	propext
+BirdMeertens.CRC.refine_fusion	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.hornerShift.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.msgPoly.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.fold_concat	BirdMeertens.CRC	documented	Quot.sound,propext
+BirdMeertens.CRC.crc8Next_eq_lfsrStep	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice,MARK.bv_decide,BirdMeertens.CRC.crc8Next_eq_lfsrStep._native.bv_decide.ax_1_7
+BirdMeertens.CRC.toPoly_lfsrStep	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.smbus_check	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.lookup_eq_table	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.xmodem_check	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.coeff_toPoly	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.foldl_hornerShift	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.lookup.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound
+BirdMeertens.CRC.foldl_fusion	BirdMeertens.CRC	documented	Quot.sound
+BirdMeertens.CRC.gen_crc8	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.shift_fusion	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.horner_rule	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.msgPoly.eq_def	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.char_two	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.degree_toPoly_lt	BirdMeertens.CRC	documented	Quot.sound,propext,Classical.choice
+BirdMeertens.CRC.gen.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.CRC.byteStep.eq_1	BirdMeertens.CRC	documented	propext,Quot.sound
+BirdMeertens.CRC.toPoly_mul_X_pow	BirdMeertens.CRC	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.fold_promotion	BirdMeertens.Kadane	documented	Quot.sound,propext
+BirdMeertens.scanl.eq_2	BirdMeertens.Kadane	documented	
+BirdMeertens.maxL_cons	BirdMeertens.Kadane	documented	
+BirdMeertens.tails.eq_2	BirdMeertens.Kadane	documented	
+BirdMeertens.le_maxL_scanl	BirdMeertens.Kadane	documented	propext,Quot.sound
+BirdMeertens.maxL_nil	BirdMeertens.Kadane	documented	
+BirdMeertens.maxL_nonneg	BirdMeertens.Kadane	documented	propext,Quot.sound
+BirdMeertens.scanl.eq_1	BirdMeertens.Kadane	documented	
+BirdMeertens.sum.eq_1	BirdMeertens.Kadane	documented	
+BirdMeertens.map_promotion	BirdMeertens.Kadane	documented	Quot.sound,propext
+BirdMeertens.inits.eq_1	BirdMeertens.Kadane	documented	
+BirdMeertens.odot.eq_1	BirdMeertens.Kadane	documented	
+BirdMeertens.fold_scan_fusion	BirdMeertens.Kadane	documented	Quot.sound,propext
+BirdMeertens.concat.eq_1	BirdMeertens.Kadane	documented	
+BirdMeertens.sum_le_maxL_tails	BirdMeertens.Kadane	documented	propext,Quot.sound
+BirdMeertens.mss_eq_kadane	BirdMeertens.Kadane	documented	Quot.sound,propext
+BirdMeertens.tails.eq_1	BirdMeertens.Kadane	documented	
+BirdMeertens.fold_scan_fusion_acc	BirdMeertens.Kadane	documented	propext,Quot.sound
+BirdMeertens.horner_acc	BirdMeertens.Kadane	documented	propext,Quot.sound
+BirdMeertens.tails.eq_def	BirdMeertens.Kadane	documented	
+BirdMeertens.horner	BirdMeertens.Kadane	documented	Quot.sound,propext
+BirdMeertens.inits.eq_def	BirdMeertens.Kadane	documented	
+BirdMeertens.scan_lemma	BirdMeertens.Kadane	documented	Quot.sound,propext
+BirdMeertens.inits.eq_2	BirdMeertens.Kadane	documented	
+BirdMeertens.maxL_append	BirdMeertens.Kadane	documented	propext,Quot.sound
+BirdMeertens.map_distrib	BirdMeertens.Kadane	documented	Quot.sound,propext
+BirdMeertens.sum_cons	BirdMeertens.Kadane	documented	
+BirdMeertens.scanl.eq_def	BirdMeertens.Kadane	documented	
+BirdMeertens.Sorters.altAux_quad	BirdMeertens.Sorters	documented	propext,Classical.choice,Quot.sound
+BirdMeertens.Sorters.evensIdx.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.fly.eq_2	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.interleave.eq_2	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.ilv_oddsRev	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.que_congr	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.length_evensIdx	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.LP.altAux	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.oddsIdx_interleave	BirdMeertens.Sorters	documented	propext,Classical.choice,Quot.sound
+BirdMeertens.Sorters.unriffle_quad	BirdMeertens.Sorters	documented	propext,Classical.choice,Quot.sound
+BirdMeertens.Sorters.evensIdx.eq_def	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.mid_altAux_cons4	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.oddsIdx_append	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.parl_append	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.getElem?_oddsIdx	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.mergeOE.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.mergeOE.eq_def	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.vfly.eq_def	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.getElem?_evensIdx	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.riffle_unriffle	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.riffle.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.hrep.eq_1	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.qfly_eq_fly	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.interleave.eq_3	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.interleave.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.LP.que	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.bfly.eq_def	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.swapPairs.eq_def	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.LP.mergeOE	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.que_ilv	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.LP.bfly	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.two_congr	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.parl.eq_1	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.alt.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.drop_length_sub_one'	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.sortB_eq	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.riffle_append	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.ilv_unriffle_riffle'	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.sortB.eq_2	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.LP.parl	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.oddsRev.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.bfly.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.unriffle_riffle	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.LP.two	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.qfly.eq_3	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.two_seq	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.sortOE_eq	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.ilv.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.length_riffle	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.oddsIdx.eq_def	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.EqOn.of_eq	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.mergeOE.eq_2	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.interleave_append	BirdMeertens.Sorters	documented	propext,Classical.choice,Quot.sound
+BirdMeertens.Sorters.LP.reverse	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.hrep.eq_def	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.unriffle_interleave	BirdMeertens.Sorters	documented	propext,Classical.choice,Quot.sound
+BirdMeertens.Sorters.evens_swapPairs	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.evensIdx_append	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.LP.unriffle	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.qfly.eq_def	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.qfly.eq_2	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.vfly_eq_fly	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.hrep_congr	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.LP.alt	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.evens.eq_def	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.ilv_riffle_two_riffle	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.qfly.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.quad.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.interleave_swap	BirdMeertens.Sorters	documented	propext,Classical.choice,Quot.sound
+BirdMeertens.Sorters.ilv_unriffle_two_unriffle	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.interleave_evensIdx_oddsIdx	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.sortB.eq_def	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.mergeB.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.bfly_eq_fly	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.LP.evens	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.fly.eq_1	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.que_seq	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.qfly_eq_unriffle_mergeOE	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.hrep.eq_2	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.getElem?_unriffle	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.LP.ilv	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.altAux.eq_def	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.que.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.vfly.eq_3	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.mergeOE_eq_fly	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.getElem?_riffle	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.two_append	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.length_quad_parts	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.LP.id	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.LP.sortB	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.fly.eq_def	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.getElem?_parl	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.eq_quad	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.vfly.eq_2	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.ilv_riffle_unriffle	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.ilv_riffle	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.mid_mid	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.bfly_reverse	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.ilv_two	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.LP.vfly	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.LP.riffle	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.unriffle.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.unriffle_reverse	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.sortB.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.LP.qfly	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.evens.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.mid_cons	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.mergeOE.eq_3	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.sortV_eq	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.reverse_interleave	BirdMeertens.Sorters	documented	propext,Classical.choice,Quot.sound
+BirdMeertens.Sorters.bfly.eq_3	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.bfly.eq_2	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.fly.eq_3	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.length_unriffle	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.unriffle_append	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.evensIdx.eq_2	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.swapPairs.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.LP.vee	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.alt_ilv_unriffle_ilv_rev	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.vfly.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.ext_getElem?_of_length	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.vfly_eq_unriffle_mergeB	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.ilv_seq	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.ilv_congr	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.length_oddsIdx	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.oddsIdx.eq_2	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.altAux.eq_2	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.sortQ_eq	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.LP.seq	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.getElem?_interleave	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.two.eq_1	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.swapPairs.eq_2	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.evens_altAux	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.altAux.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.LP.mid	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.parl_reverse	BirdMeertens.Sorters	documented	Quot.sound,propext
+BirdMeertens.Sorters.evensIdx_interleave	BirdMeertens.Sorters	documented	propext,Classical.choice,Quot.sound
+BirdMeertens.Sorters.LP.hrep	BirdMeertens.Sorters	documented	
+BirdMeertens.Sorters.mid_altAux_quad	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.evens.eq_2	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.two_riffle_unriffle	BirdMeertens.Sorters	documented	propext,Quot.sound,Classical.choice
+BirdMeertens.Sorters.length_interleave	BirdMeertens.Sorters	documented	propext,Quot.sound
+BirdMeertens.Sorters.oddsIdx.eq_1	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.interleave.eq_def	BirdMeertens.Sorters	documented	propext
+BirdMeertens.Sorters.seq_apply	BirdMeertens.Sorters	documented	
+Ruby.Circuit.eval_bfly	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.eval_vfly	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.sortQ.eq_1	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.eval_sortOE	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.eval_que	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.eval_idC	Ruby.Combinators	documented	
+Ruby.Circuit.eval_sortV	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.sortV.eq_1	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.eval_evens	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.hrep.eq_2	Ruby.Combinators	documented	
+Ruby.Circuit.hrep.eq_1	Ruby.Combinators	documented	
+Ruby.Circuit.hrep.eq_def	Ruby.Combinators	documented	
+Ruby.Circuit.eval_sortQ	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.eval_mergeOE	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.eval_parl	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.eval_ilv	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.eval_vee	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.eval_hrep	Ruby.Combinators	documented	Quot.sound
+Ruby.Circuit.eval_sortB	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Wiring.midJoin.eq_1	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.eval_two	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.eval_qfly	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.eval_midEvens	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Wiring.mk.congr_simp	Ruby.Combinators	documented	
+Ruby.Circuit.midEvens.eq_1	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Wiring.midSplit.eq_1	Ruby.Combinators	documented	propext,Quot.sound
+Ruby.Circuit.brecOn.eq	Ruby.Core	documented	
+Ruby.Circuit.latency.eq_def	Ruby.Core	documented	propext
+Ruby.Circuit.eval.eq_3	Ruby.Core	documented	
+Ruby.Circuit.wire.sizeOf_spec	Ruby.Core	documented	
+Ruby.Wiring.mk.sizeOf_spec	Ruby.Core	documented	
+Ruby.Circuit.prim.inj	Ruby.Core	documented	
+Ruby.Circuit.evalS.eq_2	Ruby.Core	documented	propext
+Ruby.Circuit.map.injEq	Ruby.Core	documented	propext
+Ruby.Circuit.seq.injEq	Ruby.Core	documented	propext
+Ruby.Circuit.prim.injEq	Ruby.Core	documented	propext
+Ruby.Prim.fdce.sizeOf_spec	Ruby.Core	documented	
+Ruby.Circuit.eval.eq_2	Ruby.Core	documented	
+Ruby.Circuit.eval_prim	Ruby.Core	documented	
+Ruby.Circuit.eval.eq_5	Ruby.Core	documented	
+Ruby.Dir.beside.sizeOf_spec	Ruby.Core	documented	
+Ruby.Circuit.latency.eq_3	Ruby.Core	documented	propext
+Ruby.Circuit.par.injEq	Ruby.Core	documented	propext
+Ruby.Circuit.eval_map	Ruby.Core	documented	
+Ruby.Circuit.seq.inj	Ruby.Core	documented	
+Ruby.Circuit.evalS.eq_3	Ruby.Core	documented	propext
+Ruby.Circuit.eval.eq_1	Ruby.Core	documented	
+Ruby.Circuit.latency.eq_1	Ruby.Core	documented	propext
+Ruby.Circuit.seq.sizeOf_spec	Ruby.Core	documented	
+Ruby.Prim.carry4.sizeOf_spec	Ruby.Core	documented	
+Ruby.Circuit.Prim.evalS_sample	Ruby.Core	documented	propext,Quot.sound
+Ruby.Circuit.evalS.eq_4	Ruby.Core	documented	propext
+Ruby.Circuit.eval_seq	Ruby.Core	documented	
+Ruby.Circuit.par.sizeOf_spec	Ruby.Core	documented	
+Ruby.Circuit.latency.eq_4	Ruby.Core	documented	propext
+Ruby.Circuit.evalS_sample	Ruby.Core	documented	propext,Quot.sound
+Ruby.Circuit.prim.sizeOf_spec	Ruby.Core	documented	
+Ruby.Circuit.map.sizeOf_spec	Ruby.Core	documented	
+Ruby.Dir.ofNat_ctorIdx	Ruby.Core	documented	
+Ruby.Prim.lut.inj	Ruby.Core	documented	
+Ruby.Circuit.evalS.eq_1	Ruby.Core	documented	propext
+Ruby.Circuit.map.inj	Ruby.Core	documented	
+Ruby.Circuit.evalS.eq_5	Ruby.Core	documented	propext
+Ruby.Circuit.latency.eq_2	Ruby.Core	documented	propext
+Ruby.Wiring.natural	Ruby.Core	documented	
+Ruby.Circuit.wire.inj	Ruby.Core	documented	
+Ruby.Circuit.latency.eq_5	Ruby.Core	documented	propext
+Ruby.Circuit.eval_par	Ruby.Core	documented	
+Ruby.Dir.overlay.sizeOf_spec	Ruby.Core	documented	
+Ruby.Circuit.eval.eq_4	Ruby.Core	documented	
+Ruby.Circuit.eval.eq_def	Ruby.Core	documented	
+Ruby.Circuit.wire.injEq	Ruby.Core	documented	propext
+Ruby.Circuit.evalS.eq_def	Ruby.Core	documented	propext
+Ruby.Wiring.mk.inj	Ruby.Core	documented	
+Ruby.Circuit.par.inj	Ruby.Core	documented	
+Ruby.Dir.below.sizeOf_spec	Ruby.Core	documented	
+Ruby.Prim.lut.injEq	Ruby.Core	documented	propext
+Ruby.Circuit.eval_wire	Ruby.Core	documented	
+Ruby.Wiring.mk.injEq	Ruby.Core	documented	propext
+Ruby.Prim.lut.sizeOf_spec	Ruby.Core	documented	
+Ruby.Circuit.sortB.eq_1	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.qfly.eq_1	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.sortB.eq_2	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.mergeOE.eq_def	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_sortV	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.tri.eq_def	Ruby.Latency	documented	
+Ruby.Circuit.latency_sortOE	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_col	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_bfly	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_vee	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_sortB	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_fst	Ruby.Latency	documented	propext
+Ruby.Circuit.sortOE.eq_def	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_seq	Ruby.Latency	documented	propext
+Ruby.Circuit.latency_qfly	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_mergeOE	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.sortB.eq_def	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.tri.eq_1	Ruby.Latency	documented	
+Ruby.Circuit.vfly.eq_def	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.vfly.eq_3	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_hrep	Ruby.Latency	documented	propext
+Ruby.Circuit.latency_snd	Ruby.Latency	documented	propext
+Ruby.Circuit.bfly.eq_3	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.qfly.eq_2	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.vfly.eq_2	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.mergeOE.eq_3	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_parl	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.midEvens.congr_simp	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.tri.eq_2	Ruby.Latency	documented	
+Ruby.Circuit.latency_evens	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.sortOE.eq_2	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.vfly.eq_1	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_sortQ	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_que	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.bfly.eq_def	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_seq_wire	Ruby.Latency	documented	propext
+Ruby.Circuit.two_mul_tri	Ruby.Latency	documented	propext
+Ruby.Circuit.bfly.eq_1	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.sortOE.eq_1	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_ilv	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_two	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_map	Ruby.Latency	documented	propext
+Ruby.Circuit.latency_wire_seq	Ruby.Latency	documented	propext
+Ruby.Circuit.latency_idC	Ruby.Latency	documented	propext
+Ruby.Circuit.qfly.eq_3	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_midEvens	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_par	Ruby.Latency	documented	propext
+Ruby.Circuit.latency_wire	Ruby.Latency	documented	propext
+Ruby.Circuit.bfly.eq_2	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.mergeOE.eq_1	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.qfly.eq_def	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.mergeOE.eq_2	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.latency_vfly	Ruby.Latency	documented	propext,Quot.sound
+Ruby.Circuit.lutCount.eq_4	Ruby.Layout	documented	propext
+Ruby.Circuit.kinds.eq_5	Ruby.Layout	documented	
+Ruby.Site.lut.sizeOf_spec	Ruby.Layout	documented	
+Ruby.Circuit.sites.eq_5	Ruby.Layout	documented	
+Ruby.Circuit.lutCount.eq_3	Ruby.Layout	documented	propext
+Ruby.Site.ff.sizeOf_spec	Ruby.Layout	documented	
+Ruby.Circuit.lutSites.eq_1	Ruby.Layout	documented	
+Ruby.Circuit.size.eq_3	Ruby.Layout	documented	
+Ruby.Circuit.sites.eq_2	Ruby.Layout	documented	
+Ruby.Circuit.sites.eq_7	Ruby.Layout	documented	
+Ruby.Circuit.kinds.eq_1	Ruby.Layout	documented	
+Ruby.Circuit.mul_add_le	Ruby.Layout	documented	propext
+Ruby.Circuit.kinds.eq_2	Ruby.Layout	documented	
+Ruby.Circuit.lut_sites_fill	Ruby.Layout	documented	propext,Quot.sound,Classical.choice
+Ruby.Circuit.sites.eq_1	Ruby.Layout	documented	
+Ruby.Circuit.sites.eq_4	Ruby.Layout	documented	
+Ruby.Site.carry.sizeOf_spec	Ruby.Layout	documented	
+Ruby.Circuit.kind_mem_kinds	Ruby.Layout	documented	propext,Quot.sound
+Ruby.Prim.footprint.eq_3	Ruby.Layout	documented	
+Ruby.Circuit.InBox.eq_1	Ruby.Layout	documented	
+Ruby.Circuit.size.eq_5	Ruby.Layout	documented	
+Ruby.Prim.size.eq_2	Ruby.Layout	documented	
+Ruby.Circuit.size.eq_4	Ruby.Layout	documented	
+Ruby.Circuit.lutCount.eq_5	Ruby.Layout	documented	propext
+Ruby.Prim.footprint_nodup	Ruby.Layout	documented	propext
+Ruby.Prim.size.eq_1	Ruby.Layout	documented	
+Ruby.Prim.footprint.eq_1	Ruby.Layout	documented	
+Ruby.Circuit.lutCount.eq_2	Ruby.Layout	documented	propext
+Ruby.Prim.footprint.eq_2	Ruby.Layout	documented	
+Ruby.Circuit.lutCount.eq_def	Ruby.Layout	documented	propext
+Ruby.Circuit.nodup_sites	Ruby.Layout	documented	propext,Quot.sound,Classical.choice
+Ruby.Circuit.lutCount.eq_6	Ruby.Layout	documented	propext
+Ruby.Circuit.kinds.eq_3	Ruby.Layout	documented	
+Ruby.Circuit.lutCount.eq_1	Ruby.Layout	documented	propext
+Ruby.Circuit.kinds.eq_def	Ruby.Layout	documented	
+Ruby.Circuit.size.eq_def	Ruby.Layout	documented	
+Ruby.Site.ofNat_ctorIdx	Ruby.Layout	documented	
+Ruby.Circuit.sites.eq_6	Ruby.Layout	documented	
+Ruby.Circuit.size.eq_7	Ruby.Layout	documented	
+Ruby.Prim.size.eq_3	Ruby.Layout	documented	
+Ruby.Circuit.sites.eq_3	Ruby.Layout	documented	
+Ruby.Circuit.sites_inBox	Ruby.Layout	documented	propext,Quot.sound,Classical.choice
+Ruby.Circuit.sites.eq_def	Ruby.Layout	documented	
+Ruby.Circuit.length_lutSites	Ruby.Layout	documented	propext,Quot.sound
+Ruby.Prim.footprint_inBox	Ruby.Layout	documented	Quot.sound,propext,Classical.choice
+Ruby.Circuit.kinds.eq_4	Ruby.Layout	documented	
+Ruby.Circuit.size.eq_1	Ruby.Layout	documented	
+Ruby.Circuit.size.eq_2	Ruby.Layout	documented	
+Ruby.Circuit.size.eq_6	Ruby.Layout	documented	
+Ruby.InstKind.carry4.inj	Ruby.Netlist	documented	
+Ruby.InstKind.lut.sizeOf_spec	Ruby.Netlist	documented	
+Ruby.Net.node.sizeOf_spec	Ruby.Netlist	documented	
+Ruby.Inst.mk.inj	Ruby.Netlist	documented	
+Ruby.NetlistState.mk.injEq	Ruby.Netlist	documented	propext
+Ruby.Net.node.inj	Ruby.Netlist	documented	
+Ruby.Net.node.injEq	Ruby.Netlist	documented	propext
+Ruby.Net.port.sizeOf_spec	Ruby.Netlist	documented	
+Ruby.InstKind.fdce.inj	Ruby.Netlist	documented	
+Ruby.NetlistState.mk.sizeOf_spec	Ruby.Netlist	documented	
+Ruby.Net.const.inj	Ruby.Netlist	documented	
+Ruby.Net.const.injEq	Ruby.Netlist	documented	propext
+Ruby.InstKind.lut.injEq	Ruby.Netlist	documented	propext
+Ruby.InstKind.carry4.injEq	Ruby.Netlist	documented	propext
+Ruby.InstKind.carry4.sizeOf_spec	Ruby.Netlist	documented	
+Ruby.Inst.mk.sizeOf_spec	Ruby.Netlist	documented	
+Ruby.InstKind.fdce.sizeOf_spec	Ruby.Netlist	documented	
+Ruby.InstKind.fdce.injEq	Ruby.Netlist	documented	propext
+Ruby.Net.const.sizeOf_spec	Ruby.Netlist	documented	
+Ruby.NetlistState.mk.inj	Ruby.Netlist	documented	
+Ruby.InstKind.lut.inj	Ruby.Netlist	documented	
+Ruby.Net.port.inj	Ruby.Netlist	documented	
+Ruby.Inst.mk.injEq	Ruby.Netlist	documented	propext
+Ruby.Net.port.injEq	Ruby.Netlist	documented	propext
+Ruby.Circuit.gen.eq_3	Ruby.NetlistLayout	documented	propext
+Ruby.Circuit.gen_sites	Ruby.NetlistLayout	documented	propext,Quot.sound
+Ruby.Circuit.gen.eq_7	Ruby.NetlistLayout	documented	propext
+Ruby.Prim.gen.eq_2	Ruby.NetlistLayout	documented	
+Ruby.Circuit.gen.eq_4	Ruby.NetlistLayout	documented	propext
+Ruby.freshBlock_sites	Ruby.NetlistLayout	documented	propext
+Ruby.EmitsSites.mapM	Ruby.NetlistLayout	documented	propext,Quot.sound
+Ruby.EmitsSites.bind	Ruby.NetlistLayout	documented	propext
+Ruby.Prim.gen.eq_1	Ruby.NetlistLayout	documented	
+Ruby.Prim.gen_sites	Ruby.NetlistLayout	documented	propext,Quot.sound
+Ruby.Circuit.gen.eq_2	Ruby.NetlistLayout	documented	propext
+Ruby.Circuit.gen.eq_6	Ruby.NetlistLayout	documented	propext
+Ruby.emitInst_sites	Ruby.NetlistLayout	documented	propext
+Ruby.EmitsSites.pure'	Ruby.NetlistLayout	documented	propext
+Ruby.Circuit.gen.eq_5	Ruby.NetlistLayout	documented	propext
+Ruby.Inst.footprint.eq_1	Ruby.NetlistLayout	documented	
+Ruby.Circuit.gen.eq_def	Ruby.NetlistLayout	documented	propext
+Ruby.Prim.gen.eq_3	Ruby.NetlistLayout	documented	
+Ruby.Circuit.gen.eq_1	Ruby.NetlistLayout	documented	propext
+Ruby.Net.val.eq_1	Ruby.NetlistSemantics	documented	
+Ruby.genOK_congr	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.allBelow_mono	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.Net.val.eq_2	Ruby.NetlistSemantics	documented	
+Ruby.Env.mk.injEq	Ruby.NetlistSemantics	documented	propext
+Ruby.setBlock_node_lt	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.allBelow_wire	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.Circuit.netlist_correct	Ruby.NetlistSemantics	documented	propext,Quot.sound,Classical.choice
+Ruby.execAll_append	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.mapM_ok	Ruby.NetlistSemantics	documented	propext,Quot.sound,Classical.choice
+Ruby.allBelow_portVal	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.allBelow_node	Ruby.NetlistSemantics	documented	propext
+Ruby.execAll_single	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.map_const_eq_fill	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.execAll.eq_1	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.genOK_bind	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.allBelow_vec	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.Env.mk.sizeOf_spec	Ruby.NetlistSemantics	documented	
+Ruby.Prim.gen_ok	Ruby.NetlistSemantics	documented	propext,Quot.sound,Classical.choice
+Ruby.setBlock_node_in	Ruby.NetlistSemantics	documented	propext,Classical.choice,Quot.sound
+Ruby.Circuit.netlist.eq_1	Ruby.NetlistSemantics	documented	propext
+Ruby.Net.val.eq_3	Ruby.NetlistSemantics	documented	
+Ruby.Shape.fill.eq_1	Ruby.NetlistSemantics	documented	
+Ruby.allBelow_pair	Ruby.NetlistSemantics	documented	propext
+Ruby.map_val_agree	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.Shape.fill.eq_2	Ruby.NetlistSemantics	documented	
+Ruby.Env.mk.inj	Ruby.NetlistSemantics	documented	
+Ruby.Shape.fill.eq_3	Ruby.NetlistSemantics	documented	
+Ruby.genOK_pure	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.map_fill	Ruby.NetlistSemantics	documented	propext,Quot.sound
+Ruby.Circuit.gen_eval	Ruby.NetlistSemantics	documented	propext,Quot.sound,Classical.choice
+Ruby.Shape.fill.eq_def	Ruby.NetlistSemantics	documented	
+Ruby.Shape.pair.inj	Ruby.Shape	documented	
+Ruby.Shape.sample_vec	Ruby.Shape	documented	
+Ruby.Shape.pair.sizeOf_spec	Ruby.Shape	documented	
+Ruby.Shape.brecOn.eq	Ruby.Shape	documented	
+Ruby.Shape.unsample.eq_1	Ruby.Shape	documented	
+Ruby.Shape.pair.injEq	Ruby.Shape	documented	propext
+Ruby.Shape.map_bit	Ruby.Shape	documented	
+Ruby.Shape.sample_unsample	Ruby.Shape	documented	Quot.sound
+Ruby.Shape.vec.sizeOf_spec	Ruby.Shape	documented	
+Ruby.Shape.map_id	Ruby.Shape	documented	propext,Quot.sound
+Ruby.Shape.unsample.eq_2	Ruby.Shape	documented	
+Ruby.Shape.sample_pair	Ruby.Shape	documented	
+Ruby.Shape.map_pair	Ruby.Shape	documented	
+Ruby.Shape.map_vec	Ruby.Shape	documented	
+Ruby.Shape.sample.eq_1	Ruby.Shape	documented	
+Ruby.Shape.unsample.eq_3	Ruby.Shape	documented	
+Ruby.Shape.bit.sizeOf_spec	Ruby.Shape	documented	
+Ruby.Shape.unsample.eq_def	Ruby.Shape	documented	
+Ruby.Shape.map_map	Ruby.Shape	documented	propext,Quot.sound
+Ruby.Shape.vec.inj	Ruby.Shape	documented	
+Ruby.Shape.vec.injEq	Ruby.Shape	documented	propext
+Ruby.Shape.sample_bit	Ruby.Shape	documented	
+Ruby.Sorter.triple.eq_1	Ruby.Sorter.Cell	documented	
+Ruby.Sorter.pair2.eq_1	Ruby.Sorter.Cell	documented	
+Ruby.Sorter.twoSorter_commutes	Ruby.Sorter.CellProof	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.wordVal.eq_1	Ruby.Sorter.CellProof	documented	propext
+Ruby.Sorter.geTile_carry	Ruby.Sorter.CellProof	documented	Quot.sound,propext
+Ruby.Sorter.col_geTile	Ruby.Sorter.CellProof	documented	Quot.sound,propext,Classical.choice
+Ruby.Sorter.eval_muxReg	Ruby.Sorter.CellProof	documented	Quot.sound,propext
+Ruby.carryChain.eq_1	Ruby.Sorter.CellProof	documented	
+Ruby.Sorter.eval_delayW	Ruby.Sorter.CellProof	documented	
+Ruby.Sorter.bitsVal_lt	Ruby.Sorter.CellProof	documented	propext,Quot.sound
+Ruby.Sorter.chunk.eq_1	Ruby.Sorter.CellProof	documented	propext,Quot.sound
+Ruby.carryChain.eq_def	Ruby.Sorter.CellProof	documented	
+Ruby.Sorter.carry_step	Ruby.Sorter.CellProof	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.bitsVal.eq_1	Ruby.Sorter.CellProof	documented	propext
+Ruby.Sorter.carryChain_ge	Ruby.Sorter.CellProof	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.eval_geC	Ruby.Sorter.CellProof	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.carryChain_shift	Ruby.Sorter.CellProof	documented	
+Ruby.Sorter.catBits_chunk	Ruby.Sorter.CellProof	documented	propext,Quot.sound
+Ruby.Sorter.col_geTile_cyinit	Ruby.Sorter.CellProof	documented	Quot.sound,propext
+Ruby.get4.eq_1	Ruby.Sorter.CellProof	documented	
+Ruby.Sorter.bitsVal.eq_def	Ruby.Sorter.CellProof	documented	propext
+Ruby.Sorter.bitsVal.eq_2	Ruby.Sorter.CellProof	documented	propext
+Ruby.carryChain.eq_2	Ruby.Sorter.CellProof	documented	
+Ruby.Sorter.eval_halfMin	Ruby.Sorter.CellProof	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.carryChain_congr	Ruby.Sorter.CellProof	documented	propext,Quot.sound
+Ruby.Sorter.catBits.eq_1	Ruby.Sorter.CellProof	documented	propext,Quot.sound
+Ruby.Sorter.eval_halfMax	Ruby.Sorter.CellProof	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.latency_halfMax	Ruby.Sorter.Correctness	documented	propext,Quot.sound
+Ruby.Sorter.balancedSorter_pipelined	Ruby.Sorter.Correctness	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.latency_geTile	Ruby.Sorter.Correctness	documented	propext,Quot.sound
+Ruby.Sorter.oddEvenSorter_latency	Ruby.Sorter.Correctness	documented	propext,Quot.sound
+Ruby.Sorter.periodicSorter_sorts	Ruby.Sorter.Correctness	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.oddEvenSorter_pipelined	Ruby.Sorter.Correctness	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.balancedSorter_latency	Ruby.Sorter.Correctness	documented	propext,Quot.sound
+Ruby.Sorter.latency_geC	Ruby.Sorter.Correctness	documented	propext,Quot.sound
+Ruby.Sorter.bitonicSorter_sorts	Ruby.Sorter.Correctness	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.balancedSorter_sorts	Ruby.Sorter.Correctness	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.latency_delayW	Ruby.Sorter.Correctness	documented	propext
+Ruby.Sorter.periodicSorter_pipelined	Ruby.Sorter.Correctness	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.latency_twoSorter	Ruby.Sorter.Correctness	documented	propext,Quot.sound
+Ruby.Sorter.oddEvenSorter_sorts	Ruby.Sorter.Correctness	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.periodicSorter_latency	Ruby.Sorter.Correctness	documented	propext,Quot.sound
+Ruby.Sorter.latency_halfMin	Ruby.Sorter.Correctness	documented	propext,Quot.sound
+Ruby.Sorter.bitonicSorter_latency	Ruby.Sorter.Correctness	documented	propext,Quot.sound
+Ruby.Sorter.latency_muxReg	Ruby.Sorter.Correctness	documented	propext,Quot.sound
+Ruby.Sorter.bitonicSorter_pipelined	Ruby.Sorter.Correctness	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.twoSorter.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.delayW.eq_1	Ruby.Sorter.Layout	documented	
+Ruby.Circuit.two.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_qfly	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Circuit.NoOverlap.eq_3	Ruby.Sorter.Layout	documented	
+Ruby.Circuit.idC.eq_1	Ruby.Sorter.Layout	documented	
+Ruby.Sorter.noOverlap_sortB	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.nodup_balancedSorter	Ruby.Sorter.Layout	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.lutCount_vee	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_vfly	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Circuit.NoOverlap.eq_2	Ruby.Sorter.Layout	documented	
+Ruby.Sorter.size_mergeOE	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_vee	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_bitonicSorter	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_sortOE	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_geC	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.lutCount_col_geTile	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Circuit.snd.eq_1	Ruby.Sorter.Layout	documented	
+Ruby.Circuit.NoOverlap.eq_6	Ruby.Sorter.Layout	documented	
+Ruby.Circuit.ilv.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.oddEvenSorter.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.halfMax.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_que	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_idC	Ruby.Sorter.Layout	documented	
+Ruby.Circuit.alt.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.geC.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.nodup_oddEvenSorter	Ruby.Sorter.Layout	documented	propext,Quot.sound,Classical.choice
+Ruby.Circuit.evens.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_geTile	Ruby.Sorter.Layout	documented	Quot.sound,propext
+Ruby.Sorter.lutCount_twoSorter	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_rev	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_que	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_vee	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.lutCount_sortB	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.geTile.eq_1	Ruby.Sorter.Layout	documented	Quot.sound,propext
+Ruby.Sorter.balancedSorter.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_muxReg	Ruby.Sorter.Layout	documented	Quot.sound,propext
+Ruby.Sorter.reg.eq_1	Ruby.Sorter.Layout	documented	
+Ruby.Wiring.midSplit.congr_simp	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Circuit.riffle.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Circuit.unriffle.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_midEvens	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_col	Ruby.Sorter.Layout	documented	Quot.sound,propext
+Ruby.Sorter.noOverlap_idC	Ruby.Sorter.Layout	documented	
+Ruby.Sorter.bitonicSorter_dense	Ruby.Sorter.Layout	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.size_two	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Circuit.que.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_twoSorter	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_sortB	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_parl	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_delayW	Ruby.Sorter.Layout	documented	
+Ruby.Sorter.muxLut.eq_1	Ruby.Sorter.Layout	documented	propext
+Ruby.Sorter.noOverlap_twoSorter	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.lutCount_vfly	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.balancedSorter_dense	Ruby.Sorter.Layout	documented	propext,Quot.sound,Classical.choice
+Ruby.Sorter.noOverlap_evens	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.lutCount_hrep	Ruby.Sorter.Layout	documented	propext
+Ruby.Sorter.size_delayW	Ruby.Sorter.Layout	documented	propext
+Ruby.Sorter.noOverlap_hrep	Ruby.Sorter.Layout	documented	
+Ruby.Circuit.rev.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.bitonicSorter.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.halfMin.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_mergeOE	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_parl	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Circuit.fst.eq_1	Ruby.Sorter.Layout	documented	
+Ruby.Circuit.NoOverlap.eq_5	Ruby.Sorter.Layout	documented	
+Ruby.Sorter.lutCount_two	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_bfly	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.lutCount_parl	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_ilv	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_muxReg	Ruby.Sorter.Layout	documented	Quot.sound,propext
+Ruby.Sorter.noOverlap_vfly	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_evens	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.xnorLut.eq_1	Ruby.Sorter.Layout	documented	propext
+Ruby.Circuit.NoOverlap.eq_4	Ruby.Sorter.Layout	documented	
+Ruby.Sorter.muxReg.eq_1	Ruby.Sorter.Layout	documented	Quot.sound,propext
+Ruby.Sorter.lutCount_evens	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_bfly	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_sortOE	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_oddEvenSorter	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_balancedSorter	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.lutCount_bfly	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_ilv	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_two	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.lutCount_bitonicSorter	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.nodup_bitonicSorter	Ruby.Sorter.Layout	documented	propext,Quot.sound,Classical.choice
+Ruby.Circuit.NoOverlap.eq_def	Ruby.Sorter.Layout	documented	
+Ruby.Circuit.NoOverlap.eq_7	Ruby.Sorter.Layout	documented	
+Ruby.Sorter.size_qfly	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_hrep	Ruby.Sorter.Layout	documented	propext
+Ruby.Sorter.size_periodicSorter	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_midEvens	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.nodup_periodicSorter	Ruby.Sorter.Layout	documented	propext,Quot.sound,Classical.choice
+Ruby.Circuit.parl.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.lutCount_balancedSorter	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.lutCount_ilv	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Circuit.vee.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.size_col_geTile	Ruby.Sorter.Layout	documented	Quot.sound,propext
+Ruby.Circuit.NoOverlap.eq_1	Ruby.Sorter.Layout	documented	
+Ruby.Sorter.periodicSorter.eq_1	Ruby.Sorter.Layout	documented	propext,Quot.sound
+Ruby.Sorter.noOverlap_geTile	Ruby.Sorter.Layout	documented	Quot.sound,propext
+Ruby.Vec.four_sorters_sort	Ruby.Sorting	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.sorter_refinement	Ruby.Sorting	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.eq_of_perm_monotone	Ruby.Sorting.Derivation	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.merge_exchange	Ruby.Sorting.Derivation	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.two_halvesSorted	Ruby.Sorting.Derivation	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.eq_of_sorts	Ruby.Sorting.Derivation	documented	propext,Quot.sound
+Ruby.Vec.zero_one_halves	Ruby.Sorting.Derivation	documented	propext,Quot.sound
+Ruby.Vec.periodic_merge_exchange	Ruby.Sorting.Derivation	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.mergeOE_monotone	Ruby.Sorting.Derivation	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.bfly_hrep_counterexample	Ruby.Sorting.Derivation	documented	propext,Quot.sound
+Ruby.Vec.que_ilv	Ruby.Sorting.Derivation	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.sortQ_eq_sortV	Ruby.Sorting.Derivation	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.sortOE_eq_sortQ	Ruby.Sorting.Derivation	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.halves_eq_append	Ruby.Sorting.Derivation	documented	propext,Quot.sound
+Ruby.Vec.Sorts.monotone	Ruby.Sorting.Derivation	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.mergeB_monotone	Ruby.Sorting.Derivation	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.sortB_eq_sortOE	Ruby.Sorting.Derivation	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.que.eq_1	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.rev_rev	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.que_seq	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.ilv_seq	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.two_unriffle_ilv_unriffle	Ruby.Sorting.Laws	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.eq_quad	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.ilv_id	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.evensIdx_quad	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.interleave_append	Ruby.Sorting.Laws	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.oddsRev.eq_1	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.alt.eq_1	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.midEvens_quad_swap	Ruby.Sorting.Laws	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.midEvens_ilv_riffle	Ruby.Sorting.Laws	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.ilv_parl_rev_ilv_unriffle_alt	Ruby.Sorting.Laws	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.unriffle_quad	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.oddsIdx_rev	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.evens_alt	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.rev_append	Ruby.Sorting.Laws	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.ilv_riffle_unriffle	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.oddsIdx_quad	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.evensIdx_rev	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.two_seq	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.bfly_rev	Ruby.Sorting.Laws	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.two_id	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.alt_quad	Ruby.Sorting.Laws	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.quad.eq_1	Ruby.Sorting.Laws	documented	propext,Quot.sound
+Ruby.Vec.rev_interleave	Ruby.Sorting.Laws	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.evens_interleave_comm	Ruby.Sorting.Laws	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.quad_apply	Ruby.Sorting.Laws	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.midEvens_cmp_interleave	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.eq_ind_one	Ruby.Sorting.Merge	documented	propext,Quot.sound
+Ruby.Vec.sortOE_sorts	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.midEvens_interleave_apply	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.mergeOE_ind	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.bfly.eq_2	Ruby.Sorting.Merge	documented	propext,Quot.sound
+Ruby.Vec.append_ind	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.ind.eq_1	Ruby.Sorting.Merge	documented	
+Ruby.Vec.max_bool	Ruby.Sorting.Merge	documented	
+Ruby.Vec.decide_or_decide	Ruby.Sorting.Merge	documented	propext
+Ruby.Vec.monotone_ind	Ruby.Sorting.Merge	documented	propext
+Ruby.Vec.sortOE_ind	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.oddsIdx_append	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.eq_ind_of_monotone	Ruby.Sorting.Merge	documented	propext,Quot.sound
+Ruby.Vec.bfly.eq_3	Ruby.Sorting.Merge	documented	propext,Quot.sound
+Ruby.Vec.min_bool	Ruby.Sorting.Merge	documented	
+Ruby.Vec.sortB_ind	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.evens_interleave_apply	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.mergeB_ind	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.sortB_sorts	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.oddsIdx_ind	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.bfly_ind	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.evens_cmp_interleave	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.bfly.eq_1	Ruby.Sorting.Merge	documented	propext,Quot.sound
+Ruby.Vec.bfly.eq_def	Ruby.Sorting.Merge	documented	propext,Quot.sound
+Ruby.Vec.append_ind_ind	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.evensIdx_ind	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.evensIdx_append	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.decide_and_decide	Ruby.Sorting.Merge	documented	propext
+Ruby.Vec.rev_ind_final	Ruby.Sorting.Merge	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.cmp_one	Ruby.Sorting.Networks	documented	propext
+Ruby.Vec.rev.eq_1	Ruby.Sorting.Networks	documented	propext,Quot.sound
+Ruby.Vec.Commutes.qfly	Ruby.Sorting.Networks	documented	propext,Quot.sound
+Ruby.Vec.Commutes.sortQ	Ruby.Sorting.Networks	documented	propext,Quot.sound
+Ruby.Vec.cmp.eq_1	Ruby.Sorting.Networks	documented	propext
+Ruby.Vec.Commutes.sortV	Ruby.Sorting.Networks	documented	propext,Quot.sound
+Ruby.Vec.Commutes.vfly	Ruby.Sorting.Networks	documented	propext,Quot.sound
+Ruby.Vec.cmp_symm	Ruby.Sorting.Networks	documented	propext,Quot.sound
+Ruby.Vec.Commutes.mergeB	Ruby.Sorting.Networks	documented	propext,Quot.sound
+Ruby.Vec.Commutes.bfly	Ruby.Sorting.Networks	documented	propext,Quot.sound
+Ruby.Vec.Commutes.sortB	Ruby.Sorting.Networks	documented	propext,Quot.sound
+Ruby.Vec.cmp_zero	Ruby.Sorting.Networks	documented	propext
+Ruby.Vec.Commutes.sortOE	Ruby.Sorting.Networks	documented	propext,Quot.sound
+Ruby.Vec.Commutes.mergeOE	Ruby.Sorting.Networks	documented	propext,Quot.sound
+Ruby.Vec.Commutes.cmp	Ruby.Sorting.Networks	documented	propext,Quot.sound
+Ruby.Vec.periodicOE_monotone_bool	Ruby.Sorting.Periodic	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.ksorted_of_monotone	Ruby.Sorting.Periodic	documented	propext,Quot.sound
+Ruby.Vec.sortV_sorts	Ruby.Sorting.Periodic	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.KSorted.of_eq	Ruby.Sorting.Periodic	documented	
+Ruby.Vec.periodicB_monotone_bool	Ruby.Sorting.Periodic	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.monotone_of_ksorted_one	Ruby.Sorting.Periodic	documented	propext,Quot.sound
+Ruby.Vec.periodicOE_sorts	Ruby.Sorting.Periodic	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.evens_cmp_ksorted	Ruby.Sorting.Periodic	documented	propext,Quot.sound
+Ruby.Vec.oddsIdx_ksorted	Ruby.Sorting.Periodic	documented	propext,Quot.sound
+Ruby.Vec.sortQ_sorts	Ruby.Sorting.Periodic	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.two_le_pow_succ	Ruby.Sorting.Periodic	documented	propext,Quot.sound
+Ruby.Vec.mergeOE_split	Ruby.Sorting.Periodic	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.interleave_ksorted	Ruby.Sorting.Periodic	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.mergeB_split	Ruby.Sorting.Periodic	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.unriffle_mergeOE_pass	Ruby.Sorting.Periodic	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.periodicB_sorts	Ruby.Sorting.Periodic	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.ksorted_of_le	Ruby.Sorting.Periodic	documented	propext,Quot.sound
+Ruby.Vec.sorts_one	Ruby.Sorting.Periodic	documented	propext,Quot.sound
+Ruby.Vec.evensIdx_ksorted	Ruby.Sorting.Periodic	documented	propext,Quot.sound
+Ruby.Vec.mergeOE_ksorted	Ruby.Sorting.Periodic	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.mergeB_ksorted	Ruby.Sorting.Periodic	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.pow_succ_even	Ruby.Sorting.Periodic	documented	propext
+Ruby.Vec.midEvens_cmp_ksorted	Ruby.Sorting.Periodic	documented	propext,Quot.sound
+Ruby.Vec.hrep_ksorted	Ruby.Sorting.Periodic	documented	propext,Quot.sound
+Ruby.Vec.unriffle_mergeB_pass	Ruby.Sorting.Periodic	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.mergeOE_eq_fly	Ruby.Sorting.Refinement	documented	propext,Quot.sound
+Ruby.Vec.vfly_eq	Ruby.Sorting.Refinement	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.ilv_oddsRev	Ruby.Sorting.Refinement	documented	propext,Quot.sound
+Ruby.Vec.sortB_succ	Ruby.Sorting.Refinement	documented	propext,Quot.sound
+Ruby.Vec.lo.eq_1	Ruby.Sorting.Refinement	documented	propext,Quot.sound
+Ruby.Vec.sortOE_succ	Ruby.Sorting.Refinement	documented	propext,Quot.sound
+Ruby.Vec.parl_id_rev_two	Ruby.Sorting.Refinement	documented	propext,Quot.sound
+Ruby.Vec.unriffle_two	Ruby.Sorting.Refinement	documented	propext,Quot.sound
+Ruby.Vec.bfly_eq_fly	Ruby.Sorting.Refinement	documented	propext,Quot.sound
+Ruby.Vec.sortV.eq_1	Ruby.Sorting.Refinement	documented	propext,Quot.sound
+Ruby.Vec.que_step	Ruby.Sorting.Refinement	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.qfly_eq	Ruby.Sorting.Refinement	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.vee_step	Ruby.Sorting.Refinement	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.sortV_eq	Ruby.Sorting.Refinement	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.hi.eq_1	Ruby.Sorting.Refinement	documented	propext,Quot.sound
+Ruby.Vec.sortQ_eq	Ruby.Sorting.Refinement	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.sortQ.eq_1	Ruby.Sorting.Refinement	documented	propext,Quot.sound
+Ruby.Vec.qfly_eq_fly	Ruby.Sorting.Refinement	documented	propext,Quot.sound
+Ruby.Vec.vfly_eq_fly	Ruby.Sorting.Refinement	documented	propext,Quot.sound
+Ruby.Vec.IsPerm.ilv	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.cmp_swapCell	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.IsPerm.bfly	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.sorts_of	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.IsPerm.sortV	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.unriffle_eq_comp	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.riffleIdx_val	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.riffleIdx.eq_1	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.unriffleIdx.eq_1	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.condSwap_apply	Ruby.Sorting.ZeroOne	documented	Quot.sound,propext
+Ruby.Vec.zero_one	Ruby.Sorting.ZeroOne	documented	propext
+Ruby.Vec.midPair_midPartner	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.IsPerm.seq	Ruby.Sorting.ZeroOne	documented	
+Ruby.Vec.IsPerm.sortOE	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.altIdx_altIdx	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.IsPerm.alt	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.altIdx_val	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.IsPerm.midEvens	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.IsPerm.sortB	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.IsPerm.que	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.IsPerm.vfly	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.unriffleIdx_val	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.IsPerm.mergeOE	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.IsPerm.parl	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.fin2_cases	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.IsPerm.unriffle	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.IsPerm.cell	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.IsPerm.riffle	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.midPartner_val	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.IsPerm.hrep	Ruby.Sorting.ZeroOne	documented	
+Ruby.Vec.IsPerm.of_perm	Ruby.Sorting.ZeroOne	documented	Quot.sound,propext,Classical.choice
+Ruby.Vec.IsPerm.vee	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.IsPerm.id'	Ruby.Sorting.ZeroOne	documented	
+Ruby.Vec.IsPerm.qfly	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.IsPerm.of_perms	Ruby.Sorting.ZeroOne	documented	Quot.sound,propext,Classical.choice
+Ruby.Vec.evens.eq_1	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.IsPerm.rev	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.IsPerm.evens	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.ofFn_append	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.IsPerm.mergeB	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.IsPerm.two	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.condSwap.congr_simp	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.riffle_eq_comp	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.IsPerm.sortQ	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Vec.evensPartner_val	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound
+Ruby.Vec.isEnd_midPartner	Ruby.Sorting.ZeroOne	documented	propext,Quot.sound,Classical.choice
+Ruby.Placement.absolute.inj	Ruby.SystemVerilog	documented	
+Ruby.Placement.absolute.injEq	Ruby.SystemVerilog	documented	propext
+Ruby.Placement.absolute.sizeOf_spec	Ruby.SystemVerilog	documented	
+Ruby.SVModule.mk.injEq	Ruby.SystemVerilog	documented	propext
+Ruby.SVModule.mk.sizeOf_spec	Ruby.SystemVerilog	documented	
+Ruby.Placement.relative.sizeOf_spec	Ruby.SystemVerilog	documented	
+Ruby.SVModule.mk.inj	Ruby.SystemVerilog	documented	
+Ruby.Vec.seq_apply	Ruby.Vec	documented	
+Ruby.Vec.Commutes.hrep	Ruby.Vec	documented	propext
+Ruby.Vec.unpairs_pairs	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.ilv_interleave	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.unriffle_interleave	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.evensIdx.eq_1	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.Commutes.ilv	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.oddsIdx_apply	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.pairs_unpairs	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.midPair_eq_of_not_end	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.hi_apply	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.parl.eq_1	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.Commutes.id'	Ruby.Vec	documented	
+Ruby.Vec.riffle_unriffle	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.Commutes.two	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.evensIdx_apply	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.seq_assoc	Ruby.Vec	documented	
+Ruby.Vec.midEvens.eq_1	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.Commutes.midEvens	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.evens_apply	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.oddsIdx_interleave	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.unriffle_riffle	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.unpairs.eq_1	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.pairs.eq_1	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.lo_apply	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.evensIdx_interleave	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.append_lo_hi	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.interleave_evensIdx_oddsIdx	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.parl_append	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.Commutes.rev	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.Commutes.seq	Ruby.Vec	documented	propext
+Ruby.Vec.ilv.eq_1	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.interleave.eq_1	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.Commutes.riffle	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.unriffle.eq_1	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.Commutes.que	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.midPair.eq_1	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.hi_append	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.two_append	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.riffle.eq_1	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.lo_append	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.append.eq_1	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.oddsIdx.eq_1	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.ilv_apply	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.append_apply	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.two.eq_1	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.Commutes.vee	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.riffle_append	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.Commutes.unriffle	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.Commutes.alt	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.Commutes.evens	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.Commutes.parl	Ruby.Vec	documented	propext,Quot.sound
+Ruby.Vec.midPair_of_not_end	Ruby.Vec	documented	propext,Quot.sound
+square_of_sum	SquareOfSum	documented	propext

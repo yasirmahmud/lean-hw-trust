@@ -1,0 +1,944 @@
+{
+  "name": "LeanHardware",
+  "scope": "artifacts/LeanHardware",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "LeanRTL",
+        "LeanSpec"
+      ],
+      "exit": 0,
+      "wall_time_s": 0.416
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/lean/ISA.olean",
+        "case_cpu/lean/ISA.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 9.181
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/lean/Pipeline.olean",
+        "case_cpu/lean/Pipeline.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 5.526
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/lean/Refinement.olean",
+        "case_cpu/lean/Refinement.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.13
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/lean/Diagnosis.olean",
+        "case_cpu/lean/Diagnosis.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 5.075
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/lean/Mutants.olean",
+        "case_cpu/lean/Mutants.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 5.779
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/lean/Trace.olean",
+        "case_cpu/lean/Trace.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 6.779
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/ImportedData.olean",
+        "case_cpu/bridge/ImportedData.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 5.127
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/ImportCertificate.olean",
+        "case_cpu/bridge/ImportCertificate.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 4.373
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/NetFacts.olean",
+        "case_cpu/bridge/NetFacts.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 3.224
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/WordMath.olean",
+        "case_cpu/bridge/WordMath.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 11.999
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/RawCPU.olean",
+        "case_cpu/bridge/RawCPU.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.885
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/DecodeSpec.olean",
+        "case_cpu/bridge/DecodeSpec.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 23.268
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/DecoderTable.olean",
+        "case_cpu/bridge/DecoderTable.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 6.934
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/Circuit.olean",
+        "case_cpu/bridge/Circuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 5.534
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/Shallow.olean",
+        "case_cpu/bridge/Shallow.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 122.639
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/Physical.olean",
+        "case_cpu/bridge/Physical.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.582
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/StorageCircuit.olean",
+        "case_cpu/bridge/StorageCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 8.237
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/DecoderCircuit.olean",
+        "case_cpu/bridge/DecoderCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 8.734
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/ALUCircuit.olean",
+        "case_cpu/bridge/ALUCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 19.459
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/DecodeFields.olean",
+        "case_cpu/bridge/DecodeFields.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 9.037
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/ControlCircuit.olean",
+        "case_cpu/bridge/ControlCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.384
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/Forwarding.olean",
+        "case_cpu/bridge/Forwarding.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.13
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/DispatchCircuit.olean",
+        "case_cpu/bridge/DispatchCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.186
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/AcceptCircuit.olean",
+        "case_cpu/bridge/AcceptCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 9.731
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/NetlistStep.olean",
+        "case_cpu/bridge/NetlistStep.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 17.044
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/SourceRefinement.olean",
+        "case_cpu/bridge/SourceRefinement.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 9.233
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/PacketPC.olean",
+        "case_cpu/bridge/PacketPC.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 8.885
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/bridge/Events.olean",
+        "case_cpu/bridge/Events.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 17.158
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemISA.olean",
+        "case_cpu/memory/lean/MemISA.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 6.382
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemPipeline.olean",
+        "case_cpu/memory/lean/MemPipeline.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.581
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemRefinement.olean",
+        "case_cpu/memory/lean/MemRefinement.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 8.032
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemEvents.olean",
+        "case_cpu/memory/lean/MemEvents.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 6.531
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemRaw.olean",
+        "case_cpu/memory/lean/MemRaw.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 6.03
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemRawProof.olean",
+        "case_cpu/memory/lean/MemRawProof.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 6.53
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemRawBridge.olean",
+        "case_cpu/memory/lean/MemRawBridge.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 9.285
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemWordRefinement.olean",
+        "case_cpu/memory/lean/MemWordRefinement.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 8.683
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemMetadata.olean",
+        "case_cpu/memory/lean/MemMetadata.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.037
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/NativeImported.olean",
+        "case_cpu/memory/lean/NativeImported.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 5.727
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/NativeCertificate.olean",
+        "case_cpu/memory/lean/NativeCertificate.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 4.377
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemoryCircuit.olean",
+        "case_cpu/memory/lean/MemoryCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 8.537
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemoryShallow.olean",
+        "case_cpu/memory/lean/MemoryShallow.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 561.127
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemNativeMemory.olean",
+        "case_cpu/memory/lean/MemNativeMemory.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 10.039
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemNativeStore.olean",
+        "case_cpu/memory/lean/MemNativeStore.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.028
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemNativeLanes.olean",
+        "case_cpu/memory/lean/MemNativeLanes.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 11.69
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemDecode.olean",
+        "case_cpu/memory/lean/MemDecode.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 13.092
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemDecoderCircuit.olean",
+        "case_cpu/memory/lean/MemDecoderCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 9.287
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemPhysical.olean",
+        "case_cpu/memory/lean/MemPhysical.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 8.23
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemNetlistStep.olean",
+        "case_cpu/memory/lean/MemNetlistStep.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 9.237
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemALUCircuit.olean",
+        "case_cpu/memory/lean/MemALUCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 17.849
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemStorageCircuit.olean",
+        "case_cpu/memory/lean/MemStorageCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 8.789
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemControlCircuit.olean",
+        "case_cpu/memory/lean/MemControlCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 10.736
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemMemoryCircuit.olean",
+        "case_cpu/memory/lean/MemMemoryCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.934
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemExecuteCircuit.olean",
+        "case_cpu/memory/lean/MemExecuteCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.428
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemRelation.olean",
+        "case_cpu/memory/lean/MemRelation.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 14.596
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemMemoryCommit.olean",
+        "case_cpu/memory/lean/MemMemoryCommit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 8.08
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemStageRefinement.olean",
+        "case_cpu/memory/lean/MemStageRefinement.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 6.882
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemDecodeFields.olean",
+        "case_cpu/memory/lean/MemDecodeFields.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 6.882
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemIssueCircuit.olean",
+        "case_cpu/memory/lean/MemIssueCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 27.017
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemFrontCircuit.olean",
+        "case_cpu/memory/lean/MemFrontCircuit.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.65
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemDispatchRelation.olean",
+        "case_cpu/memory/lean/MemDispatchRelation.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 16.855
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemCircuitRefinement.olean",
+        "case_cpu/memory/lean/MemCircuitRefinement.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 7.486
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemPortRefinement.olean",
+        "case_cpu/memory/lean/MemPortRefinement.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 16.403
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemAcceptRefinement.olean",
+        "case_cpu/memory/lean/MemAcceptRefinement.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 8.837
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemTraceRefinement.olean",
+        "case_cpu/memory/lean/MemTraceRefinement.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 6.332
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemOutputRefinement.olean",
+        "case_cpu/memory/lean/MemOutputRefinement.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 15.04
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j4",
+        "-s65536",
+        "-o",
+        "case_cpu/memory/lean/MemoryDiagnosis.olean",
+        "case_cpu/memory/lean/MemoryDiagnosis.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 3.373
+    }
+  ],
+  "wall_time_s": 1280.57,
+  "complete": true,
+  "log_path": "audit/stage2/LeanHardware.log"
+}

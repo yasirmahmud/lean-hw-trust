@@ -1,0 +1,38 @@
+Sparkle.Verification.Divider.Correct.div_intmin_div_neg1._native.native_decide.ax_1_1	resolved	
+Sparkle.Verification.Divider.Correct.divu_by_zero._native.native_decide.ax_1_1	resolved	
+Sparkle.Verification.Divider.Correct.rem_intmin_rem_neg1._native.native_decide.ax_1_1	resolved	
+Sparkle.Verification.Divider.Correct.remu_by_zero._native.native_decide.ax_1_1	resolved	
+Sparkle.Verification.PipelineProps.branch_no_regwrite._native.native_decide.ax_1_1	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.PipelineProps.load_alu_is_add._native.native_decide.ax_1_1	resolved	Sparkle.IP.RV32.Opcode.ctorIdx,Sparkle.IP.RV32.ALUOp.ctorIdx
+Sparkle.Verification.PipelineProps.store_no_regwrite._native.native_decide.ax_1_1	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.alu_no_mem._native.native_decide.ax_1_1	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.alu_no_mem._native.native_decide.ax_1_2	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_1	resolved	Sparkle.IP.RV32.ALUOp.ctorIdx
+Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_10	resolved	Sparkle.IP.RV32.ALUOp.ctorIdx
+Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_11	resolved	Sparkle.IP.RV32.ALUOp.ctorIdx
+Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_2	resolved	Sparkle.IP.RV32.ALUOp.ctorIdx
+Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_3	resolved	Sparkle.IP.RV32.ALUOp.ctorIdx
+Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_4	resolved	Sparkle.IP.RV32.ALUOp.ctorIdx
+Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_5	resolved	Sparkle.IP.RV32.ALUOp.ctorIdx
+Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_6	resolved	Sparkle.IP.RV32.ALUOp.ctorIdx
+Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_7	resolved	Sparkle.IP.RV32.ALUOp.ctorIdx
+Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_8	resolved	Sparkle.IP.RV32.ALUOp.ctorIdx
+Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_9	resolved	Sparkle.IP.RV32.ALUOp.ctorIdx
+Sparkle.Verification.RV32Props.branch_sets_branch._native.native_decide.ax_1_1	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.jal_sets_jump._native.native_decide.ax_1_1	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.load_enables_memread._native.native_decide.ax_1_1	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.load_no_memwrite._native.native_decide.ax_1_1	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.lui_uses_pass._native.native_decide.ax_1_1	resolved	Sparkle.IP.RV32.Opcode.ctorIdx,Sparkle.IP.RV32.ALUOp.ctorIdx
+Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_1	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_10	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_11	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_2	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_3	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_4	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_5	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_6	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_7	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_8	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_9	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.store_enables_memwrite._native.native_decide.ax_1_1	resolved	Sparkle.IP.RV32.Opcode.ctorIdx
+Sparkle.Verification.RV32Props.store_no_regwrite._native.native_decide.ax_1_1	resolved	Sparkle.IP.RV32.Opcode.ctorIdx

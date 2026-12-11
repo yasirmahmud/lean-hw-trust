@@ -1,0 +1,46 @@
+Graphiti.Module.existSR_implies_empty_steps	Graphiti.Core.Trace	documented	propext
+Graphiti.Module.steps_preserve_mod	Graphiti.Core.Trace	documented	
+Graphiti.Module.refines_implies_step_preservation	Graphiti.Core.Trace	documented	propext,Classical.choice,Quot.sound
+Graphiti.Module.State.mk.inj	Graphiti.Core.Trace	documented	
+Graphiti.Module.State.mk.sizeOf_spec	Graphiti.Core.Trace	documented	
+Graphiti.Module.refines_implies_star_preservation	Graphiti.Core.Trace	documented	Classical.choice,propext,Quot.sound
+Graphiti.Module.comp_refines.congr_simp	Graphiti.Core.Trace	documented	Quot.sound
+Graphiti.IOEvent.output.injEq	Graphiti.Core.Trace	documented	propext
+Graphiti.Module.step_preserve_mod	Graphiti.Core.Trace	documented	
+Graphiti.IOEvent.output.sizeOf_spec	Graphiti.Core.Trace	documented	
+Graphiti.Module.State.mk.injEq	Graphiti.Core.Trace	documented	propext
+Graphiti.IOEvent.input.inj	Graphiti.Core.Trace	documented	
+Graphiti.Module.refines_implies_trace_inclusion	Graphiti.Core.Trace	documented	Classical.choice,propext,Quot.sound
+Graphiti.IOEvent.input.sizeOf_spec	Graphiti.Core.Trace	documented	
+Graphiti.IOEvent.input.injEq	Graphiti.Core.Trace	documented	propext
+Graphiti.IOEvent.output.inj	Graphiti.Core.Trace	documented	
+Graphiti.Module.step.congr_simp	Graphiti.Projects.Liveness.ComposedLiveness	documented	Quot.sound
+gcompf_reachable_states	Graphiti.Projects.Liveness.ComposedLiveness	documented	sorryAx
+gcompf_output_spec	Graphiti.Projects.Liveness.ComposedLiveness	documented	Quot.sound,propext
+init_imp_empty	Graphiti.Projects.Liveness.ComposedLiveness	documented	propext,Quot.sound
+input_output_single_tpe	Graphiti.Projects.Liveness.ComposedLiveness	documented	sorryAx
+gcompf_reachness_empty_2	Graphiti.Projects.Liveness.ComposedLiveness	documented	propext,sorryAx,Quot.sound
+gcompf_computational_equiv	Graphiti.Projects.Liveness.ComposedLiveness	documented	sorryAx
+gcompf_liveness_simp	Graphiti.Projects.Liveness.ComposedLiveness	documented	sorryAx,propext,Quot.sound
+gcompf_reachness_empty	Graphiti.Projects.Liveness.ComposedLiveness	documented	sorryAx
+gcompf_steps_holds	Graphiti.Projects.Liveness.ComposedLiveness	documented	propext,Quot.sound,sorryAx
+gcompf_P.eq_1	Graphiti.Projects.Liveness.ComposedLiveness	documented	
+gcompf_empty_spec	Graphiti.Projects.Liveness.ComposedLiveness	documented	propext
+gcompf_input_transitive	Graphiti.Projects.Liveness.ComposedLiveness	documented	Quot.sound,propext,sorryAx
+gcompf_output_trace_contains_output	Graphiti.Projects.Liveness.ComposedLiveness	documented	Quot.sound,propext
+Graphiti.reachable.eq_1	Graphiti.Projects.Liveness.ComposedLiveness	documented	
+gcompf_input_spec	Graphiti.Projects.Liveness.ComposedLiveness	documented	Quot.sound,propext
+gcompf_in_P_is_trans	Graphiti.Projects.Liveness.ComposedLiveness	documented	Quot.sound,propext
+gcompf_P_concat	Graphiti.Projects.Liveness.ComposedLiveness	documented	propext
+gcompf_liveness2	Graphiti.Projects.Liveness.ComposedLiveness	documented	Quot.sound,propext,sorryAx
+gcompf_steps_holds_	Graphiti.Projects.Liveness.ComposedLiveness	documented	propext,Quot.sound,sorryAx
+gcompf_input_star_maps	Graphiti.Projects.Liveness.ComposedLiveness	documented	propext,Quot.sound,sorryAx
+gcompf_output_transitive	Graphiti.Projects.Liveness.ComposedLiveness	documented	Quot.sound,propext
+Graphiti.behaviour.eq_1	Graphiti.Projects.Liveness.ComposedLiveness	documented	
+Graphiti.NatModule.gcompfHist.eq_1	Graphiti.Projects.Liveness.ComposedModuleHist	documented	
+Graphiti.History.generate_history_correct1	Graphiti.Projects.Liveness.ModuleHistory	documented	propext,Quot.sound,Classical.choice
+Graphiti.History.generate_history_correct2_star	Graphiti.Projects.Liveness.ModuleHistory	documented	Classical.choice,propext,Quot.sound
+Graphiti.History.generate_history_correct2	Graphiti.Projects.Liveness.ModuleHistory	documented	Quot.sound,propext,Classical.choice
+Graphiti.History.generate_history_correct1_base	Graphiti.Projects.Liveness.ModuleHistory	documented	propext,Quot.sound,Classical.choice
+Graphiti.History.generate_history.eq_1	Graphiti.Projects.Liveness.ModuleHistory	documented	
+Graphiti.Module.state_transition.eq_1	Graphiti.Projects.Liveness.ModuleHistory	documented	

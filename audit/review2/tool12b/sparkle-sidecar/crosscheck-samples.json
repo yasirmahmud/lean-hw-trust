@@ -1,0 +1,44 @@
+[
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SparkleProofs.Control.AlgebraicRewrite",
+    "ordinal": 1,
+    "theorem": "SparkleProofs.Control.AlgebraicRewrite.uAq_err"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SparkleProofs.Control.HinfTransport",
+    "ordinal": 26,
+    "theorem": "SparkleProofs.Control.HinfTransport.hiV_add_le"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SparkleProofs.Control.LQRDesign",
+    "ordinal": 51,
+    "theorem": "SparkleProofs.Control.LQRDesign.rho_lt_one"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SparkleProofs.Control.Precision",
+    "ordinal": 76,
+    "theorem": "SparkleProofs.Control.Precision.Vbound_antitone"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SparkleProofs.Control.Transport",
+    "ordinal": 101,
+    "theorem": "SparkleProofs.Control.Transport.QuantTraj.hstep2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SparkleProofs.Hft.MarketMaking",
+    "ordinal": 126,
+    "theorem": "SparkleProofs.Hft.MarketMaking.inventory_settles"
+  }
+]

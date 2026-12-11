@@ -1,0 +1,21 @@
+{
+  "name": "graphiti",
+  "scope": "artifacts/graphiti",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "GraphitiCore",
+        "GraphitiProjects",
+        "GraphitiTest"
+      ],
+      "exit": 0,
+      "wall_time_s": 1291.224
+    }
+  ],
+  "wall_time_s": 1291.229,
+  "complete": true,
+  "log_path": "audit/stage2/graphiti.log"
+}

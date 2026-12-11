@@ -1,0 +1,2 @@
+Auditing 126 modules in $ROOT/artifacts/LeanHardware (one Lean process at a time)
+{"counts": {"kernel": 3339, "bv_decide": 85, "native_decide": 1208, "custom_axiom": 0, "kernel_skipped": 0, "sorry": 0}, "runtime_seconds": 163.758, "exit_code": 2}

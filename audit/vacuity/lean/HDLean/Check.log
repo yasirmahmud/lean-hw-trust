@@ -1,0 +1,19 @@
+Counter.Challenge.correctness : RefinesAfterReset (Counter.Word.design.denote Counter.Word.moore) Counter.Word.wordSpec
+  Counter.Word.value 1
+Fifo.Challenge.correctness : ∀ (w : Nat) (hw : 0 < w),
+  RefinesAfterReset ((Fifo.Word.design w).denote ⋯) (Fifo.Word.queueSpec 2 w) (Fifo.Word.observe w) 1
+def HDLean.RefinesAfterReset : {σ ι ο τ π : Type} → PMachine σ (ι × Bool) ο → Machine τ ι π → (ο → π) → Nat → Prop :=
+fun {σ ι ο τ π} impl spec obs r =>
+  ∀ (s₀ : σ) (xs : Nat → ι × Bool),
+    (∀ (t : Nat), t < r → (xs t).snd = true) →
+      (∀ (t : Nat), r ≤ t → (xs t).snd = false) →
+        ∀ (t : Nat), obs (impl.runFrom s₀ xs (r + t)) = spec.run (fun u => (xs (r + u)).fst) t
+def HDLean.Counter.spec : Machine Nat Bool Nat :=
+{ init := 0, out := id, next := fun n en => if en = true then (n + 1) % 10 else n }
+def HDLean.Fifo.spec : (α : Type) → Nat → Machine (List α) (Fifo.Input α) (Fifo.Output α) :=
+fun α capacity =>
+  { init := [],
+    out := fun q => { enqReady := decide (q.length < capacity), deqValid := !q.isEmpty, deqData := q.head? },
+    next := fun q i =>
+      have q' := if (i.deqReady && !q.isEmpty) = true then q.tail else q;
+      if (i.enqValid && decide (q.length < capacity)) = true then q' ++ [i.enqData] else q' }

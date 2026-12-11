@@ -1,0 +1,42 @@
+[
+  {
+    "toolchain": "leanprover/lean4:nightly-2025-12-01",
+    "compiler": "<home>/.elan/toolchains/leanprover--lean4-nightly---nightly-2025-12-01/bin/lean",
+    "version": "Lean (version 4.27.0-nightly-2025-12-01, x86_64-unknown-linux-gnu, commit 5bd331e85d9d110a29fb3367dbb21854010ffcbd, Release)"
+  },
+  {
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "compiler": "<home>/.elan/toolchains/leanprover--lean4---v4.24.0/bin/lean",
+    "version": "Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)"
+  },
+  {
+    "toolchain": "leanprover/lean4:v4.29.0",
+    "compiler": "<home>/.elan/toolchains/leanprover--lean4---v4.29.0/bin/lean",
+    "version": "Lean (version 4.29.0, x86_64-unknown-linux-gnu, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)"
+  },
+  {
+    "toolchain": "leanprover/lean4:v4.31.0",
+    "compiler": "<home>/.elan/toolchains/leanprover--lean4---v4.31.0/bin/lean",
+    "version": "Lean (version 4.31.0, x86_64-unknown-linux-gnu, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)"
+  },
+  {
+    "toolchain": "leanprover/lean4:v4.32.1",
+    "compiler": "<home>/.elan/toolchains/leanprover--lean4---v4.32.1/bin/lean",
+    "version": "Lean (version 4.32.1, x86_64-unknown-linux-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)"
+  },
+  {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "compiler": "<home>/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean",
+    "version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)"
+  },
+  {
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "compiler": "<home>/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean",
+    "version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)"
+  },
+  {
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "compiler": "<home>/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lean",
+    "version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+  }
+]

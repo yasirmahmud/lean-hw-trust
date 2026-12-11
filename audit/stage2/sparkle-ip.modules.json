@@ -1,0 +1,31 @@
+{
+  "queries": [
+    {
+      "target": "IP.RV32",
+      "exit": 1,
+      "modules": []
+    }
+  ],
+  "modules": {
+    "IP.Crypto.Proof.Ed25519FieldTheorems": {
+      "path": "$ROOT/artifacts/sparkle/IP/Crypto/Proof/Ed25519FieldTheorems.lean",
+      "bv_decide": true
+    },
+    "Sparkle.Verification.CSRProps": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/CSRProps.lean",
+      "bv_decide": true
+    },
+    "Sparkle.Verification.Divider.Bridge": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/Divider/Bridge.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.Divider.States33": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/Divider/States33.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.LoopProps": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/LoopProps.lean",
+      "bv_decide": false
+    }
+  }
+}

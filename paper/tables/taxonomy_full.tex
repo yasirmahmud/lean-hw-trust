@@ -1,0 +1,38 @@
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{3.4cm}>{\raggedright\arraybackslash}p{2.1cm}>{\raggedright\arraybackslash}p{1.8cm}>{\raggedright\arraybackslash}p{2.0cm}>{\raggedright\arraybackslash}p{4.8cm}@{}}
+\caption{All works of the landscape (\cref{sec:landscape}). $^\dagger$ audited; $^\ast$ LLM/agent workflow documented.}\label{tab:taxfull}\\
+\toprule Work & Venue / status & Layer & Trust surface & Summary\\ \midrule\endfirsthead
+\toprule Work & Venue / status & Layer & Trust surface & Summary\\ \midrule\endhead
+\bottomrule\endfoot
+FloatLib\newline\citep{george2026floatlib} & arXiv preprint & Gate \& arithmetic & Kernel-only & Formalizes encoded floating-point formats, certified arithmetic backends, and mathematical rounding guarantees.\\
+FloatSpec\newline\citep{beneficialaifoundation2026floatspec} & Documented repository & Gate \& arithmetic & Kernel-only & Ports floating-point format, rounding, and IEEE encoding specifications into Lean.\\
+systolic-abft-checker$^\dagger$\newline\citep{amarelyy2026systolic} & Documented repository & Gate \& arithmetic & Kernel-only & Proves checksum-checker arithmetic used in a fault-tolerant systolic accelerator.\\
+ARCH HDL floating point\newline\citep{zhao2026floating} & arXiv preprint & Gate \& arithmetic & Unverified front end & Proves rounding correctness of multiplier-bearing floating-point operators rendered from a shared compiler IR.\\
+bv\_decide/\allowbreak LeanSAT\newline\citep{boving2025bitvector} & OOPSLA 2025 & Gate \& arithmetic & Verified checker & Provides verified bitblasting, AIG/CNF translation, and LRAT checking for Lean bitvector goals.\\
+Kaufmann--Saccomani PacSat$^\dagger$\newline\citep{kaufmann2026composing} & arXiv preprint & Gate \& arithmetic & Verified checker & Composes algebraic and SAT certificates into a theorem about input multiplier circuits.\\
+Width-independent bitvectors\newline\citep{bhat2025width} & OOPSLA 2025 & Gate \& arithmetic & Verified checker & Provides certified automation for bitvector predicates quantified over bit widths.\\
+CktFormalizer/\allowbreak CktLean$^\ast$\newline\citep{xiong2026cktformalizer} & arXiv preprint & RTL \& HDLs & Kernel-only & Generates circuits in a typed Lean HDL and proves source-level equivalence for selected designs.\\
+HDLean$^\dagger$\newline\citep{nathsou2026hdlean} & Documented repository & RTL \& HDLs & Kernel-only & Provides executable hardware semantics, refinement proofs, bitblasting, and proved printer/parser round trips.\\
+LambdaHDL$^\dagger$$^\ast$\newline\citep{lambdaclass2026lambda} & Documented repository & RTL \& HDLs & Kernel-only & Verifies selected compiler passes for a guarded-rule HDL with several hardware backends.\\
+ruby-lean$^\dagger$\newline\citep{satnam2026ruby} & Documented repository & RTL \& HDLs & Kernel-only & Verifies parameterized sorting networks, pipelines, and relative FPGA layouts using structural circuit semantics.\\
+Sparkle$^\dagger$\newline\citep{hashimoto2026sparkle} & Documented repository & RTL \& HDLs & Kernel-only & Embeds hardware in Lean and offers kernel-checked source-to-IR proofs for supported circuit shapes.\\
+CircuitProver$^\ast$\newline\citep{yang2026circuitprover} & arXiv preprint & RTL \& HDLs & Unverified front end & Constructs reusable proofs for parameterized hardware translated into Lean.\\
+LeanHardware/\allowbreak LeanRTL$^\dagger$$^\ast$\newline\citep{fang2026leanhardware} & arXiv preprint & RTL \& HDLs & Unverified front end & Clarifies specifications and proves refinement of Lean models imported from generated Verilog.\\
+QiMeng-TheoremV$^\ast$\newline\citep{cao2026qimeng} & arXiv preprint & RTL \& HDLs & Unverified front end & Agents prove equivalence between translated RTL models and higher-level specifications.\\
+Rtl2lean$^\ast$\newline\citep{lyu2026rtl} & arXiv preprint & RTL \& HDLs & Unverified front end & Translates SystemVerilog and builds reusable hierarchical Lean theorem libraries.\\
+Graphiti$^\dagger$\newline\citep{herklotz2026graphiti} & ASPLOS 2026 & Compilers \& IRs & Kernel-only & Proves dataflow graph rewrites enabling out-of-order hardware execution.\\
+Lean-MLIR$^\dagger$\newline\citep{bhat2024peephole} & ITP 2024 & Compilers \& IRs & Kernel-only & Defines SSA semantics and proves peephole rewrite preservation, including hardware-oriented compiler representations.\\
+Verified RISC-V instruction selection\newline\citep{salinhkuhn2026selection} & Archived thesis prototype & Compilers \& IRs & Kernel-only & Refines LLVM operations into RISC-V instructions through proved rewrites in a shared dialect.\\
+Wavelet$^\dagger$\newline\citep{lin2026flow} & arXiv preprint & Compilers \& IRs & Kernel-only & Proves simulation and determinacy for two core asynchronous-dataflow compiler passes.\\
+Composable MSI coherence\newline\citep{camaioni2026composable} & CPP 2026 & ISA \& memory & Kernel-only & Proves MSI coherence compositionally through separate MI/SI protocols and local invariants.\\
+Formalizing PTX$^\ast$\newline\citep{koska2026ptx} & arXiv preprint & ISA \& memory & Kernel-only & Defines PTX execution and memory semantics to prove partial correctness of GPU kernels.\\
+Heterogeneous coherence\newline\citep{zhang2026coherence} & PLDI 2026 & ISA \& memory & Kernel-only & Proves a compositional sufficient condition for heterogeneous cache protocols to implement compound memory consistency.\\
+Salt application-to-silicon$^\ast$\newline\citep{hickey2026authority} & arXiv preprint & ISA \& memory & Kernel-only & Reports an AI-built verified software stack and RISC-V processor with separately checked silicon-boundary equivalence.\\
+sail-riscv-lean$^\dagger$\newline\citep{opencompl2026riscv} & Documented repository & ISA \& memory & Unverified front end & Imports the official Sail RISC-V specification into Lean as an ISA model.\\
+LNSym$^\dagger$\newline\citep{leanprover2026lnsym} & Documented repository & ISA \& memory & Verified checker & Models Armv8 machine code and supplies symbolic simulation for cryptographic routine proofs.\\
+Barrett one-bit barrier\newline\citep{iskander2026barrett} & arXiv preprint & Security \& ZK & Kernel-only & Bounds masked Barrett preimage multiplicity and exhibits tight leakage witnesses.\\
+Fresh masking composition\newline\citep{iskander2026fresh} & arXiv preprint & Security \& ZK & Kernel-only & Proves fresh-mask butterfly uniformity and pipeline composition over arbitrary positive moduli.\\
+PQC ring foundations\newline\citep{iskander2026ring} & arXiv preprint & Security \& ZK & Kernel-only & Proves universal independence and masking results over modular rings.\\
+Prime-Field PINI\newline\citep{iskander2026prime} & arXiv preprint & Security \& ZK & Kernel-only & Proves compositional arithmetic masking security under fresh randomness between pipeline stages.\\
+Jolt-QED\newline\citep{biswas2026jolt} & arXiv preprint & Security \& ZK & Unverified front end & Proves Jolt instruction expansions implement corresponding instructions in a Sail-derived RISC-V model.\\
+SP1/\allowbreak Clean\newline\citep{succinctlabs2026spone} & Documented repository & Security \& ZK & Unverified front end & Proves instruction-chip soundness against Sail semantics and tracks correspondence to Rust arithmetic constraints.\\
+\end{longtable}

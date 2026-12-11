@@ -1,0 +1,2627 @@
+{
+  "batches": [
+    {
+      "crosschecks": 87,
+      "mismatches": 0,
+      "modules": [
+        "Graphiti.Core.AssocList",
+        "Graphiti.Core.AssocList.Basic",
+        "Graphiti.Core.AssocList.Bijective",
+        "Graphiti.Core.AssocList.Lemmas",
+        "Graphiti.Core.Basic",
+        "Graphiti.Core.BasicLemmas",
+        "Graphiti.Core.Dataflow",
+        "Graphiti.Core.Dataflow.BluespecPrinter",
+        "Graphiti.Core.Dataflow.Component",
+        "Graphiti.Core.Dataflow.DotParser",
+        "Graphiti.Core.Dataflow.DynamaticPrinter",
+        "Graphiti.Core.Dataflow.DynamaticTypes",
+        "Graphiti.Core.Dataflow.InferTypes",
+        "Graphiti.Core.Dataflow.JSLang",
+        "Graphiti.Core.Dataflow.JsonParser",
+        "Graphiti.Core.Dataflow.Rewrites",
+        "Graphiti.Core.Dataflow.Rewrites.BranchMuxToPure",
+        "Graphiti.Core.Dataflow.Rewrites.BranchPureMuxLeft",
+        "Graphiti.Core.Dataflow.Rewrites.BranchPureMuxRight",
+        "Graphiti.Core.Dataflow.Rewrites.CombineBranch",
+        "Graphiti.Core.Dataflow.Rewrites.CombineMux",
+        "Graphiti.Core.Dataflow.Rewrites.Fork10Rewrite",
+        "Graphiti.Core.Dataflow.Rewrites.Fork3Rewrite",
+        "Graphiti.Core.Dataflow.Rewrites.Fork4Rewrite",
+        "Graphiti.Core.Dataflow.Rewrites.Fork5Rewrite",
+        "Graphiti.Core.Dataflow.Rewrites.Fork6Rewrite",
+        "Graphiti.Core.Dataflow.Rewrites.Fork7Rewrite",
+        "Graphiti.Core.Dataflow.Rewrites.Fork8Rewrite",
+        "Graphiti.Core.Dataflow.Rewrites.Fork9Rewrite",
+        "Graphiti.Core.Dataflow.Rewrites.ForkJoin",
+        "Graphiti.Core.Dataflow.Rewrites.ForkPure",
+        "Graphiti.Core.Dataflow.Rewrites.JoinAssocL",
+        "Graphiti.Core.Dataflow.Rewrites.JoinAssocR",
+        "Graphiti.Core.Dataflow.Rewrites.JoinComm",
+        "Graphiti.Core.Dataflow.Rewrites.JoinCommCorrect",
+        "Graphiti.Core.Dataflow.Rewrites.JoinQueueLeftRewrite",
+        "Graphiti.Core.Dataflow.Rewrites.JoinQueueRightRewrite",
+        "Graphiti.Core.Dataflow.Rewrites.JoinRewrite",
+        "Graphiti.Core.Dataflow.Rewrites.JoinSplitElim",
+        "Graphiti.Core.Dataflow.Rewrites.JoinSplitLoopCond",
+        "Graphiti.Core.Dataflow.Rewrites.JoinSplitLoopCondAlt",
+        "Graphiti.Core.Dataflow.Rewrites.LoadRewrite",
+        "Graphiti.Core.Dataflow.Rewrites.LoopImplementationProof",
+        "Graphiti.Core.Dataflow.Rewrites.LoopRewrite2",
+        "Graphiti.Core.Dataflow.Rewrites.LoopRewriteCorrect",
+        "Graphiti.Core.Dataflow.Rewrites.MuxQueueRightRewrite",
+        "Graphiti.Core.Dataflow.Rewrites.PureJoinLeft",
+        "Graphiti.Core.Dataflow.Rewrites.PureJoinRight",
+        "Graphiti.Core.Dataflow.Rewrites.PureRewrites",
+        "Graphiti.Core.Dataflow.Rewrites.PureSeqComp",
+        "Graphiti.Core.Dataflow.Rewrites.PureSink",
+        "Graphiti.Core.Dataflow.Rewrites.PureSplitLeft",
+        "Graphiti.Core.Dataflow.Rewrites.PureSplitRight",
+        "Graphiti.Core.Dataflow.Rewrites.ReduceSplitJoin",
+        "Graphiti.Core.Dataflow.Rewrites.SplitSinkLeft",
+        "Graphiti.Core.Dataflow.Rewrites.SplitSinkRight",
+        "Graphiti.Core.Dataflow.TypeExpr",
+        "Graphiti.Core.Graph",
+        "Graphiti.Core.Graph.Environment",
+        "Graphiti.Core.Graph.ExprHigh",
+        "Graphiti.Core.Graph.ExprHighElaborator",
+        "Graphiti.Core.Graph.ExprHighLemmas",
+        "Graphiti.Core.Graph.ExprLow",
+        "Graphiti.Core.Graph.ExprLowLemmas",
+        "Graphiti.Core.Graph.Module",
+        "Graphiti.Core.Graph.ModuleLemmas",
+        "Graphiti.Core.Graph.ModuleReduction",
+        "Graphiti.Core.Graph.WellTyped",
+        "Graphiti.Core.Netlist",
+        "Graphiti.Core.Netlist.VerilogExport",
+        "Graphiti.Core.Rewriter",
+        "Graphiti.Core.RewriterLemmas",
+        "Graphiti.Core.Simp",
+        "Graphiti.Core.StateTrace",
+        "Graphiti.Core.StateTransition",
+        "Graphiti.Core.Tactic",
+        "Graphiti.Core.Types",
+        "Graphiti.Projects.AnalogCircuit",
+        "Graphiti.Projects.CFG.Basic",
+        "Graphiti.Projects.CFG.CFGNodeToDFGNode",
+        "Graphiti.Projects.CFG.MoveRW",
+        "Graphiti.Projects.CFG.Test",
+        "Graphiti.Projects.CombinationalStream",
+        "Graphiti.Projects.DeadlockRefinement",
+        "Graphiti.Projects.Flushability",
+        "Graphiti.Projects.Flushability.ConfluentModule",
+        "Graphiti.Projects.Flushability.DeterministicModule",
+        "Graphiti.Projects.Flushability.FlushedModule",
+        "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+        "Graphiti.Projects.Flushability.ModuleRefinement",
+        "Graphiti.Projects.Flushability.ModuleWellformeness",
+        "Graphiti.Projects.Flushability.Outputability",
+        "Graphiti.Projects.Flushability.RuleSwapping",
+        "Graphiti.Projects.Flushability.SimulationRelation",
+        "Graphiti.Projects.Liveness.ComposedModule",
+        "Graphiti.Projects.Liveness.StateTransitionLiveness",
+        "Graphiti.Projects.Noc.Buffer",
+        "Graphiti.Projects.Noc.BuildExpr",
+        "Graphiti.Projects.Noc.BuildModule",
+        "Graphiti.Projects.Noc.CorrectNoc",
+        "Graphiti.Projects.Noc.CorrectNocProof",
+        "Graphiti.Projects.Noc.Examples.TorusBag",
+        "Graphiti.Projects.Noc.Lang",
+        "Graphiti.Projects.Noc.Lemmas",
+        "Graphiti.Projects.Noc.Spec",
+        "Graphiti.Projects.Noc.Tactic",
+        "Graphiti.Projects.Noc.Topology.Mesh2D",
+        "Graphiti.Projects.Noc.Topology.Torus",
+        "Graphiti.Projects.Noc.Utils",
+        "Graphiti.Projects.TaggerRewrites.FusionParallelTaggers",
+        "Graphiti.Projects.TaggerRewrites.FusionTaggerTagger",
+        "Graphiti.Projects.TaggerRewrites.PushTaggerOutsideBranch",
+        "GraphitiTest.Core.Dataflow.AppliedLoopRewrite",
+        "GraphitiTest.Core.Dataflow.InferTypes",
+        "GraphitiTest.Core.Dataflow.TypeExpr",
+        "GraphitiTest.Core.Rewriter",
+        "GraphitiTest.Core.RewriterLemmas"
+      ],
+      "stem": "closure-batch-0"
+    },
+    {
+      "crosschecks": 2,
+      "mismatches": 0,
+      "modules": [
+        "Graphiti.Core.Trace",
+        "Graphiti.Projects.Liveness.ComposedLiveness",
+        "Graphiti.Projects.Liveness.ComposedModuleHist",
+        "Graphiti.Projects.Liveness.FlushRefinement",
+        "Graphiti.Projects.Liveness.ModuleHistory",
+        "GraphitiTest.Core.Trace"
+      ],
+      "stem": "closure-batch-1"
+    },
+    {
+      "crosschecks": 2,
+      "mismatches": 0,
+      "modules": [
+        "Graphiti.Projects.Liveness.ComposedLivenessDecreasing"
+      ],
+      "stem": "closure-batch-2"
+    },
+    {
+      "crosschecks": 1,
+      "mismatches": 0,
+      "modules": [
+        "Graphiti.Core.Dataflow.Rewrites.LoopRewrite"
+      ],
+      "stem": "closure-batch-3"
+    }
+  ],
+  "counts": {
+    "bv_decide": 0,
+    "custom_axiom": 2,
+    "kernel": 1041,
+    "kernel_skipped": 0,
+    "native_decide": 0,
+    "sorry": 81
+  },
+  "counts_by_kind": {
+    "documented": {
+      "bv_decide": 0,
+      "custom_axiom": 2,
+      "kernel": 1041,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 81
+    },
+    "supplemental": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "counts_by_module": {
+    "Graphiti.Core.AssocList": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.AssocList.Basic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.AssocList.Bijective": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.AssocList.Lemmas": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 157,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Basic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.BasicLemmas": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 20,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.BluespecPrinter": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Component": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.DotParser": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.DynamaticPrinter": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.DynamaticTypes": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.InferTypes": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.JSLang": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.JsonParser": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.BranchMuxToPure": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.BranchPureMuxLeft": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.BranchPureMuxRight": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.CombineBranch": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.CombineMux": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.Fork10Rewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.Fork3Rewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.Fork4Rewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.Fork5Rewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.Fork6Rewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.Fork7Rewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.Fork8Rewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.Fork9Rewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.ForkJoin": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.ForkPure": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.JoinAssocL": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.JoinAssocR": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.JoinComm": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.JoinCommCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 36,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.JoinQueueLeftRewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.JoinQueueRightRewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.JoinRewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.JoinSplitElim": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.JoinSplitLoopCond": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.JoinSplitLoopCondAlt": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.LoadRewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.LoopImplementationProof": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 49,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.LoopRewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.LoopRewrite2": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.LoopRewriteCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.MuxQueueRightRewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.PureJoinLeft": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.PureJoinRight": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.PureRewrites": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.PureSeqComp": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.PureSink": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.PureSplitLeft": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.PureSplitRight": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.ReduceSplitJoin": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.SplitSinkLeft": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.Rewrites.SplitSinkRight": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Dataflow.TypeExpr": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Graph": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Graph.Environment": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 3
+    },
+    "Graphiti.Core.Graph.ExprHigh": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Graph.ExprHighElaborator": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Graph.ExprHighLemmas": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Graph.ExprLow": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Graph.ExprLowLemmas": {
+      "bv_decide": 0,
+      "custom_axiom": 2,
+      "kernel": 144,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 2
+    },
+    "Graphiti.Core.Graph.Module": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Graph.ModuleLemmas": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 102,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 1
+    },
+    "Graphiti.Core.Graph.ModuleReduction": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 23,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Graph.WellTyped": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Netlist": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Netlist.VerilogExport": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Rewriter": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.RewriterLemmas": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 40,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Simp": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.StateTrace": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.StateTransition": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Tactic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Trace": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Core.Types": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.AnalogCircuit": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 23,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.CFG.Basic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.CFG.CFGNodeToDFGNode": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.CFG.MoveRW": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.CFG.Test": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.CombinationalStream": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 102,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.DeadlockRefinement": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 1
+    },
+    "Graphiti.Projects.Flushability": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Flushability.ConfluentModule": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 19,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 1
+    },
+    "Graphiti.Projects.Flushability.DeterministicModule": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Flushability.FlushedModule": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 38,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 7
+    },
+    "Graphiti.Projects.Flushability.JoinRewriteCorrect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 19,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 9
+    },
+    "Graphiti.Projects.Flushability.ModuleRefinement": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 1
+    },
+    "Graphiti.Projects.Flushability.ModuleWellformeness": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Flushability.Outputability": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Flushability.RuleSwapping": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Flushability.SimulationRelation": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Liveness.ComposedLiveness": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 11
+    },
+    "Graphiti.Projects.Liveness.ComposedLivenessDecreasing": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 27,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Liveness.ComposedModule": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Liveness.ComposedModuleHist": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Liveness.FlushRefinement": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Liveness.ModuleHistory": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Liveness.StateTransitionLiveness": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 1
+    },
+    "Graphiti.Projects.Noc.Buffer": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Noc.BuildExpr": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Noc.BuildModule": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Noc.CorrectNoc": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Noc.CorrectNocProof": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 3
+    },
+    "Graphiti.Projects.Noc.Examples.TorusBag": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Noc.Lang": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Noc.Lemmas": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 3
+    },
+    "Graphiti.Projects.Noc.Spec": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 6
+    },
+    "Graphiti.Projects.Noc.Tactic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Noc.Topology.Mesh2D": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.Noc.Topology.Torus": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 3
+    },
+    "Graphiti.Projects.Noc.Utils": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 28,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 29
+    },
+    "Graphiti.Projects.TaggerRewrites.FusionParallelTaggers": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.TaggerRewrites.FusionTaggerTagger": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Graphiti.Projects.TaggerRewrites.PushTaggerOutsideBranch": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "GraphitiTest.Core.Dataflow.AppliedLoopRewrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "GraphitiTest.Core.Dataflow.InferTypes": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "GraphitiTest.Core.Dataflow.TypeExpr": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "GraphitiTest.Core.Rewriter": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "GraphitiTest.Core.RewriterLemmas": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "GraphitiTest.Core.Trace": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "crosschecks": {
+    "count": 92,
+    "mismatches": 0
+  },
+  "custom_axioms": {
+    "Graphiti.ExprLow.AssocList.bijectivePortRenaming_inverse": [
+      {
+        "module": "Graphiti.Core.Graph.ExprLowLemmas",
+        "theorem": "Graphiti.ExprLow.build_module_interface'_unique"
+      },
+      {
+        "module": "Graphiti.Core.Graph.ExprLowLemmas",
+        "theorem": "Graphiti.ExprLow.build_module_interface_build_module_interface'"
+      }
+    ]
+  },
+  "documented_modules": [
+    "Graphiti.Core.AssocList",
+    "Graphiti.Core.AssocList.Basic",
+    "Graphiti.Core.AssocList.Bijective",
+    "Graphiti.Core.AssocList.Lemmas",
+    "Graphiti.Core.Basic",
+    "Graphiti.Core.BasicLemmas",
+    "Graphiti.Core.Dataflow",
+    "Graphiti.Core.Dataflow.BluespecPrinter",
+    "Graphiti.Core.Dataflow.Component",
+    "Graphiti.Core.Dataflow.DotParser",
+    "Graphiti.Core.Dataflow.DynamaticPrinter",
+    "Graphiti.Core.Dataflow.DynamaticTypes",
+    "Graphiti.Core.Dataflow.InferTypes",
+    "Graphiti.Core.Dataflow.JSLang",
+    "Graphiti.Core.Dataflow.JsonParser",
+    "Graphiti.Core.Dataflow.Rewrites",
+    "Graphiti.Core.Dataflow.Rewrites.BranchMuxToPure",
+    "Graphiti.Core.Dataflow.Rewrites.BranchPureMuxLeft",
+    "Graphiti.Core.Dataflow.Rewrites.BranchPureMuxRight",
+    "Graphiti.Core.Dataflow.Rewrites.CombineBranch",
+    "Graphiti.Core.Dataflow.Rewrites.CombineMux",
+    "Graphiti.Core.Dataflow.Rewrites.Fork10Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork3Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork4Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork5Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork6Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork7Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork8Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork9Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.ForkJoin",
+    "Graphiti.Core.Dataflow.Rewrites.ForkPure",
+    "Graphiti.Core.Dataflow.Rewrites.JoinAssocL",
+    "Graphiti.Core.Dataflow.Rewrites.JoinAssocR",
+    "Graphiti.Core.Dataflow.Rewrites.JoinComm",
+    "Graphiti.Core.Dataflow.Rewrites.JoinCommCorrect",
+    "Graphiti.Core.Dataflow.Rewrites.JoinQueueLeftRewrite",
+    "Graphiti.Core.Dataflow.Rewrites.JoinQueueRightRewrite",
+    "Graphiti.Core.Dataflow.Rewrites.JoinRewrite",
+    "Graphiti.Core.Dataflow.Rewrites.JoinSplitElim",
+    "Graphiti.Core.Dataflow.Rewrites.JoinSplitLoopCond",
+    "Graphiti.Core.Dataflow.Rewrites.JoinSplitLoopCondAlt",
+    "Graphiti.Core.Dataflow.Rewrites.LoadRewrite",
+    "Graphiti.Core.Dataflow.Rewrites.LoopImplementationProof",
+    "Graphiti.Core.Dataflow.Rewrites.LoopRewrite",
+    "Graphiti.Core.Dataflow.Rewrites.LoopRewrite2",
+    "Graphiti.Core.Dataflow.Rewrites.LoopRewriteCorrect",
+    "Graphiti.Core.Dataflow.Rewrites.MuxQueueRightRewrite",
+    "Graphiti.Core.Dataflow.Rewrites.PureJoinLeft",
+    "Graphiti.Core.Dataflow.Rewrites.PureJoinRight",
+    "Graphiti.Core.Dataflow.Rewrites.PureRewrites",
+    "Graphiti.Core.Dataflow.Rewrites.PureSeqComp",
+    "Graphiti.Core.Dataflow.Rewrites.PureSink",
+    "Graphiti.Core.Dataflow.Rewrites.PureSplitLeft",
+    "Graphiti.Core.Dataflow.Rewrites.PureSplitRight",
+    "Graphiti.Core.Dataflow.Rewrites.ReduceSplitJoin",
+    "Graphiti.Core.Dataflow.Rewrites.SplitSinkLeft",
+    "Graphiti.Core.Dataflow.Rewrites.SplitSinkRight",
+    "Graphiti.Core.Dataflow.TypeExpr",
+    "Graphiti.Core.Graph",
+    "Graphiti.Core.Graph.Environment",
+    "Graphiti.Core.Graph.ExprHigh",
+    "Graphiti.Core.Graph.ExprHighElaborator",
+    "Graphiti.Core.Graph.ExprHighLemmas",
+    "Graphiti.Core.Graph.ExprLow",
+    "Graphiti.Core.Graph.ExprLowLemmas",
+    "Graphiti.Core.Graph.Module",
+    "Graphiti.Core.Graph.ModuleLemmas",
+    "Graphiti.Core.Graph.ModuleReduction",
+    "Graphiti.Core.Graph.WellTyped",
+    "Graphiti.Core.Netlist",
+    "Graphiti.Core.Netlist.VerilogExport",
+    "Graphiti.Core.Rewriter",
+    "Graphiti.Core.RewriterLemmas",
+    "Graphiti.Core.Simp",
+    "Graphiti.Core.StateTrace",
+    "Graphiti.Core.StateTransition",
+    "Graphiti.Core.Tactic",
+    "Graphiti.Core.Trace",
+    "Graphiti.Core.Types",
+    "Graphiti.Projects.AnalogCircuit",
+    "Graphiti.Projects.CFG.Basic",
+    "Graphiti.Projects.CFG.CFGNodeToDFGNode",
+    "Graphiti.Projects.CFG.MoveRW",
+    "Graphiti.Projects.CFG.Test",
+    "Graphiti.Projects.CombinationalStream",
+    "Graphiti.Projects.DeadlockRefinement",
+    "Graphiti.Projects.Flushability",
+    "Graphiti.Projects.Flushability.ConfluentModule",
+    "Graphiti.Projects.Flushability.DeterministicModule",
+    "Graphiti.Projects.Flushability.FlushedModule",
+    "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+    "Graphiti.Projects.Flushability.ModuleRefinement",
+    "Graphiti.Projects.Flushability.ModuleWellformeness",
+    "Graphiti.Projects.Flushability.Outputability",
+    "Graphiti.Projects.Flushability.RuleSwapping",
+    "Graphiti.Projects.Flushability.SimulationRelation",
+    "Graphiti.Projects.Liveness.ComposedLiveness",
+    "Graphiti.Projects.Liveness.ComposedLivenessDecreasing",
+    "Graphiti.Projects.Liveness.ComposedModule",
+    "Graphiti.Projects.Liveness.ComposedModuleHist",
+    "Graphiti.Projects.Liveness.FlushRefinement",
+    "Graphiti.Projects.Liveness.ModuleHistory",
+    "Graphiti.Projects.Liveness.StateTransitionLiveness",
+    "Graphiti.Projects.Noc.Buffer",
+    "Graphiti.Projects.Noc.BuildExpr",
+    "Graphiti.Projects.Noc.BuildModule",
+    "Graphiti.Projects.Noc.CorrectNoc",
+    "Graphiti.Projects.Noc.CorrectNocProof",
+    "Graphiti.Projects.Noc.Examples.TorusBag",
+    "Graphiti.Projects.Noc.Lang",
+    "Graphiti.Projects.Noc.Lemmas",
+    "Graphiti.Projects.Noc.Spec",
+    "Graphiti.Projects.Noc.Tactic",
+    "Graphiti.Projects.Noc.Topology.Mesh2D",
+    "Graphiti.Projects.Noc.Topology.Torus",
+    "Graphiti.Projects.Noc.Utils",
+    "Graphiti.Projects.TaggerRewrites.FusionParallelTaggers",
+    "Graphiti.Projects.TaggerRewrites.FusionTaggerTagger",
+    "Graphiti.Projects.TaggerRewrites.PushTaggerOutsideBranch",
+    "GraphitiTest.Core.Dataflow.AppliedLoopRewrite",
+    "GraphitiTest.Core.Dataflow.InferTypes",
+    "GraphitiTest.Core.Dataflow.TypeExpr",
+    "GraphitiTest.Core.Rewriter",
+    "GraphitiTest.Core.RewriterLemmas",
+    "GraphitiTest.Core.Trace"
+  ],
+  "exit_code": 1,
+  "generated_excluded": 1140,
+  "import_conflict_splits": [
+    {
+      "import": "Graphiti.Core.Dataflow.Rewrites.LoopRewrite",
+      "moved": [
+        "Graphiti.Core.Dataflow.Rewrites.LoopRewrite"
+      ],
+      "other": "Graphiti.Core.Dataflow.Rewrites.LoopRewriteCorrect"
+    },
+    {
+      "import": "Graphiti.Core.Trace",
+      "moved": [
+        "Graphiti.Core.Trace",
+        "Graphiti.Projects.Liveness.ComposedLiveness",
+        "Graphiti.Projects.Liveness.ComposedLivenessDecreasing",
+        "Graphiti.Projects.Liveness.ComposedModuleHist",
+        "Graphiti.Projects.Liveness.FlushRefinement",
+        "Graphiti.Projects.Liveness.ModuleHistory",
+        "GraphitiTest.Core.Trace"
+      ],
+      "other": "Graphiti.Core.StateTrace"
+    },
+    {
+      "import": "Graphiti.Projects.Liveness.ComposedLivenessDecreasing",
+      "moved": [
+        "Graphiti.Projects.Liveness.ComposedLivenessDecreasing"
+      ],
+      "other": "Graphiti.Projects.Liveness.ComposedLiveness"
+    }
+  ],
+  "kernel_skipped": [],
+  "missing_sources": [],
+  "modules": [
+    "Graphiti.Core.AssocList",
+    "Graphiti.Core.AssocList.Basic",
+    "Graphiti.Core.AssocList.Bijective",
+    "Graphiti.Core.AssocList.Lemmas",
+    "Graphiti.Core.Basic",
+    "Graphiti.Core.BasicLemmas",
+    "Graphiti.Core.Dataflow",
+    "Graphiti.Core.Dataflow.BluespecPrinter",
+    "Graphiti.Core.Dataflow.Component",
+    "Graphiti.Core.Dataflow.DotParser",
+    "Graphiti.Core.Dataflow.DynamaticPrinter",
+    "Graphiti.Core.Dataflow.DynamaticTypes",
+    "Graphiti.Core.Dataflow.InferTypes",
+    "Graphiti.Core.Dataflow.JSLang",
+    "Graphiti.Core.Dataflow.JsonParser",
+    "Graphiti.Core.Dataflow.Rewrites",
+    "Graphiti.Core.Dataflow.Rewrites.BranchMuxToPure",
+    "Graphiti.Core.Dataflow.Rewrites.BranchPureMuxLeft",
+    "Graphiti.Core.Dataflow.Rewrites.BranchPureMuxRight",
+    "Graphiti.Core.Dataflow.Rewrites.CombineBranch",
+    "Graphiti.Core.Dataflow.Rewrites.CombineMux",
+    "Graphiti.Core.Dataflow.Rewrites.Fork10Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork3Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork4Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork5Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork6Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork7Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork8Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.Fork9Rewrite",
+    "Graphiti.Core.Dataflow.Rewrites.ForkJoin",
+    "Graphiti.Core.Dataflow.Rewrites.ForkPure",
+    "Graphiti.Core.Dataflow.Rewrites.JoinAssocL",
+    "Graphiti.Core.Dataflow.Rewrites.JoinAssocR",
+    "Graphiti.Core.Dataflow.Rewrites.JoinComm",
+    "Graphiti.Core.Dataflow.Rewrites.JoinCommCorrect",
+    "Graphiti.Core.Dataflow.Rewrites.JoinQueueLeftRewrite",
+    "Graphiti.Core.Dataflow.Rewrites.JoinQueueRightRewrite",
+    "Graphiti.Core.Dataflow.Rewrites.JoinRewrite",
+    "Graphiti.Core.Dataflow.Rewrites.JoinSplitElim",
+    "Graphiti.Core.Dataflow.Rewrites.JoinSplitLoopCond",
+    "Graphiti.Core.Dataflow.Rewrites.JoinSplitLoopCondAlt",
+    "Graphiti.Core.Dataflow.Rewrites.LoadRewrite",
+    "Graphiti.Core.Dataflow.Rewrites.LoopImplementationProof",
+    "Graphiti.Core.Dataflow.Rewrites.LoopRewrite",
+    "Graphiti.Core.Dataflow.Rewrites.LoopRewrite2",
+    "Graphiti.Core.Dataflow.Rewrites.LoopRewriteCorrect",
+    "Graphiti.Core.Dataflow.Rewrites.MuxQueueRightRewrite",
+    "Graphiti.Core.Dataflow.Rewrites.PureJoinLeft",
+    "Graphiti.Core.Dataflow.Rewrites.PureJoinRight",
+    "Graphiti.Core.Dataflow.Rewrites.PureRewrites",
+    "Graphiti.Core.Dataflow.Rewrites.PureSeqComp",
+    "Graphiti.Core.Dataflow.Rewrites.PureSink",
+    "Graphiti.Core.Dataflow.Rewrites.PureSplitLeft",
+    "Graphiti.Core.Dataflow.Rewrites.PureSplitRight",
+    "Graphiti.Core.Dataflow.Rewrites.ReduceSplitJoin",
+    "Graphiti.Core.Dataflow.Rewrites.SplitSinkLeft",
+    "Graphiti.Core.Dataflow.Rewrites.SplitSinkRight",
+    "Graphiti.Core.Dataflow.TypeExpr",
+    "Graphiti.Core.Graph",
+    "Graphiti.Core.Graph.Environment",
+    "Graphiti.Core.Graph.ExprHigh",
+    "Graphiti.Core.Graph.ExprHighElaborator",
+    "Graphiti.Core.Graph.ExprHighLemmas",
+    "Graphiti.Core.Graph.ExprLow",
+    "Graphiti.Core.Graph.ExprLowLemmas",
+    "Graphiti.Core.Graph.Module",
+    "Graphiti.Core.Graph.ModuleLemmas",
+    "Graphiti.Core.Graph.ModuleReduction",
+    "Graphiti.Core.Graph.WellTyped",
+    "Graphiti.Core.Netlist",
+    "Graphiti.Core.Netlist.VerilogExport",
+    "Graphiti.Core.Rewriter",
+    "Graphiti.Core.RewriterLemmas",
+    "Graphiti.Core.Simp",
+    "Graphiti.Core.StateTrace",
+    "Graphiti.Core.StateTransition",
+    "Graphiti.Core.Tactic",
+    "Graphiti.Core.Trace",
+    "Graphiti.Core.Types",
+    "Graphiti.Projects.AnalogCircuit",
+    "Graphiti.Projects.CFG.Basic",
+    "Graphiti.Projects.CFG.CFGNodeToDFGNode",
+    "Graphiti.Projects.CFG.MoveRW",
+    "Graphiti.Projects.CFG.Test",
+    "Graphiti.Projects.CombinationalStream",
+    "Graphiti.Projects.DeadlockRefinement",
+    "Graphiti.Projects.Flushability",
+    "Graphiti.Projects.Flushability.ConfluentModule",
+    "Graphiti.Projects.Flushability.DeterministicModule",
+    "Graphiti.Projects.Flushability.FlushedModule",
+    "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+    "Graphiti.Projects.Flushability.ModuleRefinement",
+    "Graphiti.Projects.Flushability.ModuleWellformeness",
+    "Graphiti.Projects.Flushability.Outputability",
+    "Graphiti.Projects.Flushability.RuleSwapping",
+    "Graphiti.Projects.Flushability.SimulationRelation",
+    "Graphiti.Projects.Liveness.ComposedLiveness",
+    "Graphiti.Projects.Liveness.ComposedLivenessDecreasing",
+    "Graphiti.Projects.Liveness.ComposedModule",
+    "Graphiti.Projects.Liveness.ComposedModuleHist",
+    "Graphiti.Projects.Liveness.FlushRefinement",
+    "Graphiti.Projects.Liveness.ModuleHistory",
+    "Graphiti.Projects.Liveness.StateTransitionLiveness",
+    "Graphiti.Projects.Noc.Buffer",
+    "Graphiti.Projects.Noc.BuildExpr",
+    "Graphiti.Projects.Noc.BuildModule",
+    "Graphiti.Projects.Noc.CorrectNoc",
+    "Graphiti.Projects.Noc.CorrectNocProof",
+    "Graphiti.Projects.Noc.Examples.TorusBag",
+    "Graphiti.Projects.Noc.Lang",
+    "Graphiti.Projects.Noc.Lemmas",
+    "Graphiti.Projects.Noc.Spec",
+    "Graphiti.Projects.Noc.Tactic",
+    "Graphiti.Projects.Noc.Topology.Mesh2D",
+    "Graphiti.Projects.Noc.Topology.Torus",
+    "Graphiti.Projects.Noc.Utils",
+    "Graphiti.Projects.TaggerRewrites.FusionParallelTaggers",
+    "Graphiti.Projects.TaggerRewrites.FusionTaggerTagger",
+    "Graphiti.Projects.TaggerRewrites.PushTaggerOutsideBranch",
+    "GraphitiTest.Core.Dataflow.AppliedLoopRewrite",
+    "GraphitiTest.Core.Dataflow.InferTypes",
+    "GraphitiTest.Core.Dataflow.TypeExpr",
+    "GraphitiTest.Core.Rewriter",
+    "GraphitiTest.Core.RewriterLemmas",
+    "GraphitiTest.Core.Trace"
+  ],
+  "native_impl_findings": [],
+  "project": "$ROOT/artifacts/graphiti",
+  "runtime_seconds": 685.943,
+  "sorry_theorems": [
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Core.Graph.Environment",
+      "theorem": "Graphiti.FinEnv.exists_fresh"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Core.Graph.Environment",
+      "theorem": "Graphiti.FinEnv.select_fresh'_spec"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Core.Graph.Environment",
+      "theorem": "Graphiti.FinEnv.select_fresh_spec"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Core.Graph.ExprLowLemmas",
+      "theorem": "Graphiti.ExprLow.build_module_connect_foldr"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Core.Graph.ExprLowLemmas",
+      "theorem": "Graphiti.ExprLow.well_typed_well_typed'"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Core.Graph.ModuleLemmas",
+      "theorem": "Graphiti.Module.foldr_acc_plist_2"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.DeadlockRefinement",
+      "theorem": "Graphiti.refines_\u03d52"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.ConfluentModule",
+      "theorem": "Graphiti.strong_is_global"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.flushed_idempotent"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.flushesTo_implies_flushable"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.instDeterministicFlushedOfDeterministicInputsOfDeterministicOutputsOfGloballyConfluent"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.instDeterministicInputsFlushedOfGloballyConfluent"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.instDeterministicOfFlushed"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.instWeakSimulationRelation\u03c6\u2081"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.FlushedModule",
+      "theorem": "Graphiti.nonflushed_refines_flushed"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.find?_join1_data"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.find?_join1_data2"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.find?_join2_data"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.find?_join2_data2"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.find?_pure_data2"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.f\u2086"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.instQuasiConfluentStringLhsModuleTypeLhsModule"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.refines\u2080''"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.JoinRewriteCorrect",
+      "theorem": "Graphiti.JoinRewrite.refines\u2084"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Flushability.ModuleRefinement",
+      "theorem": "Graphiti.refines\u2081"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_computational_equiv"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_input_star_maps"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_input_transitive"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_liveness2"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_liveness_simp"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_reachable_states"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_reachness_empty"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_reachness_empty_2"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_steps_holds"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "gcompf_steps_holds_"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Liveness.ComposedLiveness",
+      "theorem": "input_output_single_tpe"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Liveness.StateTransitionLiveness",
+      "theorem": "Graphiti.star_eq_star_rev"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.CorrectNocProof",
+      "theorem": "Graphiti.Projects.Noc.correct"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.CorrectNocProof",
+      "theorem": "Graphiti.Projects.Noc.refines_initial"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.CorrectNocProof",
+      "theorem": "Graphiti.Projects.Noc.refines_\u03c6"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Lemmas",
+      "theorem": "Graphiti.Projects.Noc.conns_getConnDir_out"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Lemmas",
+      "theorem": "Graphiti.Projects.Noc.conns_isConn_inp"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Lemmas",
+      "theorem": "Graphiti.Projects.Noc.conns_isConn_out"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Spec",
+      "theorem": "Graphiti.Projects.Noc.instMatchInterfaceNatNamedSpec_bagTSpec_mqueueTSpec_bagSpec_mqueue"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Spec",
+      "theorem": "Graphiti.Projects.Noc.instMatchInterfaceNatNamedSpec_bagTStateSpec_bagBuild_module"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Spec",
+      "theorem": "Graphiti.Projects.Noc.instMatchInterfaceNatNamedSpec_mqueueTSpec_bagTSpec_mqueueSpec_bag"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Spec",
+      "theorem": "Graphiti.Projects.Noc.instMatchInterfaceNatNamedSpec_mqueueTStateSpec_mqueueBuild_module"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Spec",
+      "theorem": "Graphiti.Projects.Noc.instMatchInterfaceNatStateNamedSpec_bagTBuild_moduleSpec_bag"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Spec",
+      "theorem": "Graphiti.Projects.Noc.instMatchInterfaceNatStateNamedSpec_mqueueTBuild_moduleSpec_mqueue"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Topology.Torus",
+      "theorem": "Graphiti.Projects.Noc.DirectedTorus.neigh_inp_uniform"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Topology.Torus",
+      "theorem": "Graphiti.Projects.Noc.DirectedTorus.neigh_ok"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Topology.Torus",
+      "theorem": "Graphiti.Projects.Noc.DirectedTorus.neigh_out_uniform"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.RelIO.liftFinf_get"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.RelIO.liftFinf_in"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.RelIO.mapVal"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.RelInt.liftFinf_in"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.RelInt.liftFinf_in'"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.Vector.mapIdx_eq_map"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.add_mul"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.fin_range_get"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.idx_in_vec"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_Perm_eraseIdx"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_Perm_insertIdx"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_insertIdx_length"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_mem_concat_either'"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_mem_eraseIdx"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_perm_in"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_set_eraseIdx"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_set_flatten"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.list_set_sum"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.perm_eraseIdx"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_in_if_idx"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_point_eq"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_concat_in"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_concat_perm"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_cons_in"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_cons_perm"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_cons_remove_in"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_map"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_reconstruct"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Graphiti.Projects.Noc.Utils",
+      "theorem": "Graphiti.Projects.Noc.vec_set_toList"
+    }
+  ],
+  "source_scan": {
+    "counts": {
+      "admit": 0,
+      "axiom_decl": 1,
+      "bv_decide": 0,
+      "debug_skipKernelTC": 0,
+      "decide_native": 0,
+      "extern_attr": 0,
+      "implemented_by": 2,
+      "maxHeartbeats_0": 3,
+      "native_decide": 0,
+      "ofReduceBool": 0,
+      "sorry": 155,
+      "unsafe_decl": 1
+    },
+    "files": [
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Core/Dataflow/Rewrites/JoinRewrite.lean"
+      },
+      {
+        "counts": {
+          "maxHeartbeats_0": 2
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Core/Dataflow/Rewrites/LoopImplementationProof.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Core/Graph/Environment.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 2
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Core/Graph/ExprLow.lean"
+      },
+      {
+        "counts": {
+          "axiom_decl": 1,
+          "sorry": 2
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Core/Graph/ExprLowLemmas.lean"
+      },
+      {
+        "counts": {
+          "sorry": 4
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Core/Graph/ModuleLemmas.lean"
+      },
+      {
+        "counts": {
+          "unsafe_decl": 1
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Experimental/BagModule.lean"
+      },
+      {
+        "counts": {
+          "sorry": 4
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Experimental/JoinRewriteCorrect.lean"
+      },
+      {
+        "counts": {
+          "sorry": 5
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Experimental/MatchGoal.lean"
+      },
+      {
+        "counts": {
+          "sorry": 2
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Experimental/MergeRewriteCorrect.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Experimental/MuxTaggedRewrite.lean"
+      },
+      {
+        "counts": {
+          "sorry": 4
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Experimental/TwoPhaseCommit.lean"
+      },
+      {
+        "counts": {
+          "sorry": 11
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Experimental/InductivePhi/LockedQueue.lean"
+      },
+      {
+        "counts": {
+          "sorry": 5
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Experimental/InductivePhi/LockedQueueRevAll.lean"
+      },
+      {
+        "counts": {
+          "sorry": 11
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Experimental/Noc/Correctness/CorrectBuildExpr.lean"
+      },
+      {
+        "counts": {
+          "sorry": 3
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Experimental/Noc/Correctness/QueueSpecInBagSpec.lean"
+      },
+      {
+        "counts": {
+          "sorry": 10
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Experimental/Noc/Correctness/RouterIn.lean"
+      },
+      {
+        "counts": {
+          "sorry": 8
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Experimental/Noc/Correctness/TorusAbsoluteUnbounded.lean"
+      },
+      {
+        "counts": {
+          "sorry": 6
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Experimental/Noc/Correctness/UnboundedQueueInUnboundedBag.lean"
+      },
+      {
+        "counts": {
+          "sorry": 3
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Projects/DeadlockRefinement.lean"
+      },
+      {
+        "counts": {
+          "sorry": 4
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Projects/Flushability/ConfluentModule.lean"
+      },
+      {
+        "counts": {
+          "sorry": 7
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Projects/Flushability/FlushedModule.lean"
+      },
+      {
+        "counts": {
+          "sorry": 10
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Projects/Flushability/JoinRewriteCorrect.lean"
+      },
+      {
+        "counts": {
+          "sorry": 3
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Projects/Flushability/ModuleRefinement.lean"
+      },
+      {
+        "counts": {
+          "sorry": 5
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Projects/Liveness/ComposedLiveness.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Projects/Liveness/StateTransitionLiveness.lean"
+      },
+      {
+        "counts": {
+          "sorry": 2
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Projects/Noc/CorrectNocProof.lean"
+      },
+      {
+        "counts": {
+          "sorry": 3
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Projects/Noc/Lemmas.lean"
+      },
+      {
+        "counts": {
+          "sorry": 31
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Projects/Noc/Utils.lean"
+      },
+      {
+        "counts": {
+          "sorry": 8
+        },
+        "file": "$ROOT/artifacts/graphiti/Graphiti/Projects/Noc/Topology/Torus.lean"
+      },
+      {
+        "counts": {
+          "maxHeartbeats_0": 1
+        },
+        "file": "$ROOT/artifacts/graphiti/GraphitiTest/Core/Dataflow/AppliedLoopRewrite.lean"
+      }
+    ],
+    "lean_files": 150
+  }
+}

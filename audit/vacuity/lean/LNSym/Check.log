@@ -1,0 +1,84 @@
+@SHA512.sha512_block_armv8_loop_1 : ∀ {N SP CtxBase InputBase : BitVec 64} {nsteps : Nat} (si sf : ArmState),
+  N = 0x1#64 →
+    SHA512.prelude 0x126500#64 N SP CtxBase InputBase si →
+      nsteps = 8 → sf = run nsteps si → SHA512.loop_post_1 (0x126500#64 + ↑nsteps * 4) N SP CtxBase InputBase si sf
+@GCMGmultV8Program.gcm_gmult_v8_program_run_27 : ∀ {Xi : BitVec (16 * 8)} (s0 sf : ArmState)
+  {H1_hi H1_lo H0_hi H0_lo : BitVec 64},
+  s0.program = GCMGmultV8Program.gcm_gmult_v8_program →
+    read_err s0 = StateError.None →
+      read_pc s0 = GCMGmultV8Program.gcm_gmult_v8_program.min ⋯ →
+        CheckSPAlignment s0 →
+          Xi = Memory.read_bytes 16 (read_gpr 64 0x0#5 s0) s0.mem →
+            H0_hi ++ H0_lo = Memory.read_bytes 16 (read_gpr 64 0x1#5 s0) s0.mem →
+              H1_hi ++ H1_lo = Memory.read_bytes 16 (read_gpr 64 0x1#5 s0 + 0x10#64) s0.mem →
+                H1_lo = H0_hi ^^^ H0_lo →
+                  Memory.Region.pairwiseSeparate
+                      [(read_gpr 64 0x0#5 s0, 16), (read_gpr 64 0x1#5 s0, 16), (read_gpr 64 0x1#5 s0 + 0x10#64, 16)] →
+                    sf = run (List.length GCMGmultV8Program.gcm_gmult_v8_program) s0 →
+                      read_err sf = StateError.None ∧
+                        sf.program = GCMGmultV8Program.gcm_gmult_v8_program ∧
+                          CheckSPAlignment sf ∧
+                            read_pc sf = r (StateField.GPR 0x1e#5) s0 ∧
+                              (∀ (f : StateField),
+                                  ¬f ∈
+                                        [StateField.SFP 0, StateField.SFP 1, StateField.SFP 2, StateField.SFP 3,
+                                          StateField.SFP 17, StateField.SFP 18, StateField.SFP 19, StateField.SFP 20,
+                                          StateField.SFP 21, StateField.PC] →
+                                    r f sf = r f s0) ∧
+                                (∀ (n : Nat) (addr : BitVec 64),
+                                    Memory.Region.pairwiseSeparate [(addr, n), (r (StateField.GPR 0) s0, 16)] →
+                                      read_mem_bytes n addr sf = read_mem_bytes n addr s0) ∧
+                                  Memory.read_bytes 16 (r (StateField.GPR 0) s0) sf.mem =
+                                    rev_elems 128 8 (GCMV8.GCMGmultV8_alt (H0_hi ++ H0_lo) (rev_elems 128 8 Xi ⋯ ⋯)) ⋯ ⋯
+'SHA512.sha512_block_armv8_loop_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GCMGmultV8Program.gcm_gmult_v8_program_run_27' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound,
+ mem_separate_contiguous_regions._native.bv_decide.ax_1_5,
+ mem_separate_starting_addresses_neq._native.bv_decide.ax_1_5,
+ GCMGmultV8Program.rev_elems_128_8_eq_rev_elems_64_8_extractLsb'._native.bv_decide.ax_1_5,
+ GCMGmultV8Program.rev_elems_64_8_append_eq_rev_elems_128_8._native.bv_decide.ax_1_5,
+ Memory.read_write_bytes_different._native.bv_decide.ax_1_9,
+ GCMGmultV8Program.lsb_from_extractLsb'_of_append_self._native.bv_decide.ax_1_5✝,
+ GCMGmultV8Program.msb_from_extractLsb'_of_append_self._native.bv_decide.ax_1_5✝,
+ GCMGmultV8Program.BitVec.and_high_to_extractLsb'_concat._native.bv_decide.ax_1_5✝,
+ GCMGmultV8Program.BitVec.extractLsb'_64_128_of_appends._native.bv_decide.ax_1_5✝]
+def SHA512.prelude : BitVec 64 → BitVec 64 → BitVec 64 → BitVec 64 → BitVec 64 → ArmState → Prop :=
+fun PC N SP CtxBase InputBase si =>
+  si.program = SHA512.program ∧
+    r StateField.PC si = PC ∧
+      r StateField.ERR si = StateError.None ∧
+        CheckSPAlignment si ∧
+          SHA512.stack_ptr si = SP - 0x10#64 ∧
+            SHA512.num_blocks si = N ∧
+              SHA512.ctx_addr si = CtxBase ∧
+                SHA512.input_addr si = InputBase + 0x80#64 ∧
+                  r (StateField.GPR 0x3#5) si = SHA512.KtblAddr ∧
+                    Memory.read_bytes 64 CtxBase si.mem = SHA2.h0_512.toBitVec ∧
+                      Memory.read_bytes (SHA2.k_512.length * 8) SHA512.KtblAddr si.mem =
+                          BitVec.flatten SHA2.k_512.reverse ∧
+                        Memory.Region.pairwiseSeparate
+                            [(SP - 0x10#64, 16), (CtxBase, 64), (InputBase, N.toNat * 128),
+                              (SHA512.KtblAddr, SHA2.k_512.length * 8)] ∧
+                          r (StateField.SFP 0x0#5) si = Memory.read_bytes 16 CtxBase si.mem ∧
+                            r (StateField.SFP 0x1#5) si = Memory.read_bytes 16 (CtxBase + 0x10#64) si.mem ∧
+                              r (StateField.SFP 0x2#5) si = Memory.read_bytes 16 (CtxBase + 0x20#64) si.mem ∧
+                                r (StateField.SFP 0x3#5) si = Memory.read_bytes 16 (CtxBase + 0x30#64) si.mem ∧
+                                  r (StateField.SFP 0x10#5) si =
+                                      DPSFP.vrev128_64_8 (Memory.read_bytes 16 InputBase si.mem) ∧
+                                    r (StateField.SFP 0x11#5) si =
+                                        DPSFP.vrev128_64_8 (Memory.read_bytes 16 (InputBase + 0x10#64) si.mem) ∧
+                                      r (StateField.SFP 0x12#5) si =
+                                          DPSFP.vrev128_64_8 (Memory.read_bytes 16 (InputBase + 0x20#64) si.mem) ∧
+                                        r (StateField.SFP 0x13#5) si =
+                                            DPSFP.vrev128_64_8 (Memory.read_bytes 16 (InputBase + 0x30#64) si.mem) ∧
+                                          r (StateField.SFP 0x14#5) si =
+                                              DPSFP.vrev128_64_8 (Memory.read_bytes 16 (InputBase + 0x40#64) si.mem) ∧
+                                            r (StateField.SFP 0x15#5) si =
+                                                DPSFP.vrev128_64_8 (Memory.read_bytes 16 (InputBase + 0x50#64) si.mem) ∧
+                                              r (StateField.SFP 0x16#5) si =
+                                                  DPSFP.vrev128_64_8
+                                                    (Memory.read_bytes 16 (InputBase + 0x60#64) si.mem) ∧
+                                                r (StateField.SFP 0x17#5) si =
+                                                  DPSFP.vrev128_64_8 (Memory.read_bytes 16 (InputBase + 0x70#64) si.mem)

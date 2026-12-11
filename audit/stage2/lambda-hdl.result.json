@@ -1,0 +1,19 @@
+{
+  "name": "lambda-hdl",
+  "scope": "artifacts/lambda-hdl",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "LambdaHDL"
+      ],
+      "exit": 0,
+      "wall_time_s": 9.036
+    }
+  ],
+  "wall_time_s": 9.04,
+  "complete": true,
+  "log_path": "audit/stage2/lambda-hdl.log"
+}

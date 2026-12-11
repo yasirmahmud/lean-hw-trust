@@ -1,0 +1,128 @@
+[
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "PacSat.Aig",
+    "ordinal": 1,
+    "theorem": "PacSat.Aig.denote_and"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "PacSat.AigPoly",
+    "ordinal": 26,
+    "theorem": "PacSat.idem_\u03b2aig"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "PacSat.Aiger",
+    "ordinal": 51,
+    "theorem": "PacSat.aigEq_sound"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "PacSat.AmuletSat",
+    "ordinal": 76,
+    "theorem": "PacSat.sig_transfer"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "PacSat.Encode",
+    "ordinal": 101,
+    "theorem": "PacSat.idem_\u03b2sig"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "PacSat.Reflect",
+    "ordinal": 126,
+    "theorem": "List.mergeSort.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "PacSat.ReflectSound",
+    "ordinal": 151,
+    "theorem": "PacSat.stepEq.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "PacSat.ReflectSound",
+    "ordinal": 176,
+    "theorem": "PacSat.monMergeFuel.eq_3"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "PacSat.ReflectSound",
+    "ordinal": 201,
+    "theorem": "PacSat.evalPoly_perm"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "PacSat.ReflectSound",
+    "ordinal": 226,
+    "theorem": "PacSat.products.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "PacSat.Spec",
+    "ordinal": 251,
+    "theorem": "PacSat.toNat_ofBoolListLE_map"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "PacSat.Spec",
+    "ordinal": 276,
+    "theorem": "PacSat.evalPoly_wpolyS"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "PacSat.TalismanAiger",
+    "ordinal": 301,
+    "theorem": "PacSat.is_multiplier_gp"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "PacSat.TalismanAxioms",
+    "ordinal": 326,
+    "theorem": "PacSat.axiomOkTM.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "PacSat.TalismanGuess",
+    "ordinal": 351,
+    "theorem": "PacSat.faSumInts_sat"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "PacSat.TalismanGuess",
+    "ordinal": 376,
+    "theorem": "PacSat.litVal.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "PacSat.TalismanGuess",
+    "ordinal": 401,
+    "theorem": "PacSat.weightSumNat_take_le"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "PacSat.TalismanSpec",
+    "ordinal": 426,
+    "theorem": "PacSat.specPolyTM.eq_1"
+  }
+]

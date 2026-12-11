@@ -1,0 +1,61 @@
+{
+  "name": "sparkle-ip",
+  "scope": "artifacts/sparkle",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.LoopProps:dynlib"
+      ],
+      "exit": 0,
+      "wall_time_s": 12.808
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.CSRProps"
+      ],
+      "exit": 1,
+      "wall_time_s": 10.239
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+Sparkle.Verification.Divider.Bridge",
+        "+Sparkle.Verification.Divider.States33"
+      ],
+      "exit": 1,
+      "wall_time_s": 142.985
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "IP.RV32"
+      ],
+      "exit": 0,
+      "wall_time_s": 9.933
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+IP.Crypto.Proof.Ed25519FieldTheorems"
+      ],
+      "exit": 0,
+      "wall_time_s": 39.055
+    }
+  ],
+  "wall_time_s": 215.02,
+  "complete": true,
+  "log_path": "audit/stage2/sparkle-ip.log",
+  "finished_by": "claude stage2_finish_claude.py (A3 stopped at Codex usage limit)"
+}

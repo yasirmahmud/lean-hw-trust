@@ -1,0 +1,2501 @@
+[
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "ALUCircuit",
+    "ordinal": 1,
+    "theorem": "CPUShallow.V_w251.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "ALUCircuit",
+    "ordinal": 26,
+    "theorem": "CaseCPU.Bridge.alu_srl"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "ALUCircuit",
+    "ordinal": 51,
+    "theorem": "CPUShallow.V_w240.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "ALUCircuit",
+    "ordinal": 76,
+    "theorem": "CaseCPU.Bridge.opCode.eq_14"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "ALUCircuit",
+    "ordinal": 101,
+    "theorem": "CaseCPU.Bridge.opCode.eq_19"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "ALUCircuit",
+    "ordinal": 126,
+    "theorem": "CPUShallow.V_w255.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "ALUCircuit",
+    "ordinal": 151,
+    "theorem": "CPUShallow.V_w323.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "AcceptCircuit",
+    "ordinal": 176,
+    "theorem": "CPUShallow.V_w288.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "AcceptCircuit",
+    "ordinal": 201,
+    "theorem": "CPUShallow.V_n_fi.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "ControlCircuit",
+    "ordinal": 226,
+    "theorem": "CPUShallow.V_w214.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "ControlCircuit",
+    "ordinal": 251,
+    "theorem": "CPUShallow.V_n_mpc.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "ControlCircuit",
+    "ordinal": 276,
+    "theorem": "CPUShallow.V_w162.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "DecoderCircuit",
+    "ordinal": 301,
+    "theorem": "CPUShallow.V_w114.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "DecoderCircuit",
+    "ordinal": 326,
+    "theorem": "CPUShallow.V_w6.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "DecoderCircuit",
+    "ordinal": 351,
+    "theorem": "CPUShallow.V_w20.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "DecoderCircuit",
+    "ordinal": 376,
+    "theorem": "CPUShallow.V_w135.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "DecoderCircuit",
+    "ordinal": 401,
+    "theorem": "CPUShallow.V_w89.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Diagnosis",
+    "ordinal": 426,
+    "theorem": "CPUDiagnosis.KStall.local.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "DispatchCircuit",
+    "ordinal": 451,
+    "theorem": "CaseCPU.Bridge.dispatch_condition"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Events",
+    "ordinal": 476,
+    "theorem": "CaseCPU.Bridge.rawRetired.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Forwarding",
+    "ordinal": 501,
+    "theorem": "CPUShallow.V_w127.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "ISA",
+    "ordinal": 526,
+    "theorem": "CaseCPU.Op.sra.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "ISA",
+    "ordinal": 551,
+    "theorem": "CaseCPU.Op.mulh.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.Backend",
+    "ordinal": 576,
+    "theorem": "LeanRTL.Backend.Design.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.Check",
+    "ordinal": 601,
+    "theorem": "List.lookup.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.CheckWidth",
+    "ordinal": 626,
+    "theorem": "LeanRTL.CheckWidth.widthOKb.eq_10"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.CheckWidthFast",
+    "ordinal": 651,
+    "theorem": "LeanRTL.CheckWidth.widthOKbMap.eq_15"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.CheckWidthFast",
+    "ordinal": 676,
+    "theorem": "LeanRTL.CheckWidth.moduleChecksbMap.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.CompilerCorrect",
+    "ordinal": 701,
+    "theorem": "LeanRTL.CompilerCorrect.busDen_constBits"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.CompilerCorrect",
+    "ordinal": 726,
+    "theorem": "LeanRTL.CompilerCorrect.freshBus.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.CompilerCorrect",
+    "ordinal": 751,
+    "theorem": "LeanRTL.BackendSem.bitsToNat.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.CompilerCorrect",
+    "ordinal": 776,
+    "theorem": "LeanRTL.compileExpr.eq_10"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.CompilerCorrect",
+    "ordinal": 801,
+    "theorem": "LeanRTL.CompilerCorrect.getD_append"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.CompilerCorrect",
+    "ordinal": 826,
+    "theorem": "LeanRTL.CompilerCorrect.compileExpr_mux_env"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.CompilerModuleCorrect",
+    "ordinal": 851,
+    "theorem": "LeanRTL.CompilerModuleCorrect.dffStepR_acc"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.CompilerModuleCorrect",
+    "ordinal": 876,
+    "theorem": "LeanRTL.CompilerModuleCorrect.compileDff_sound_noreset"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.CompilerModuleCorrect",
+    "ordinal": 901,
+    "theorem": "LeanRTL.CompilerModuleCorrect.dff_output_sound"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.Coverage",
+    "ordinal": 926,
+    "theorem": "LeanRTL.CoverageReason.clockNet.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.Coverage",
+    "ordinal": 951,
+    "theorem": "LeanRTL.Module.semanticCoverage.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourState",
+    "ordinal": 976,
+    "theorem": "LeanRTL.FourState.Expr.concat.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourState",
+    "ordinal": 1001,
+    "theorem": "LeanRTL.FourState.Bit.zero.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourState",
+    "ordinal": 1026,
+    "theorem": "LeanRTL.FourState.Expr.mux.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourState",
+    "ordinal": 1051,
+    "theorem": "LeanRTL.FourState.Expr.not.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.FourStateArithmeticCorrect",
+    "ordinal": 1076,
+    "theorem": "LeanRTL.FourState.Encoding.known_decodeBit"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourStateClocked",
+    "ordinal": 1101,
+    "theorem": "LeanRTL.FourState.NBA.Process.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourStateCompilerCorrect",
+    "ordinal": 1126,
+    "theorem": "LeanRTL.FourState.Expr.valid.eq_20"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourStateControl",
+    "ordinal": 1151,
+    "theorem": "LeanRTL.FourState.Source.caseTest.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourStateDAG",
+    "ordinal": 1176,
+    "theorem": "LeanRTL.FourState.DAG.expose.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourStateEncodingCorrect",
+    "ordinal": 1201,
+    "theorem": "LeanRTL.FourState.Encoding.inactive.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourStateEncodingCorrect",
+    "ordinal": 1226,
+    "theorem": "LeanRTL.FourState.Encoding.compile.eq_25"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.FourStateModuleCorrect",
+    "ordinal": 1251,
+    "theorem": "LeanRTL.FourState.Encoding.encoded_wire_correct"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourStateNBA",
+    "ordinal": 1276,
+    "theorem": "LeanRTL.FourState.NBA.Stmt.cases.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourStateNBA",
+    "ordinal": 1301,
+    "theorem": "LeanRTL.FourState.NBA.Arms.arm.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourStateNetlist",
+    "ordinal": 1326,
+    "theorem": "LeanRTL.FourState.Resolved.Netlist.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.FourStatePmuxCorrect",
+    "ordinal": 1351,
+    "theorem": "LeanRTL.FourState.Encoding.selected_fold"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourStateProcedural",
+    "ordinal": 1376,
+    "theorem": "LeanRTL.FourState.Source.executeArms.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourStateProcedural",
+    "ordinal": 1401,
+    "theorem": "LeanRTL.FourState.Source.lower.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.FourStateResolved",
+    "ordinal": 1426,
+    "theorem": "LeanRTL.FourState.Resolved.resolve_associative"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.FourStateStructuralCorrect",
+    "ordinal": 1451,
+    "theorem": "LeanRTL.FourState.Encoding.extract_step"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.FourStateSubstitution",
+    "ordinal": 1476,
+    "theorem": "LeanRTL.FourState.Source.substOne.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.FourStateTimed",
+    "ordinal": 1501,
+    "theorem": "LeanRTL.FourState.Timed.at_tick"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.HierCorrect",
+    "ordinal": 1526,
+    "theorem": "LeanRTL.substIns.eq_17"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.HierCorrect",
+    "ordinal": 1551,
+    "theorem": "LeanRTL.Expr.vars.eq_12"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.HierCorrect",
+    "ordinal": 1576,
+    "theorem": "LeanRTL.substIns.eq_10"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.HierSeqBridge",
+    "ordinal": 1601,
+    "theorem": "LeanRTL.Parent.initFlat.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.HierSeqBridge",
+    "ordinal": 1626,
+    "theorem": "LeanRTL.WFParentSeq'.regIn"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.HierSeqBridge",
+    "ordinal": 1651,
+    "theorem": "LeanRTL.flattenParentSeq_wireNames'"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.HierSeqBridge",
+    "ordinal": 1676,
+    "theorem": "LeanRTL.flatWireNames_aux"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.HierSeqCorrect",
+    "ordinal": 1701,
+    "theorem": "LeanRTL.substRename.eq_7"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.HierSeqCorrect",
+    "ordinal": 1726,
+    "theorem": "LeanRTL.childEnvSeq_agrees"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.MemSemantics",
+    "ordinal": 1751,
+    "theorem": "LeanRTL.MemBlock.readVal.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.NetTrace",
+    "ordinal": 1776,
+    "theorem": "LeanRTL.NetTrace.compileModuleM_state_reset"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.NetTrace",
+    "ordinal": 1801,
+    "theorem": "LeanRTL.NetTrace.compileRegs_env_lookup_notmem"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.Optimize",
+    "ordinal": 1826,
+    "theorem": "LeanRTL.Optimize.mkSext_eval"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.Optimize",
+    "ordinal": 1851,
+    "theorem": "LeanRTL.Optimize.optimizeModule_outputs?eval"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.PModule",
+    "ordinal": 1876,
+    "theorem": "LeanRTL.Designs.Param.NatE.brecOn.eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.PModule",
+    "ordinal": 1901,
+    "theorem": "LeanRTL.Designs.Param.PExpr.ifEq.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.PModule",
+    "ordinal": 1926,
+    "theorem": "LeanRTL.Designs.Param.PEmitState.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.PModule",
+    "ordinal": 1951,
+    "theorem": "LeanRTL.Designs.Param.XE.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.ParamBackend",
+    "ordinal": 1976,
+    "theorem": "LeanRTL.Designs.Param.Tag.eq.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.ParamBackend",
+    "ordinal": 2001,
+    "theorem": "LeanRTL.Designs.Param.Tag.const.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.ParamTemplates",
+    "ordinal": 2026,
+    "theorem": "LeanRTL.Designs.Param.EmitClass.restoreDiv.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.ParamTemplates",
+    "ordinal": 2051,
+    "theorem": "LeanRTL.Designs.Param.LegacyMeta.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.ParamTemplates",
+    "ordinal": 2076,
+    "theorem": "LeanRTL.Designs.Param.EmitClass.swizzle.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.ParamTemplates",
+    "ordinal": 2101,
+    "theorem": "LeanRTL.Designs.Param.DmCacheCfg.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.ParamTemplates",
+    "ordinal": 2126,
+    "theorem": "LeanRTL.Designs.Param.DecimPeakCfg.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.Refine",
+    "ordinal": 2151,
+    "theorem": "LeanRTL.Refine.Refines.toSimTrace"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.Semantics",
+    "ordinal": 2176,
+    "theorem": "LeanRTL.eval.eq_3"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LeanRTL.Core.Semantics",
+    "ordinal": 2201,
+    "theorem": "LeanRTL.Module.find?_eraseArst"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.Syntax",
+    "ordinal": 2226,
+    "theorem": "LeanRTL.Module.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.Syntax",
+    "ordinal": 2251,
+    "theorem": "LeanRTL.InPort.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.Syntax",
+    "ordinal": 2276,
+    "theorem": "LeanRTL.Inst.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.Syntax",
+    "ordinal": 2301,
+    "theorem": "LeanRTL.Expr.slt.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRTL.Core.Syntax",
+    "ordinal": 2326,
+    "theorem": "LeanRTL.Expr.or.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemALUCircuit",
+    "ordinal": 2351,
+    "theorem": "CaseCPUMem.Source.alu_sltu"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemControlCircuit",
+    "ordinal": 2376,
+    "theorem": "CaseCPUMem.Source.codeStore.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemDecode",
+    "ordinal": 2401,
+    "theorem": "CaseCPUMem.Source.loadCode.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemEvents",
+    "ordinal": 2426,
+    "theorem": "CaseCPUMem.drained_refinement"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemFrontCircuit",
+    "ordinal": 2451,
+    "theorem": "CaseCPUMem.Source.fetchPhysical.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemISA",
+    "ordinal": 2476,
+    "theorem": "CaseCPUMem.Store.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemMemoryCircuit",
+    "ordinal": 2501,
+    "theorem": "CaseCPUMem.Source.load_code"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemMetadata",
+    "ordinal": 2526,
+    "theorem": "CaseCPUMem.Raw.metadata_cycle"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemNativeLanes",
+    "ordinal": 2551,
+    "theorem": "CaseCPUMem.NativeRAM.bound_stall"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemNativeMemory",
+    "ordinal": 2576,
+    "theorem": "CaseCPUMem.NativeRAM.ramView.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemNetlistStep",
+    "ordinal": 2601,
+    "theorem": "CaseCPUMem.Source.bound_pin_stall_memory"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemNetlistStep",
+    "ordinal": 2626,
+    "theorem": "CaseCPUMem.Source.step_r15"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemPhysical",
+    "ordinal": 2651,
+    "theorem": "CaseCPUMem.Source.Physical.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemPipeline",
+    "ordinal": 2676,
+    "theorem": "CaseCPUMem.Outcome.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemRawBridge",
+    "ordinal": 2701,
+    "theorem": "CaseCPUMem.Raw.halted_cycle"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemRawProof",
+    "ordinal": 2726,
+    "theorem": "CaseCPUMem.Raw.kinds_initial"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemRawProof",
+    "ordinal": 2751,
+    "theorem": "CaseCPUMem.Raw.kinds_accept"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemRawProof",
+    "ordinal": 2776,
+    "theorem": "CaseCPUMem.Raw.kind_issue"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemRefinement",
+    "ordinal": 2801,
+    "theorem": "CaseCPUMem.reference.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemRelation",
+    "ordinal": 2826,
+    "theorem": "CaseCPUMem.Source.ppc.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemWordRefinement",
+    "ordinal": 2851,
+    "theorem": "CaseCPUMem.Raw.run.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 2876,
+    "theorem": "MemCPUShallow.at_w313"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 2901,
+    "theorem": "MemCPUShallow.lookupTree_557.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 2926,
+    "theorem": "MemCPUShallow.V_w19.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 2951,
+    "theorem": "MemCPUShallow.lookupTree_538.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 2976,
+    "theorem": "MemCPUShallow.value_w332"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3001,
+    "theorem": "MemCPUShallow.equation_w218"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3026,
+    "theorem": "MemCPUShallow.lookupTree_645.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3051,
+    "theorem": "MemCPUShallow.at_w630"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3076,
+    "theorem": "MemCPUShallow.lookupTree_467.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3101,
+    "theorem": "MemCPUShallow.equation_w556"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3126,
+    "theorem": "MemCPUShallow.value_w682"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3151,
+    "theorem": "MemCPUShallow.value_w27"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3176,
+    "theorem": "MemCPUShallow.lookupTree_867.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3201,
+    "theorem": "MemCPUShallow.at_w19"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3226,
+    "theorem": "MemCPUShallow.equation_w456"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3251,
+    "theorem": "MemCPUShallow.value_w467"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3276,
+    "theorem": "MemCPUShallow.lookupTree_435.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3301,
+    "theorem": "MemCPUShallow.at_w322"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3326,
+    "theorem": "MemCPUShallow.lookupTree_1440.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3351,
+    "theorem": "MemCPUShallow.at_w126"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3376,
+    "theorem": "MemCPUShallow.value_w565"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3401,
+    "theorem": "MemCPUShallow.value_w143"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3426,
+    "theorem": "MemCPUShallow.at_w352"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3451,
+    "theorem": "MemCPUShallow.equation_w166"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3476,
+    "theorem": "MemCPUShallow.equation_w518"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3501,
+    "theorem": "MemCPUShallow.lookupTree_830.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3526,
+    "theorem": "MemCPUShallow.V_w521.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3551,
+    "theorem": "MemCPUShallow.at_w378"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3576,
+    "theorem": "MemCPUShallow.at_next_registers"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3601,
+    "theorem": "MemCPUShallow.value_w399"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3626,
+    "theorem": "MemCPUShallow.equation_w694"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3651,
+    "theorem": "MemCPUShallow.lookupTree_454.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3676,
+    "theorem": "MemCPUShallow.value_w190"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3701,
+    "theorem": "MemCPUShallow.lookupTree_539.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3726,
+    "theorem": "MemCPUShallow.lookupTree_20.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3751,
+    "theorem": "MemCPUShallow.equation_w689"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3776,
+    "theorem": "MemCPUShallow.value_w259"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3801,
+    "theorem": "MemCPUShallow.lookupTree_944.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3826,
+    "theorem": "MemCPUShallow.V_w451.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3851,
+    "theorem": "MemCPUShallow.lookupTree_537.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3876,
+    "theorem": "MemCPUShallow.V_w29.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3901,
+    "theorem": "MemCPUShallow.equation_w292"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3926,
+    "theorem": "MemCPUShallow.at_w377"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 3951,
+    "theorem": "MemCPUShallow.value_w292"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 3976,
+    "theorem": "MemCPUShallow.lookupTree_1135.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4001,
+    "theorem": "MemCPUShallow.at_w221"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4026,
+    "theorem": "MemCPUShallow.V_next_memory_valid.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4051,
+    "theorem": "MemCPUShallow.lookupTree_164.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4076,
+    "theorem": "MemCPUShallow.lookupTree_1112.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4101,
+    "theorem": "MemCPUShallow.value_w238"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4126,
+    "theorem": "MemCPUShallow.equation_w185"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4151,
+    "theorem": "MemCPUShallow.at_w339"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4176,
+    "theorem": "MemCPUShallow.equation_w30"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4201,
+    "theorem": "MemCPUShallow.at_w121"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4226,
+    "theorem": "MemCPUShallow.V_w282.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4251,
+    "theorem": "MemCPUShallow.value_is_store_func_case_cpu_memory_rtl_cpu_sv_524_3__result"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4276,
+    "theorem": "MemCPUShallow.equation_w396"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4301,
+    "theorem": "MemCPUShallow.value_w428"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4326,
+    "theorem": "MemCPUShallow.lookupTree_657.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4351,
+    "theorem": "MemCPUShallow.V_w333.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4376,
+    "theorem": "MemCPUShallow.V_w480.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4401,
+    "theorem": "MemCPUShallow.at_next_fetch_instruction"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4426,
+    "theorem": "MemCPUShallow.lookupTree_1177.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4451,
+    "theorem": "MemCPUShallow.value_w62"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4476,
+    "theorem": "MemCPUShallow.V_w441.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4501,
+    "theorem": "MemCPUShallow.lookupTree_431.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4526,
+    "theorem": "MemCPUShallow.lookupTree_483.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4551,
+    "theorem": "MemCPUShallow.equation_w668"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4576,
+    "theorem": "MemCPUShallow.V_w566.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4601,
+    "theorem": "MemCPUShallow.V_w348.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4626,
+    "theorem": "MemCPUShallow.lookupTree_1408.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4651,
+    "theorem": "MemCPUShallow.value_w183"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4676,
+    "theorem": "MemCPUShallow.lookupTree_658.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4701,
+    "theorem": "MemCPUShallow.at_clk"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4726,
+    "theorem": "MemCPUShallow.V_w654.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4751,
+    "theorem": "MemCPUShallow.value_w599"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4776,
+    "theorem": "MemCPUShallow.lookupTree_739.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4801,
+    "theorem": "MemCPUShallow.value_w383"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4826,
+    "theorem": "MemCPUShallow.lookupTree_222.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4851,
+    "theorem": "MemCPUShallow.lookupTree_1020.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 4876,
+    "theorem": "MemCPUShallow.at_w280"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4901,
+    "theorem": "MemCPUShallow.lookupTree_922.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4926,
+    "theorem": "MemCPUShallow.V_w606.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4951,
+    "theorem": "MemCPUShallow.V_w167.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 4976,
+    "theorem": "MemCPUShallow.lookupTree_700.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5001,
+    "theorem": "MemCPUShallow.equation_w489"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5026,
+    "theorem": "MemCPUShallow.V_w696.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5051,
+    "theorem": "MemCPUShallow.V_w361.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5076,
+    "theorem": "MemCPUShallow.lookupTree_1139.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5101,
+    "theorem": "MemCPUShallow.value_w172"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5126,
+    "theorem": "MemCPUShallow.lookupTree_711.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5151,
+    "theorem": "MemCPUShallow.equation_w494"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5176,
+    "theorem": "MemCPUShallow.V_w263.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5201,
+    "theorem": "MemCPUShallow.at_w59"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5226,
+    "theorem": "MemCPUShallow.equation_w361"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5251,
+    "theorem": "MemCPUShallow.lookupTree_170.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5276,
+    "theorem": "MemCPUShallow.lookupTree_971.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5301,
+    "theorem": "MemCPUShallow.lookupTree_823.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5326,
+    "theorem": "MemCPUShallow.equation_w124"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5351,
+    "theorem": "MemCPUShallow.at_next_execute_packet"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5376,
+    "theorem": "MemCPUShallow.V_w156.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5401,
+    "theorem": "MemCPUShallow.at_w688"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5426,
+    "theorem": "MemCPUShallow.at_w276"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5451,
+    "theorem": "MemCPUShallow.lookupTree_445.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5476,
+    "theorem": "MemCPUShallow.value_w466"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5501,
+    "theorem": "MemCPUShallow.at_w654"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5526,
+    "theorem": "MemCPUShallow.V_w568.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5551,
+    "theorem": "MemCPUShallow.lookupTree_276.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5576,
+    "theorem": "MemCPUShallow.lookupTree_129.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5601,
+    "theorem": "MemCPUShallow.V_w358.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5626,
+    "theorem": "MemCPUShallow.value_w351"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5651,
+    "theorem": "MemCPUShallow.lookupTree_648.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5676,
+    "theorem": "MemCPUShallow.value_w705"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5701,
+    "theorem": "MemCPUShallow.lookupTree_396.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5726,
+    "theorem": "MemCPUShallow.lookupTree_50.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5751,
+    "theorem": "MemCPUShallow.at_w585"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5776,
+    "theorem": "MemCPUShallow.equation_w589"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5801,
+    "theorem": "MemCPUShallow.lookupTree_1220.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5826,
+    "theorem": "MemCPUShallow.V_w148.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5851,
+    "theorem": "MemCPUShallow.at_w644"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5876,
+    "theorem": "MemCPUShallow.value_w669"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5901,
+    "theorem": "MemCPUShallow.equation_w10"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5926,
+    "theorem": "MemCPUShallow.at_w124"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 5951,
+    "theorem": "MemCPUShallow.equation_w233"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 5976,
+    "theorem": "MemCPUShallow.V_w336.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6001,
+    "theorem": "MemCPUShallow.at_w330"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6026,
+    "theorem": "MemCPUShallow.lookupTree_938.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6051,
+    "theorem": "MemCPUShallow.lookupTree_568.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6076,
+    "theorem": "MemCPUShallow.at_w305"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6101,
+    "theorem": "MemCPUShallow.lookupTree_889.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6126,
+    "theorem": "MemCPUShallow.value_w353"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6151,
+    "theorem": "MemCPUShallow.lookupTree_305.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6176,
+    "theorem": "MemCPUShallow.lookupTree_1164.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6201,
+    "theorem": "MemCPUShallow.at_w203"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6226,
+    "theorem": "MemCPUShallow.lookupTree_362.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6251,
+    "theorem": "MemCPUShallow.V_w330.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6276,
+    "theorem": "MemCPUShallow.at_w63"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6301,
+    "theorem": "MemCPUShallow.V_w483.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6326,
+    "theorem": "MemCPUShallow.lookupTree_923.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6351,
+    "theorem": "MemCPUShallow.value_w216"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6376,
+    "theorem": "MemCPUShallow.V_w621.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6401,
+    "theorem": "MemCPUShallow.value_w409"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6426,
+    "theorem": "MemCPUShallow.at_w294"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6451,
+    "theorem": "MemCPUShallow.value_w574"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6476,
+    "theorem": "MemCPUShallow.lookupTree_218.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6501,
+    "theorem": "MemCPUShallow.lookupTree_804.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6526,
+    "theorem": "MemCPUShallow.candidate.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6551,
+    "theorem": "MemCPUShallow.at_w534"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6576,
+    "theorem": "MemCPUShallow.lookupTree_163.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6601,
+    "theorem": "MemCPUShallow.equation_w237"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6626,
+    "theorem": "MemCPUShallow.value_w134"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6651,
+    "theorem": "MemCPUShallow.at_fault_commit"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6676,
+    "theorem": "MemCPUShallow.lookupTree_609.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6701,
+    "theorem": "MemCPUShallow.value_w494"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6726,
+    "theorem": "MemCPUShallow.value_w229"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6751,
+    "theorem": "MemCPUShallow.value_w53"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6776,
+    "theorem": "MemCPUShallow.lookupTree_1159.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6801,
+    "theorem": "MemCPUShallow.lookupTree_634.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6826,
+    "theorem": "MemCPUShallow.equation_w437"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6851,
+    "theorem": "MemCPUShallow.lookupTree_231.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6876,
+    "theorem": "MemCPUShallow.lookupTree_1104.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6901,
+    "theorem": "MemCPUShallow.V_w280.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 6926,
+    "theorem": "MemCPUShallow.lookupTree_52.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6951,
+    "theorem": "MemCPUShallow.value_w316"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 6976,
+    "theorem": "MemCPUShallow.value_w123"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 7001,
+    "theorem": "MemCPUShallow.at_w120"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 7026,
+    "theorem": "MemCPUShallow.lookupTree_1386.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 7051,
+    "theorem": "MemCPUShallow.equation_w280"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 7076,
+    "theorem": "MemCPUShallow.V_w412.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "MemoryShallow",
+    "ordinal": 7101,
+    "theorem": "MemCPUShallow.at_r6"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 7126,
+    "theorem": "MemCPUShallow.V_w692.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 7151,
+    "theorem": "MemCPUShallow.lookupTree_29.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 7176,
+    "theorem": "MemCPUShallow.lookupTree_905.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 7201,
+    "theorem": "MemCPUShallow.V_w491.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 7226,
+    "theorem": "MemCPUShallow.lookupTree_391.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 7251,
+    "theorem": "MemCPUShallow.lookupTree_203.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 7276,
+    "theorem": "MemCPUImported.wireChunk_11.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 7301,
+    "theorem": "MemCPUShallow.lookupTree_680.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "MemoryShallow",
+    "ordinal": 7326,
+    "theorem": "MemCPUShallow.lookupTree_926.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "NativeCertificate",
+    "ordinal": 7351,
+    "theorem": "CaseCPUMem.NativeCertificate.checked"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "NetlistStep",
+    "ordinal": 7376,
+    "theorem": "CaseCPU.Bridge.step_r6"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "NetlistStep",
+    "ordinal": 7401,
+    "theorem": "CaseCPU.Bridge.base_stall_writeback"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Physical",
+    "ordinal": 7426,
+    "theorem": "CaseCPU.Bridge.legal_dispatch"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "RawCPU",
+    "ordinal": 7451,
+    "theorem": "CaseCPU.Bridge.project_accept"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "RawCPU",
+    "ordinal": 7476,
+    "theorem": "CaseCPU.Bridge.Pins.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Refinement",
+    "ordinal": 7501,
+    "theorem": "CaseCPU.acceptances.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Refinement",
+    "ordinal": 7526,
+    "theorem": "CaseCPU.moveExecute.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Refinement",
+    "ordinal": 7551,
+    "theorem": "CaseCPU.Inv.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7576,
+    "theorem": "CPUShallow.at_w168"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7601,
+    "theorem": "CPUShallow.equation_w333"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7626,
+    "theorem": "CPUShallow.value_w88"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7651,
+    "theorem": "CPUShallow.at_w213"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7676,
+    "theorem": "CPUShallow.value_w209"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7701,
+    "theorem": "CPUShallow.value_w313"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7726,
+    "theorem": "CPUShallow.at_w191"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7751,
+    "theorem": "CPUShallow.at_w61"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7776,
+    "theorem": "CPUShallow.value_w20"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7801,
+    "theorem": "CPUShallow.at_w79"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7826,
+    "theorem": "CPUShallow.at_w188"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7851,
+    "theorem": "CPUShallow.equation_w247"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7876,
+    "theorem": "CPUShallow.equation_w56"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7901,
+    "theorem": "CPUShallow.equation_w146"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7926,
+    "theorem": "CPUShallow.value_w185"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7951,
+    "theorem": "CPUShallow.value_n_fv"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 7976,
+    "theorem": "CPUShallow.value_w258"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8001,
+    "theorem": "CPUShallow.value_w154"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8026,
+    "theorem": "CPUShallow.value_w123"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8051,
+    "theorem": "CPUShallow.equation_w129"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8076,
+    "theorem": "CPUShallow.value_w100"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8101,
+    "theorem": "CPUShallow.equation_w204"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8126,
+    "theorem": "CPUShallow.value_w166"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8151,
+    "theorem": "CPUShallow.value_w328"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8176,
+    "theorem": "CPUShallow.value_w279"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8201,
+    "theorem": "CPUShallow.value_w114"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8226,
+    "theorem": "CPUShallow.value_w241"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8251,
+    "theorem": "CPUShallow.value_w276"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8276,
+    "theorem": "CPUShallow.at_w113"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8301,
+    "theorem": "CPUShallow.at_w224"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8326,
+    "theorem": "CPUShallow.at_w321"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8351,
+    "theorem": "CPUShallow.value_w46"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8376,
+    "theorem": "CPUShallow.at_w180"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8401,
+    "theorem": "CPUShallow.at_w327"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8426,
+    "theorem": "CPUShallow.equation_w300"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8451,
+    "theorem": "CPUShallow.value_w221"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8476,
+    "theorem": "CPUShallow.equation_w72"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8501,
+    "theorem": "CPUShallow.value_w333"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8526,
+    "theorem": "CPUShallow.at_w280"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8551,
+    "theorem": "CPUShallow.value_w5"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8576,
+    "theorem": "CPUShallow.equation_w78"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8601,
+    "theorem": "CPUShallow.equation_w320"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Shallow",
+    "ordinal": 8626,
+    "theorem": "CPUShallow.at_w82"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SpecIR.Machine",
+    "ordinal": 8651,
+    "theorem": "SpecIR.Timebase.fullCycle.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SpecIR.Val",
+    "ordinal": 8676,
+    "theorem": "SpecIR.Val.hole.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SpecIR.Val",
+    "ordinal": 8701,
+    "theorem": "SpecIR.Register.observe.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "WordMath",
+    "ordinal": 8726,
+    "theorem": "CaseCPU.Bridge.high_ss"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "WordMath",
+    "ordinal": 8751,
+    "theorem": "CaseCPU.Bridge.zext_ofInt"
+  },
+  {
+    "batch": "closure-batch-1",
+    "generated_excluded": true,
+    "module": "MemAcceptRefinement",
+    "ordinal": 1,
+    "theorem": "CaseCPUMem.Source.acceptedPort.eq_1"
+  },
+  {
+    "batch": "closure-batch-1",
+    "generated_excluded": true,
+    "module": "MemDecodeFields",
+    "ordinal": 26,
+    "theorem": "CaseCPUMem.isLoad.eq_3"
+  },
+  {
+    "batch": "closure-batch-1",
+    "generated_excluded": false,
+    "module": "MemDispatchRelation",
+    "ordinal": 51,
+    "theorem": "CaseCPUMem.Source.issue_related"
+  },
+  {
+    "batch": "closure-batch-1",
+    "generated_excluded": true,
+    "module": "MemIssueCircuit",
+    "ordinal": 76,
+    "theorem": "CaseCPUMem.Source.blockedPhysical.eq_1"
+  },
+  {
+    "batch": "closure-batch-1",
+    "generated_excluded": false,
+    "module": "MemOutputRefinement",
+    "ordinal": 101,
+    "theorem": "CaseCPUMem.Source.port_retire_store_mask"
+  },
+  {
+    "batch": "closure-batch-1",
+    "generated_excluded": false,
+    "module": "MemPortRefinement",
+    "ordinal": 126,
+    "theorem": "CaseCPUMem.Source.port_trap_valid"
+  }
+]

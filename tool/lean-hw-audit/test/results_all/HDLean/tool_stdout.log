@@ -1,0 +1,2 @@
+Auditing 117 modules in $ROOT/artifacts/HDLean (one Lean process at a time)
+{"counts": {"kernel": 880, "bv_decide": 0, "native_decide": 0, "custom_axiom": 0, "kernel_skipped": 0, "sorry": 0}, "runtime_seconds": 73.056, "exit_code": 0}

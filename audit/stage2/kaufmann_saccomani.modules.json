@@ -1,0 +1,100 @@
+{
+  "queries": [],
+  "modules": {
+    "PacSat": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat.lean",
+      "bv_decide": false
+    },
+    "PacSat.Aig": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/Aig.lean",
+      "bv_decide": false
+    },
+    "PacSat.AigPoly": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/AigPoly.lean",
+      "bv_decide": true
+    },
+    "PacSat.AigStd": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/AigStd.lean",
+      "bv_decide": false
+    },
+    "PacSat.Aiger": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/Aiger.lean",
+      "bv_decide": false
+    },
+    "PacSat.AmuletSat": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/AmuletSat.lean",
+      "bv_decide": true
+    },
+    "PacSat.AmuletTactic": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/AmuletTactic.lean",
+      "bv_decide": false
+    },
+    "PacSat.Basic": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/Basic.lean",
+      "bv_decide": false
+    },
+    "PacSat.Encode": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/Encode.lean",
+      "bv_decide": false
+    },
+    "PacSat.Reflect": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/Reflect.lean",
+      "bv_decide": false
+    },
+    "PacSat.ReflectSound": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/ReflectSound.lean",
+      "bv_decide": false
+    },
+    "PacSat.Sat": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/Sat.lean",
+      "bv_decide": false
+    },
+    "PacSat.Spec": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/Spec.lean",
+      "bv_decide": false
+    },
+    "PacSat.TalismanAiger": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/TalismanAiger.lean",
+      "bv_decide": false
+    },
+    "PacSat.TalismanAlign": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/TalismanAlign.lean",
+      "bv_decide": false
+    },
+    "PacSat.TalismanAxioms": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/TalismanAxioms.lean",
+      "bv_decide": false
+    },
+    "PacSat.TalismanEncode": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/TalismanEncode.lean",
+      "bv_decide": false
+    },
+    "PacSat.TalismanGrecParse": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/TalismanGrecParse.lean",
+      "bv_decide": false
+    },
+    "PacSat.TalismanGuess": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/TalismanGuess.lean",
+      "bv_decide": true
+    },
+    "PacSat.TalismanGuessTest": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/TalismanGuessTest.lean",
+      "bv_decide": true
+    },
+    "PacSat.TalismanSpec": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/TalismanSpec.lean",
+      "bv_decide": false
+    },
+    "PacSat.TalismanTactic": {
+      "path": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/TalismanTactic.lean",
+      "bv_decide": false
+    },
+    "sp_ar_cl_4": {
+      "path": "examples/sp_ar_cl_4.lean",
+      "bv_decide": false,
+      "direct": true
+    }
+  },
+  "observed_expanded": true,
+  "observed_unresolved": []
+}

@@ -1,0 +1,24 @@
+{
+  "name": "sail-riscv-lean",
+  "result": "success",
+  "wall_time_s": 1257.474,
+  "commands": [
+    {
+      "command": "lean --version",
+      "exit": 0,
+      "wall_time_s": 0.089
+    },
+    {
+      "command": "lake --version",
+      "exit": 0,
+      "wall_time_s": 0.072
+    },
+    {
+      "command": "lake build",
+      "exit": 0,
+      "wall_time_s": 1257.295
+    }
+  ],
+  "attempt": 2,
+  "env_workaround": "LEAN_CC=lean-cc-wrap;LEAN_AR=/usr/bin/ar;SSL_CERT_FILE=/etc/pki/tls/certs/ca-bundle.crt"
+}

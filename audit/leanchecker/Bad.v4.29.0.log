@@ -1,0 +1,6 @@
+leanchecker found a problem in Bad
+uncaught exception: while replaying declaration 'bad':
+(kernel) declaration type mismatch, 'bad' has type
+  True
+but it is expected to have type
+  False

@@ -1,0 +1,282 @@
+[
+  {
+    "name": "adder",
+    "command": "read_aiger benchmarks/epfl/original/adder.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/adder.aig",
+    "exit": 0,
+    "seconds": 0.11206340789794922,
+    "source": "tools/src/epfl/arithmetic/adder.aig"
+  },
+  {
+    "name": "adder",
+    "command": "miter -n benchmarks/epfl/original/adder.aig benchmarks/epfl/optimized/adder.aig; strash; write_aiger benchmarks/epfl/miters/adder.aig; write_cnf benchmarks/epfl/cnf/adder.cnf",
+    "exit": 0,
+    "seconds": 0.09305906295776367,
+    "source": "tools/src/epfl/arithmetic/adder.aig"
+  },
+  {
+    "name": "bar",
+    "command": "read_aiger benchmarks/epfl/original/bar.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/bar.aig",
+    "exit": 0,
+    "seconds": 0.17460918426513672,
+    "source": "tools/src/epfl/arithmetic/bar.aig"
+  },
+  {
+    "name": "bar",
+    "command": "miter -n benchmarks/epfl/original/bar.aig benchmarks/epfl/optimized/bar.aig; strash; write_aiger benchmarks/epfl/miters/bar.aig; write_cnf benchmarks/epfl/cnf/bar.cnf",
+    "exit": 0,
+    "seconds": 0.09592700004577637,
+    "source": "tools/src/epfl/arithmetic/bar.aig"
+  },
+  {
+    "name": "div",
+    "command": "read_aiger benchmarks/epfl/original/div.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/div.aig",
+    "exit": 0,
+    "seconds": 2.1615982055664062,
+    "source": "tools/src/epfl/arithmetic/div.aig"
+  },
+  {
+    "name": "div",
+    "command": "miter -n benchmarks/epfl/original/div.aig benchmarks/epfl/optimized/div.aig; strash; write_aiger benchmarks/epfl/miters/div.aig; write_cnf benchmarks/epfl/cnf/div.cnf",
+    "exit": 0,
+    "seconds": 0.4058520793914795,
+    "source": "tools/src/epfl/arithmetic/div.aig"
+  },
+  {
+    "name": "hyp",
+    "command": "read_aiger benchmarks/epfl/original/hyp.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/hyp.aig",
+    "exit": 0,
+    "seconds": 35.15590453147888,
+    "source": "tools/src/epfl/arithmetic/hyp.aig"
+  },
+  {
+    "name": "hyp",
+    "command": "miter -n benchmarks/epfl/original/hyp.aig benchmarks/epfl/optimized/hyp.aig; strash; write_aiger benchmarks/epfl/miters/hyp.aig; write_cnf benchmarks/epfl/cnf/hyp.cnf",
+    "exit": 0,
+    "seconds": 1.7494585514068604,
+    "source": "tools/src/epfl/arithmetic/hyp.aig"
+  },
+  {
+    "name": "log2",
+    "command": "read_aiger benchmarks/epfl/original/log2.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/log2.aig",
+    "exit": 0,
+    "seconds": 2.669656991958618,
+    "source": "tools/src/epfl/arithmetic/log2.aig"
+  },
+  {
+    "name": "log2",
+    "command": "miter -n benchmarks/epfl/original/log2.aig benchmarks/epfl/optimized/log2.aig; strash; write_aiger benchmarks/epfl/miters/log2.aig; write_cnf benchmarks/epfl/cnf/log2.cnf",
+    "exit": 0,
+    "seconds": 0.3105635643005371,
+    "source": "tools/src/epfl/arithmetic/log2.aig"
+  },
+  {
+    "name": "max",
+    "command": "read_aiger benchmarks/epfl/original/max.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/max.aig",
+    "exit": 0,
+    "seconds": 0.15959835052490234,
+    "source": "tools/src/epfl/arithmetic/max.aig"
+  },
+  {
+    "name": "max",
+    "command": "miter -n benchmarks/epfl/original/max.aig benchmarks/epfl/optimized/max.aig; strash; write_aiger benchmarks/epfl/miters/max.aig; write_cnf benchmarks/epfl/cnf/max.cnf",
+    "exit": 0,
+    "seconds": 0.10040831565856934,
+    "source": "tools/src/epfl/arithmetic/max.aig"
+  },
+  {
+    "name": "multiplier",
+    "command": "read_aiger benchmarks/epfl/original/multiplier.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/multiplier.aig",
+    "exit": 0,
+    "seconds": 1.5684680938720703,
+    "source": "tools/src/epfl/arithmetic/multiplier.aig"
+  },
+  {
+    "name": "multiplier",
+    "command": "miter -n benchmarks/epfl/original/multiplier.aig benchmarks/epfl/optimized/multiplier.aig; strash; write_aiger benchmarks/epfl/miters/multiplier.aig; write_cnf benchmarks/epfl/cnf/multiplier.cnf",
+    "exit": 0,
+    "seconds": 0.2643098831176758,
+    "source": "tools/src/epfl/arithmetic/multiplier.aig"
+  },
+  {
+    "name": "sin",
+    "command": "read_aiger benchmarks/epfl/original/sin.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/sin.aig",
+    "exit": 0,
+    "seconds": 0.36858677864074707,
+    "source": "tools/src/epfl/arithmetic/sin.aig"
+  },
+  {
+    "name": "sin",
+    "command": "miter -n benchmarks/epfl/original/sin.aig benchmarks/epfl/optimized/sin.aig; strash; write_aiger benchmarks/epfl/miters/sin.aig; write_cnf benchmarks/epfl/cnf/sin.cnf",
+    "exit": 0,
+    "seconds": 0.34334850311279297,
+    "source": "tools/src/epfl/arithmetic/sin.aig"
+  },
+  {
+    "name": "sqrt",
+    "command": "read_aiger benchmarks/epfl/original/sqrt.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/sqrt.aig",
+    "exit": 0,
+    "seconds": 1.9901037216186523,
+    "source": "tools/src/epfl/arithmetic/sqrt.aig"
+  },
+  {
+    "name": "sqrt",
+    "command": "miter -n benchmarks/epfl/original/sqrt.aig benchmarks/epfl/optimized/sqrt.aig; strash; write_aiger benchmarks/epfl/miters/sqrt.aig; write_cnf benchmarks/epfl/cnf/sqrt.cnf",
+    "exit": 0,
+    "seconds": 0.42542099952697754,
+    "source": "tools/src/epfl/arithmetic/sqrt.aig"
+  },
+  {
+    "name": "square",
+    "command": "read_aiger benchmarks/epfl/original/square.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/square.aig",
+    "exit": 0,
+    "seconds": 1.3082706928253174,
+    "source": "tools/src/epfl/arithmetic/square.aig"
+  },
+  {
+    "name": "square",
+    "command": "miter -n benchmarks/epfl/original/square.aig benchmarks/epfl/optimized/square.aig; strash; write_aiger benchmarks/epfl/miters/square.aig; write_cnf benchmarks/epfl/cnf/square.cnf",
+    "exit": 0,
+    "seconds": 0.2053370475769043,
+    "source": "tools/src/epfl/arithmetic/square.aig"
+  },
+  {
+    "name": "arbiter",
+    "command": "read_aiger benchmarks/epfl/original/arbiter.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/arbiter.aig",
+    "exit": 0,
+    "seconds": 0.39878177642822266,
+    "source": "tools/src/epfl/random_control/arbiter.aig"
+  },
+  {
+    "name": "arbiter",
+    "command": "miter -n benchmarks/epfl/original/arbiter.aig benchmarks/epfl/optimized/arbiter.aig; strash; write_aiger benchmarks/epfl/miters/arbiter.aig; write_cnf benchmarks/epfl/cnf/arbiter.cnf",
+    "exit": 0,
+    "seconds": 0.0875406265258789,
+    "source": "tools/src/epfl/random_control/arbiter.aig"
+  },
+  {
+    "name": "cavlc",
+    "command": "read_aiger benchmarks/epfl/original/cavlc.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/cavlc.aig",
+    "exit": 0,
+    "seconds": 0.12984180450439453,
+    "source": "tools/src/epfl/random_control/cavlc.aig"
+  },
+  {
+    "name": "cavlc",
+    "command": "miter -n benchmarks/epfl/original/cavlc.aig benchmarks/epfl/optimized/cavlc.aig; strash; write_aiger benchmarks/epfl/miters/cavlc.aig; write_cnf benchmarks/epfl/cnf/cavlc.cnf",
+    "exit": 0,
+    "seconds": 0.10729050636291504,
+    "source": "tools/src/epfl/random_control/cavlc.aig"
+  },
+  {
+    "name": "ctrl",
+    "command": "read_aiger benchmarks/epfl/original/ctrl.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/ctrl.aig",
+    "exit": 0,
+    "seconds": 0.11073732376098633,
+    "source": "tools/src/epfl/random_control/ctrl.aig"
+  },
+  {
+    "name": "ctrl",
+    "command": "miter -n benchmarks/epfl/original/ctrl.aig benchmarks/epfl/optimized/ctrl.aig; strash; write_aiger benchmarks/epfl/miters/ctrl.aig; write_cnf benchmarks/epfl/cnf/ctrl.cnf",
+    "exit": 0,
+    "seconds": 0.1305844783782959,
+    "source": "tools/src/epfl/random_control/ctrl.aig"
+  },
+  {
+    "name": "dec",
+    "command": "read_aiger benchmarks/epfl/original/dec.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/dec.aig",
+    "exit": 0,
+    "seconds": 0.15822219848632812,
+    "source": "tools/src/epfl/random_control/dec.aig"
+  },
+  {
+    "name": "dec",
+    "command": "miter -n benchmarks/epfl/original/dec.aig benchmarks/epfl/optimized/dec.aig; strash; write_aiger benchmarks/epfl/miters/dec.aig; write_cnf benchmarks/epfl/cnf/dec.cnf",
+    "exit": 0,
+    "seconds": 0.11705732345581055,
+    "source": "tools/src/epfl/random_control/dec.aig"
+  },
+  {
+    "name": "i2c",
+    "command": "read_aiger benchmarks/epfl/original/i2c.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/i2c.aig",
+    "exit": 0,
+    "seconds": 0.16409063339233398,
+    "source": "tools/src/epfl/random_control/i2c.aig"
+  },
+  {
+    "name": "i2c",
+    "command": "miter -n benchmarks/epfl/original/i2c.aig benchmarks/epfl/optimized/i2c.aig; strash; write_aiger benchmarks/epfl/miters/i2c.aig; write_cnf benchmarks/epfl/cnf/i2c.cnf",
+    "exit": 0,
+    "seconds": 0.13827252388000488,
+    "source": "tools/src/epfl/random_control/i2c.aig"
+  },
+  {
+    "name": "int2float",
+    "command": "read_aiger benchmarks/epfl/original/int2float.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/int2float.aig",
+    "exit": 0,
+    "seconds": 0.1221323013305664,
+    "source": "tools/src/epfl/random_control/int2float.aig"
+  },
+  {
+    "name": "int2float",
+    "command": "miter -n benchmarks/epfl/original/int2float.aig benchmarks/epfl/optimized/int2float.aig; strash; write_aiger benchmarks/epfl/miters/int2float.aig; write_cnf benchmarks/epfl/cnf/int2float.cnf",
+    "exit": 0,
+    "seconds": 0.11612820625305176,
+    "source": "tools/src/epfl/random_control/int2float.aig"
+  },
+  {
+    "name": "mem_ctrl",
+    "command": "read_aiger benchmarks/epfl/original/mem_ctrl.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/mem_ctrl.aig",
+    "exit": 0,
+    "seconds": 1.4725475311279297,
+    "source": "tools/src/epfl/random_control/mem_ctrl.aig"
+  },
+  {
+    "name": "mem_ctrl",
+    "command": "miter -n benchmarks/epfl/original/mem_ctrl.aig benchmarks/epfl/optimized/mem_ctrl.aig; strash; write_aiger benchmarks/epfl/miters/mem_ctrl.aig; write_cnf benchmarks/epfl/cnf/mem_ctrl.cnf",
+    "exit": 0,
+    "seconds": 0.323958158493042,
+    "source": "tools/src/epfl/random_control/mem_ctrl.aig"
+  },
+  {
+    "name": "priority",
+    "command": "read_aiger benchmarks/epfl/original/priority.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/priority.aig",
+    "exit": 0,
+    "seconds": 0.10947585105895996,
+    "source": "tools/src/epfl/random_control/priority.aig"
+  },
+  {
+    "name": "priority",
+    "command": "miter -n benchmarks/epfl/original/priority.aig benchmarks/epfl/optimized/priority.aig; strash; write_aiger benchmarks/epfl/miters/priority.aig; write_cnf benchmarks/epfl/cnf/priority.cnf",
+    "exit": 0,
+    "seconds": 0.0920877456665039,
+    "source": "tools/src/epfl/random_control/priority.aig"
+  },
+  {
+    "name": "router",
+    "command": "read_aiger benchmarks/epfl/original/router.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/router.aig",
+    "exit": 0,
+    "seconds": 0.16448473930358887,
+    "source": "tools/src/epfl/random_control/router.aig"
+  },
+  {
+    "name": "router",
+    "command": "miter -n benchmarks/epfl/original/router.aig benchmarks/epfl/optimized/router.aig; strash; write_aiger benchmarks/epfl/miters/router.aig; write_cnf benchmarks/epfl/cnf/router.cnf",
+    "exit": 0,
+    "seconds": 0.21950936317443848,
+    "source": "tools/src/epfl/random_control/router.aig"
+  },
+  {
+    "name": "voter",
+    "command": "read_aiger benchmarks/epfl/original/voter.aig; strash; balance; rewrite; refactor; balance; rewrite; rewrite -z; balance; refactor -z; rewrite -z; balance; write_aiger -s benchmarks/epfl/optimized/voter.aig",
+    "exit": 0,
+    "seconds": 0.8383629322052002,
+    "source": "tools/src/epfl/random_control/voter.aig"
+  },
+  {
+    "name": "voter",
+    "command": "miter -n benchmarks/epfl/original/voter.aig benchmarks/epfl/optimized/voter.aig; strash; write_aiger benchmarks/epfl/miters/voter.aig; write_cnf benchmarks/epfl/cnf/voter.cnf",
+    "exit": 0,
+    "seconds": 0.16182398796081543,
+    "source": "tools/src/epfl/random_control/voter.aig"
+  }
+]

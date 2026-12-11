@@ -1,0 +1,2 @@
+#!/bin/sh
+exec python3 "$(dirname "$0")/lean_hw_audit.py" "$@"

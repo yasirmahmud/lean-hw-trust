@@ -1,0 +1,61 @@
+Sparkle.IP.Crypto.Ed25519Field.p_pos	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext,Quot.sound
+Sparkle.IP.Crypto.Ed25519Field.zero_add	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext
+Sparkle.IP.Crypto.Ed25519Field.sub_lt	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext,Quot.sound
+Sparkle.IP.Crypto.Ed25519Field.mul_assoc	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext
+Sparkle.IP.Crypto.Ed25519Field.add_comm	IP.Crypto.Proof.Ed25519FieldTheorems	documented	
+Sparkle.IP.Crypto.Ed25519Field.zero_mul	IP.Crypto.Proof.Ed25519FieldTheorems	documented	
+Sparkle.IP.Crypto.Ed25519Field.p_ne_zero	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext,Quot.sound
+Sparkle.IP.Crypto.Ed25519Field.mul_add	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext
+Sparkle.IP.Crypto.Ed25519Field.sub_self	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext
+Sparkle.IP.Crypto.Ed25519Field.mul_lt	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext,Quot.sound
+Sparkle.IP.Crypto.Ed25519Field.add_zero	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext
+Sparkle.IP.Crypto.Ed25519Field.mul_comm	IP.Crypto.Proof.Ed25519FieldTheorems	documented	
+Sparkle.IP.Crypto.Ed25519Field.sq_eq_mul_self	IP.Crypto.Proof.Ed25519FieldTheorems	documented	
+Sparkle.IP.Crypto.Ed25519Field.one_mul	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext
+Sparkle.IP.Crypto.Ed25519Field.sub_add_cancel	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext
+Sparkle.IP.Crypto.Ed25519Field.reduce_lt	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext,Quot.sound
+Sparkle.IP.Crypto.Ed25519Field.add_assoc	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext
+Sparkle.IP.Crypto.Ed25519Field.mul_one	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext
+Sparkle.IP.Crypto.Ed25519Field.add_mul	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext
+Sparkle.IP.Crypto.Ed25519Field.sq_lt	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext,Quot.sound
+Sparkle.IP.Crypto.Ed25519Field.reduce_lt_self	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext
+Sparkle.IP.Crypto.Ed25519Field.reduce_reduce	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext
+Sparkle.IP.Crypto.Ed25519Field.mul_zero	IP.Crypto.Proof.Ed25519FieldTheorems	documented	
+Sparkle.IP.Crypto.Ed25519Field.add_lt	IP.Crypto.Proof.Ed25519FieldTheorems	documented	propext,Quot.sound
+Sparkle.Verification.Divider.Bridge.dividerBody_zero	Sparkle.Verification.Divider.Bridge	documented	MARK.impl.Sparkle.Core.Signal.Signal.fst,MARK.impl.Sparkle.Core.Signal.Signal.snd,propext,Classical.choice,Quot.sound,MARK.impl.Sparkle.Core.Signal.bundle2
+Sparkle.Verification.Divider.Bridge.divOutput.eq_1	Sparkle.Verification.Divider.Bridge	documented	propext,Classical.choice,Quot.sound
+Sparkle.Verification.Divider.Bridge.loopState_eq	Sparkle.Verification.Divider.Bridge	documented	MARK.impl.Sparkle.Core.Signal.Signal.loop,MARK.impl.Sparkle.Core.Signal.Signal.fst,MARK.impl.Sparkle.Core.Signal.Signal.snd,propext,Classical.choice,Quot.sound,MARK.impl.Sparkle.Core.Signal.bundle2
+Sparkle.Verification.Divider.Bridge.dividerSignal_eq	Sparkle.Verification.Divider.Bridge	documented	MARK.impl.Sparkle.Core.Signal.Signal.loop,MARK.impl.Sparkle.Core.Signal.Signal.fst,MARK.impl.Sparkle.Core.Signal.Signal.snd,propext,Classical.choice,Quot.sound,MARK.impl.Sparkle.Core.Signal.bundle2
+Sparkle.Verification.Divider.Bridge.dividerBody_succ	Sparkle.Verification.Divider.Bridge	documented	MARK.impl.Sparkle.Core.Signal.Signal.fst,MARK.impl.Sparkle.Core.Signal.Signal.snd,propext,Classical.choice,Quot.sound,MARK.impl.Sparkle.Core.Signal.bundle2
+Sparkle.IP.RV32.Divider.dividerSignal.eq_1	Sparkle.Verification.Divider.Bridge	documented	MARK.impl.Sparkle.Core.Signal.Signal.loop,MARK.impl.Sparkle.Core.Signal.Signal.fst,MARK.impl.Sparkle.Core.Signal.Signal.snd,propext,Classical.choice,Quot.sound,MARK.impl.Sparkle.Core.Signal.bundle2
+Sparkle.Verification.LoopProps.register_val_zero	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.bv_shl_val	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.bv_add_val	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.loop_unfold	Sparkle.Verification.LoopProps	documented	MARK.impl.Sparkle.Core.Signal.Signal.loop,Quot.sound
+Sparkle.Verification.LoopProps.beq_val	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.counterLoop_correct	Sparkle.Verification.LoopProps	documented	MARK.impl.Sparkle.Core.Signal.Signal.loop,Quot.sound,propext
+Sparkle.Verification.LoopProps.bool_and_val	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.counterLoop_counts	Sparkle.Verification.LoopProps	documented	MARK.impl.Sparkle.Core.Signal.Signal.loop,Quot.sound,propext
+Sparkle.Verification.LoopProps.neg_bv_val	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.mux_val	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.map_val	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.bool_or_val	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.counterPure.eq_2	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.bundle2_val	Sparkle.Verification.LoopProps	documented	MARK.impl.Sparkle.Core.Signal.bundle2
+Sparkle.Verification.LoopProps.bv_and_val	Sparkle.Verification.LoopProps	documented	propext,Quot.sound
+Sparkle.Verification.LoopProps.counterPure.eq_1	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.pure_val	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.bv_sub_valCl	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.strictlyCausal_of_step	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.bv_shl_valC	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.snd_val	Sparkle.Verification.LoopProps	documented	MARK.impl.Sparkle.Core.Signal.Signal.snd
+Sparkle.Verification.LoopProps.compl_bool_val	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.append_valC	Sparkle.Verification.LoopProps	documented	propext,Quot.sound
+Sparkle.Verification.LoopProps.signal_ext	Sparkle.Verification.LoopProps	documented	propext,Quot.sound
+Sparkle.Verification.LoopProps.loop_iterate	Sparkle.Verification.LoopProps	documented	MARK.impl.Sparkle.Core.Signal.Signal.loop,Quot.sound
+Sparkle.Verification.LoopProps.register_val_succ	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.append_valCl	Sparkle.Verification.LoopProps	documented	propext,Quot.sound
+Sparkle.Verification.LoopProps.fst_val	Sparkle.Verification.LoopProps	documented	MARK.impl.Sparkle.Core.Signal.Signal.fst
+Sparkle.Verification.LoopProps.bv_or_val	Sparkle.Verification.LoopProps	documented	propext,Quot.sound
+Sparkle.Verification.LoopProps.bv_sub_valC	Sparkle.Verification.LoopProps	documented	
+Sparkle.Verification.LoopProps.bv_sub_val	Sparkle.Verification.LoopProps	documented	

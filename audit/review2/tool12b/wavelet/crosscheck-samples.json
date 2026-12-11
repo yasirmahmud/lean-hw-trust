@@ -1,0 +1,254 @@
+[
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Compile.Fn",
+    "ordinal": 1,
+    "theorem": "Wavelet.Compile.ChanName.tail_cond_steer_tail_args.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Compile.Fn",
+    "ordinal": 26,
+    "theorem": "Wavelet.Compile.ChanName.var.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Data.Basic",
+    "ordinal": 51,
+    "theorem": "Fin.Fin.castPred.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Dataflow.AsyncOp",
+    "ordinal": 76,
+    "theorem": "Wavelet.Dataflow.AsyncOp.forwardc.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Dataflow.AsyncOp",
+    "ordinal": 101,
+    "theorem": "Wavelet.Dataflow.AsyncOp.fork.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Determinacy.OpSpec",
+    "ordinal": 126,
+    "theorem": "Wavelet.Determinacy.OpSpec.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Determinacy.PCM",
+    "ordinal": 151,
+    "theorem": "Wavelet.Determinacy.PCM.Hom.hom_valid"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Semantics.Defs",
+    "ordinal": 176,
+    "theorem": "Wavelet.Semantics.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Semantics.Lts",
+    "ordinal": 201,
+    "theorem": "Wavelet.Semantics.Lts.SimilaritySt.sim_prop"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Semantics.Lts",
+    "ordinal": 226,
+    "theorem": "Wavelet.Semantics.Lts.TauStar.reverse_induction"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Seq.Fn",
+    "ordinal": 251,
+    "theorem": "Wavelet.Seq.Expr.br.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Seq.Prog",
+    "ordinal": 276,
+    "theorem": "Wavelet.Seq.SigOps.toFin'.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Compile.AffineOp",
+    "ordinal": 301,
+    "theorem": "Wavelet.Compile.compile_fn_preserves_aff_op"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Compile.Fn.Lemmas",
+    "ordinal": 326,
+    "theorem": "Wavelet.Compile.exprOutputs_finIdxOf?_no_match_tail_cond_steer_dests"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Compile.Fn.Lemmas",
+    "ordinal": 351,
+    "theorem": "Wavelet.Compile.final_dest_finIdxOf?_none"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Thm.Compile.Fn.Simulation.Invariants",
+    "ordinal": 376,
+    "theorem": "Wavelet.Compile.Fn.GhostState.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Thm.Compile.MapChans",
+    "ordinal": 401,
+    "theorem": "Wavelet.Dataflow.Proc.semantics.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Data.List",
+    "ordinal": 426,
+    "theorem": "List.flatten_update_index"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Data.List",
+    "ordinal": 451,
+    "theorem": "List.mem_iff_mem_eraseDups"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Data.Vector",
+    "ordinal": 476,
+    "theorem": "Vector.forall\u2082_append_toList_to_forall\u2082"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Dataflow.ChanMap",
+    "ordinal": 501,
+    "theorem": "Wavelet.Dataflow.push_val_push_vals_disj_commute"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Dataflow.ChanMap",
+    "ordinal": 526,
+    "theorem": "Wavelet.Dataflow.pop_vals_pop_vals_disj_commute"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Thm.Dataflow.EqMod",
+    "ordinal": 551,
+    "theorem": "Wavelet.Dataflow.ChanMap.EqMod.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Dataflow.EqMod",
+    "ordinal": 576,
+    "theorem": "Wavelet.Dataflow.AtomicProc.EqMod.instRefl"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Dataflow.IndexedStep",
+    "ordinal": 601,
+    "theorem": "Wavelet.Dataflow.Config.IndexedStep.to_step_yield"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Determinacy.Congr",
+    "ordinal": 626,
+    "theorem": "Wavelet.Dataflow.congr_eq_mod_ghost_proc_interp_unguarded_tau_star_n"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Determinacy.Convert",
+    "ordinal": 651,
+    "theorem": "Wavelet.Dataflow.Config.IdxTrivStep.to_unguarded"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Determinacy.DisjointTokens",
+    "ordinal": 676,
+    "theorem": "Wavelet.Determinacy.async_op_interp_preserves_no_token_const"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Determinacy.DisjointTokens",
+    "ordinal": 701,
+    "theorem": "Wavelet.Determinacy.sum_as_tok_map_inr"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Thm.Determinacy.OpSpec",
+    "ordinal": 726,
+    "theorem": "Wavelet.Determinacy.WithSpec.opOutputs.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Determinacy.PCM",
+    "ordinal": 751,
+    "theorem": "Wavelet.Determinacy.PCM.disjoint.symm"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Semantics.Guard",
+    "ordinal": 776,
+    "theorem": "Wavelet.Semantics.Lts.GuardStep.star_to_base_star"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Semantics.Invariant",
+    "ordinal": 801,
+    "theorem": "Wavelet.Semantics.Lts.IsFinalFor.map_step"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Wavelet.Thm.Semantics.Link",
+    "ordinal": 826,
+    "theorem": "Wavelet.Semantics.LinkInv.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Semantics.Simulation",
+    "ordinal": 851,
+    "theorem": "Wavelet.Semantics.Lts.IORestrictedStep.eq_lhs"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Wavelet.Thm.Seq.Prog",
+    "ordinal": 876,
+    "theorem": "Wavelet.Seq.Prog.unfold_lts"
+  }
+]

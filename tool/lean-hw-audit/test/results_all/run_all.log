@@ -1,0 +1,24 @@
+== HDLean (117 modules, 103 documented)
+   exit 0 in 73.1s
+== ruby-lean (31 modules, 31 documented)
+   exit 0 in 183.1s
+== wavelet (72 modules, 54 documented)
+   exit 0 in 57.3s
+== sail-riscv-lean (124 modules, 124 documented)
+   exit 0 in 151.8s
+== sparkle-ip (3 modules, 0 documented)
+   exit 0 in 45.8s
+== sparkle (246 modules, 5 documented)
+   exit 1 in 160.0s
+== lean-mlir (66 modules, 49 documented)
+   exit 3 in 0.1s
+== LeanHardware (126 modules, 124 documented)
+   exit 2 in 163.9s
+== graphiti (125 modules, 125 documented)
+   exit 1 in 686.0s
+== systolic-abft-checker (1 modules, 1 documented)
+   exit 0 in 25.2s
+== lean-mlir (66 modules, 49 documented)
+   exit 3 in 9.2s
+== lean-mlir (66 modules, 49 documented)
+   exit 1 in 463.4s

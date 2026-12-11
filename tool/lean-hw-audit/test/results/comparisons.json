@@ -1,0 +1,128 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "comparisons": [
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 304,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "explanation": "",
+          "got": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 304,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "kind": "documented"
+        }
+      ],
+      "crosschecks": {
+        "count": 38,
+        "mismatches": 0
+      },
+      "exit_code": 0,
+      "native_impl_findings": 0,
+      "project": "lambda-hdl",
+      "runtime_seconds": 74.455,
+      "theorem_differences": []
+    },
+    {
+      "comparisons": [
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 227,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "explanation": "PacSat library only: excludes archived examples/sp_ar_cl_4.lean (Amulet.is_multiplier, native_decide), injected into the old summary outside the stage-2 library audit.",
+          "got": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 227,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "kind": "documented"
+        }
+      ],
+      "crosschecks": {
+        "count": 18,
+        "mismatches": 0
+      },
+      "exit_code": 0,
+      "native_impl_findings": 0,
+      "project": "kaufmann_saccomani",
+      "runtime_seconds": 86.881,
+      "theorem_differences": []
+    },
+    {
+      "comparisons": [
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 150,
+            "custom_axiom": 0,
+            "kernel": 2348,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 14
+          },
+          "explanation": "",
+          "got": {
+            "bv_decide": 150,
+            "custom_axiom": 0,
+            "kernel": 2348,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 14
+          },
+          "kind": "documented"
+        },
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 46,
+            "custom_axiom": 0,
+            "kernel": 348,
+            "kernel_skipped": 0,
+            "native_decide": 1,
+            "sorry": 0
+          },
+          "explanation": "",
+          "got": {
+            "bv_decide": 46,
+            "custom_axiom": 0,
+            "kernel": 348,
+            "kernel_skipped": 0,
+            "native_decide": 1,
+            "sorry": 0
+          },
+          "kind": "supplemental"
+        }
+      ],
+      "crosschecks": {
+        "count": 162,
+        "mismatches": 0
+      },
+      "exit_code": 1,
+      "native_impl_findings": 34,
+      "project": "LNSym",
+      "runtime_seconds": 112.723,
+      "theorem_differences": []
+    }
+  ]
+}

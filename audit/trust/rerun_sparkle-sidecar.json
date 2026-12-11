@@ -1,0 +1,1 @@
+{"name": "sparkle-sidecar", "exit": 0, "secs": 56.0, "modules": 14, "batches": [{"batch": 0, "exit": 0, "modules": 14, "tail": ["AUDITED 139 theorems; crosschecked 6 vs collectAxioms; mismatches 0"]}], "moved_for_import_conflict": [], "skipped_no_olean": []}

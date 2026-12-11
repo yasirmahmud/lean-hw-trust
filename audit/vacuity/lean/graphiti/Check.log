@@ -1,0 +1,34 @@
+@JoinComm.refines : ∀ [e : Environment Env.well_formed JoinComm.lhsLower], JoinComm.rhsEvaled ⊑ JoinComm.lhsEvaled
+@JoinComm.verified_rewrite : [e : Environment Env.well_formed JoinComm.lhsLower] →
+  VerifiedRewrite Env.well_formed JoinComm.rewrite.pattern
+    (JoinComm.rewrite.rewrite (Vector.map (fun x => ("", x)) (Environment.types Env.well_formed JoinComm.lhsLower))
+      ("", Environment.max_type Env.well_formed JoinComm.lhsLower))
+    (Environment.ε Env.well_formed JoinComm.lhsLower)
+@LoopRewrite.refines : ∀ [e : Environment Env.well_formed LoopRewrite.lhsLower],
+  LoopRewrite.rhsGhostEvaled ⊑ LoopRewrite.lhsEvaled
+@run'_refines : ∀ {Typ : Type} [inst : DecidableEq Typ] [inst_1 : Repr Typ] (env_well_formed : Env String Typ → Prop)
+  {b : Bool} {ε_global : FinEnv String Typ} {g g' : ExprHigh String Typ} {e_g : ExprLow String Typ}
+  {st _st' : RewriteState String Typ} {rw : Rewrite String Typ} {elems : List String} {types : Vector Typ rw.params}
+  {vrw : VerifiedRewrite env_well_formed rw.pattern (rw.rewrite types st.fresh_type) ε_global},
+  rw.pattern g = Except.ok (elems, types) →
+    g.lower = some e_g →
+      ExprLow.well_formed ε_global.toEnv e_g = true →
+        ExprLow.well_typed ε_global.toEnv e_g →
+          Rewrite.run' g rw b st = EStateM.Result.ok g' _st' →
+            [Ge| g', (ε_global ++ vrw.ε_ext).toEnv ] ⊑ [Ge| g, ε_global.toEnv ]
+def Graphiti.Module.refines.{u_1, u_2, u_3} : {I : Type u_1} →
+  {S : Type u_2} →
+    {Ident : Type u_3} → [DecidableEq Ident] → Graphiti.Module Ident I → Graphiti.Module Ident S → Prop :=
+fun {I} {S} {Ident} [DecidableEq Ident] imod smod =>
+  ∃ (mm : MatchInterface imod smod), ∃ φ, imod ⊑_{φ} smod ∧ imod.refines_initial smod fun x y => φ x y
+def Graphiti.JoinComm.φ : [e : Environment Env.well_formed JoinComm.lhsLower] →
+  JoinComm.rhsType → JoinComm.lhsType → Prop :=
+fun [Environment Env.well_formed JoinComm.lhsLower] i s =>
+  s.1 = List.map Prod.fst i.2 ++ i.1.2 ∧ s.2 = List.map Prod.snd i.2 ++ i.1.1
+$ROOT/audit/vacuity/lean/graphiti/Check.lean:32:8: warning: This simp argument is unused:
+  FinEnv.toEnv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

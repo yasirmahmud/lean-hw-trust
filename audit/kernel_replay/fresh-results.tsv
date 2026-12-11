@@ -1,0 +1,12 @@
+scope	project	module	exit_code	wall_s	user_s	system_s	peak_rss_kib	log
+HDLean	HDLean	HDLean	0	220.31	189.83	4.09	1512756.0	fresh/HDLean/HDLean.log
+LNSym	LNSym	Proofs	0	288.779	244.16	9.91	1739692.0	fresh/LNSym/Proofs.log
+LeanHardware	LeanHardware	LeanRTL	0	117.13	101.88	3.05	617776.0	fresh/LeanHardware/LeanRTL.log
+graphiti	graphiti	Graphiti.Core.AssocList.Lemmas	0	281.257	167.39	17.87	1657912.0	fresh/graphiti/Graphiti.Core.AssocList.Lemmas.log
+kaufmann_saccomani	kaufmann_saccomani	PacSat	0	422.085	315.82	22.07	2569924.0	fresh/kaufmann_saccomani/PacSat.log
+lambda-hdl	lambda-hdl	LambdaHDL	0	266.866	235.71	4.76	3259504.0	fresh/lambda-hdl/LambdaHDL.log
+ruby-lean	ruby-lean	Ruby	0	220.666	181.08	15.19	1643316.0	fresh/ruby-lean/Ruby.log
+sail-riscv-lean	sail-riscv-lean	LeanRV64D	0	209.106	177.19	3.82	1653672.0	fresh/sail-riscv-lean/LeanRV64D.log
+sparkle	sparkle	IP.RV32	0	197.124	165.74	4.49	1658704.0	fresh/sparkle/IP.RV32.log
+sparkle-sidecar	sparkle	SparkleProofs	0	726.831	678.51	7.51	4533020.0	fresh/sparkle-sidecar/SparkleProofs.log
+systolic-abft-checker	systolic-abft-checker	AbftChecker	0	80.925	71.45	1.48	1122428.0	fresh/systolic-abft-checker/AbftChecker.log

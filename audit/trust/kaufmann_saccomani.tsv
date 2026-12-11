@@ -1,0 +1,444 @@
+PacSat.Aig.denote_and	PacSat.Aig	documented	propext,Quot.sound,Classical.choice
+PacSat.Aig.denote_one	PacSat.Aig	documented	propext,Quot.sound
+PacSat.Aig.mk.injEq	PacSat.Aig	documented	propext
+PacSat.Aig.wf.eq_1	PacSat.Aig	documented	
+PacSat.Aig.sig_out	PacSat.Aig	documented	propext,Quot.sound,Classical.choice
+PacSat.Aig.denote_input	PacSat.Aig	documented	propext,Quot.sound
+PacSat.Aig.denote.eq_def	PacSat.Aig	documented	propext,Quot.sound
+PacSat.Aig.mk.sizeOf_spec	PacSat.Aig	documented	
+PacSat.Aig.wf_and	PacSat.Aig	documented	Quot.sound,propext
+PacSat.Aig.denote_and_lit	PacSat.Aig	documented	propext,Quot.sound
+PacSat.Aig.mk.inj	PacSat.Aig	documented	
+PacSat.Aig.denote_odd	PacSat.Aig	documented	propext,Quot.sound
+PacSat.Aig.sig_of_lt	PacSat.Aig	documented	propext,Quot.sound
+PacSat.Aig.wf_out	PacSat.Aig	documented	Quot.sound,propext
+PacSat.Aig.sig.eq_1	PacSat.Aig	documented	propext,Quot.sound
+PacSat.Aig.denote_zero	PacSat.Aig	documented	propext,Quot.sound
+PacSat.Aig.denote.eq_1	PacSat.Aig	documented	propext,Quot.sound
+PacSat.Decl.evalPoly_faninToPoly	PacSat.AigPoly	documented	propext
+PacSat.Decl.atomToPoly.eq_1	PacSat.AigPoly	documented	
+PacSat.Inv_nil	PacSat.AigPoly	documented	propext,Quot.sound
+PacSat.Decl.faninToPoly.eq_1	PacSat.AigPoly	documented	
+PacSat.βaig.eq_1	PacSat.AigPoly	documented	propext,Quot.sound
+PacSat.Decl.falseToPoly.eq_1	PacSat.AigPoly	documented	
+PacSat.toPolyFrom.eq_1	PacSat.AigPoly	documented	propext,Quot.sound
+PacSat.Decl.faninVal.eq_1	PacSat.AigPoly	documented	
+PacSat.idem_βaig	PacSat.AigPoly	documented	propext,Quot.sound
+PacSat.Decl.evalPoly_falseToPoly	PacSat.AigPoly	documented	propext
+PacSat.declToPoly.eq_1	PacSat.AigPoly	documented	propext,Quot.sound
+PacSat.Decl.gateToPoly.eq_1	PacSat.AigPoly	documented	
+PacSat.evalPoly_assertPoly	PacSat.AigPoly	documented	propext,Quot.sound
+PacSat.Inv_declToPoly	PacSat.AigPoly	documented	propext,Quot.sound,Classical.choice
+PacSat.toPolyFrom_vanishes	PacSat.AigPoly	documented	propext,Quot.sound,Classical.choice
+PacSat.assertPoly.eq_1	PacSat.AigPoly	documented	propext,Quot.sound
+PacSat.Inv_falseToPoly	PacSat.AigPoly	documented	propext,Quot.sound
+PacSat.Inv_append	PacSat.AigPoly	documented	propext,Quot.sound
+PacSat.βaig_atom	PacSat.AigPoly	documented	propext,Quot.sound,Classical.choice
+PacSat.Inv_gateToPoly	PacSat.AigPoly	documented	propext,Quot.sound,Classical.choice
+PacSat.toPoly.eq_1	PacSat.AigPoly	documented	propext,Quot.sound
+PacSat.toPoly_vanishes	PacSat.AigPoly	documented	propext,Quot.sound,Classical.choice
+PacSat.aigAssign.eq_1	PacSat.AigPoly	documented	propext,Quot.sound
+PacSat.βaig_node	PacSat.AigPoly	documented	propext,Quot.sound
+PacSat.Inv_atomToPoly	PacSat.AigPoly	documented	propext,Quot.sound,Classical.choice
+PacSat.Decl.evalPoly_gateToPoly	PacSat.AigPoly	documented	propext,Quot.sound,Classical.choice
+PacSat.Decl.evalPoly_atomToPoly	PacSat.AigPoly	documented	propext,Quot.sound
+PacSat.toStdDecls_isDag	PacSat.AigStd	documented	propext,Quot.sound
+PacSat.toStdDecls_size	PacSat.AigStd	documented	propext
+PacSat.toStdDecls.eq_1	PacSat.AigStd	documented	
+PacSat.declAt.eq_1	PacSat.AigStd	documented	
+PacSat.toStdDecls_getElem	PacSat.AigStd	documented	propext
+PacSat.Aiger.mk.inj	PacSat.Aiger	documented	
+PacSat.aigEq_sound	PacSat.Aiger	documented	propext,Quot.sound,Classical.choice
+PacSat.Aiger.mk.sizeOf_spec	PacSat.Aiger	documented	
+PacSat.aigEq.eq_1	PacSat.Aiger	documented	
+PacSat.Aiger.mk.injEq	PacSat.Aiger	documented	propext
+PacSat.is_multiplier_signed_bv_transfer	PacSat.AmuletSat	documented	propext,Quot.sound,Classical.choice,MARK.bv_decide
+PacSat.composedInts.eq_1	PacSat.AmuletSat	documented	propext,Quot.sound
+PacSat.lits_transfer	PacSat.AmuletSat	documented	propext,Quot.sound
+PacSat.is_multiplier_sub	PacSat.AmuletSat	documented	propext,Quot.sound,Classical.choice,MARK.bv_decide
+PacSat.inputLits.eq_1	PacSat.AmuletSat	documented	
+PacSat.evalDlit_alit	PacSat.AmuletSat	documented	propext,Quot.sound
+PacSat.Aig.getD_out_lt	PacSat.AmuletSat	documented	propext,Quot.sound
+PacSat.dlit.eq_1	PacSat.AmuletSat	documented	
+PacSat.alit_ne_zero	PacSat.AmuletSat	documented	propext,Quot.sound
+PacSat.composedCnf.eq_1	PacSat.AmuletSat	documented	propext,Quot.sound
+PacSat.evalDlit_negv	PacSat.AmuletSat	documented	propext,Quot.sound
+PacSat.blit_ne_zero	PacSat.AmuletSat	documented	propext,Quot.sound
+PacSat.Aig.denote_lnot	PacSat.AmuletSat	documented	propext,Quot.sound,Classical.choice
+PacSat.andInts.eq_1	PacSat.AmuletSat	documented	
+PacSat.evalDlit_flag	PacSat.AmuletSat	documented	propext,Quot.sound
+PacSat.transferOk.eq_1	PacSat.AmuletSat	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.andInts_sat	PacSat.AmuletSat	documented	propext,Quot.sound
+PacSat.evalDlit.eq_1	PacSat.AmuletSat	documented	
+PacSat.alignVar_lt	PacSat.AmuletSat	documented	propext,Quot.sound
+PacSat.circuits_agree	PacSat.AmuletSat	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.evalDlit_pos	PacSat.AmuletSat	documented	propext,Quot.sound
+PacSat.sig_transfer	PacSat.AmuletSat	documented	propext,Quot.sound
+PacSat.out_transfer	PacSat.AmuletSat	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.circuits_agree_of_transfer	PacSat.AmuletSat	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.composedInts_sat	PacSat.AmuletSat	documented	propext,Quot.sound,Classical.choice
+PacSat.composedOk.eq_1	PacSat.AmuletSat	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.evalDlit_blit	PacSat.AmuletSat	documented	propext,Quot.sound,Classical.choice
+PacSat.composedCnf_sat	PacSat.AmuletSat	documented	propext,Quot.sound,Classical.choice
+PacSat.is_multiplier_bv_of_transfer	PacSat.AmuletTactic	documented	propext,Quot.sound,Classical.choice,MARK.bv_decide
+PacSat.is_multiplier_signed_bv_of_transfer	PacSat.AmuletTactic	documented	propext,Quot.sound,Classical.choice,MARK.bv_decide
+PacSat.is_multiplier_of_check	PacSat.AmuletTactic	documented	propext,Quot.sound,Classical.choice
+PacSat.checkTransfer.eq_1	PacSat.AmuletTactic	documented	propext,Quot.sound,Classical.choice,MARK.bv_decide
+PacSat.is_multiplier_bv_of_check	PacSat.AmuletTactic	documented	propext,Quot.sound,Classical.choice
+PacSat.is_multiplier_signed_bv_of_check	PacSat.AmuletTactic	documented	propext,Quot.sound,Classical.choice
+PacSat.checkTransferS.eq_1	PacSat.AmuletTactic	documented	propext,Quot.sound,Classical.choice,MARK.bv_decide
+PacSat.is_multiplier_signed_of_check	PacSat.AmuletTactic	documented	propext,Quot.sound,Classical.choice
+PacSat.beta_and	PacSat.Basic	documented	propext
+PacSat.β.eq_1	PacSat.Basic	documented	
+PacSat.beta_sq	PacSat.Basic	documented	propext
+PacSat.beta_false	PacSat.Basic	documented	propext
+PacSat.beta_not	PacSat.Basic	documented	propext
+PacSat.two_pow_eq_zero	PacSat.Basic	documented	propext,Quot.sound
+PacSat.beta_true	PacSat.Basic	documented	propext
+PacSat.checkAll_eq	PacSat.Encode	documented	propext,Quot.sound,Classical.choice
+PacSat.Aig.M.eq_1	PacSat.Encode	documented	
+PacSat.evalPoly_modulus	PacSat.Encode	documented	propext,Quot.sound
+PacSat.idem_βsig	PacSat.Encode	documented	propext,Quot.sound
+PacSat.polysMatch.eq_3	PacSat.Encode	documented	propext
+PacSat.polysMatch.eq_2	PacSat.Encode	documented	propext
+PacSat.evalPoly_outPoly	PacSat.Encode	documented	propext,Quot.sound,Classical.choice
+PacSat.evalPoly_litPoly	PacSat.Encode	documented	propext,Quot.sound
+PacSat.litPoly.eq_1	PacSat.Encode	documented	
+PacSat.polysMatch.eq_def	PacSat.Encode	documented	propext
+PacSat.spec_vanishes	PacSat.Encode	documented	propext,Quot.sound,Classical.choice
+PacSat.outPoly.eq_1	PacSat.Encode	documented	
+PacSat.polysMatch_sound	PacSat.Encode	documented	propext,Quot.sound,Classical.choice
+PacSat.evalPoly.eq_1	PacSat.Encode	documented	
+PacSat.deriveAxioms_vanish	PacSat.Encode	documented	propext,Quot.sound,Classical.choice
+PacSat.andPoly.eq_1	PacSat.Encode	documented	
+PacSat.polysMatch.eq_1	PacSat.Encode	documented	propext
+PacSat.evalPoly_andPoly	PacSat.Encode	documented	propext,Quot.sound,Classical.choice
+PacSat.βsig.eq_1	PacSat.Encode	documented	propext,Quot.sound
+PacSat.deriveAxioms.eq_1	PacSat.Encode	documented	propext
+PacSat.mergeLe.eq_2	PacSat.Reflect	documented	
+PacSat.msort_eq_msortImpl	PacSat.Reflect	documented	propext,Quot.sound
+PacSat.msortFuel.eq_def	PacSat.Reflect	documented	
+PacSat.Cert.mk.sizeOf_spec	PacSat.Reflect	documented	
+PacSat.Step.mk.injEq	PacSat.Reflect	documented	propext
+PacSat.Step.mk.sizeOf_spec	PacSat.Reflect	documented	
+List.mergeSort.eq_def	PacSat.Reflect	documented	propext,Quot.sound
+PacSat.msortFuel.eq_2	PacSat.Reflect	documented	
+List.mergeSort.eq_2	PacSat.Reflect	documented	propext,Quot.sound
+PacSat.Cert.mk.injEq	PacSat.Reflect	documented	propext
+List.mergeSort.eq_1	PacSat.Reflect	documented	propext,Quot.sound
+PacSat.mergeLe.eq_4	PacSat.Reflect	documented	
+PacSat.tokenize_eq_tokenizeImpl	PacSat.Reflect	documented	propext,Quot.sound,Classical.choice
+PacSat.msortFuel.eq_4	PacSat.Reflect	documented	
+PacSat.mergeLe.eq_3	PacSat.Reflect	documented	
+PacSat.Cert.mk.inj	PacSat.Reflect	documented	
+PacSat.mergeLe.eq_def	PacSat.Reflect	documented	
+PacSat.tokenize.eq_1	PacSat.Reflect	documented	propext,Quot.sound,Classical.choice
+PacSat.mergeLe.eq_1	PacSat.Reflect	documented	
+PacSat.msortFuel_eq_mergeSort	PacSat.Reflect	documented	propext,Quot.sound
+PacSat.msortFuel.eq_1	PacSat.Reflect	documented	
+PacSat.tokenizeImpl.eq_1	PacSat.Reflect	documented	propext,Quot.sound,Classical.choice
+List.mergeSort.eq_3	PacSat.Reflect	documented	propext,Quot.sound
+PacSat.mergeLe_eq_merge	PacSat.Reflect	documented	propext,Quot.sound
+PacSat.msortFuel.eq_3	PacSat.Reflect	documented	
+PacSat.Step.mk.inj	PacSat.Reflect	documented	
+PacSat.foldr_mergeAdd_vanish	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.evalPoly_mergeAddFuel	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.insertSorted.eq_2	PacSat.ReflectSound	documented	
+PacSat.checkParsed_sound	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.products.eq_def	PacSat.ReflectSound	documented	propext
+PacSat.mergePairs.eq_2	PacSat.ReflectSound	documented	propext
+PacSat.combineGo.eq_2	PacSat.ReflectSound	documented	
+PacSat.stepEq.eq_1	PacSat.ReflectSound	documented	
+PacSat.evalMono_monMul	PacSat.ReflectSound	documented	propext,Quot.sound
+PacSat.mergeAddFuel.eq_2	PacSat.ReflectSound	documented	
+PacSat.checkSteps.eq_def	PacSat.ReflectSound	documented	propext
+PacSat.evalMono_foldr_insertSorted	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.monLt.eq_3	PacSat.ReflectSound	documented	
+PacSat.products.eq_1	PacSat.ReflectSound	documented	propext
+PacSat.evalPoly_normalize	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.combineGo.eq_def	PacSat.ReflectSound	documented	
+PacSat.checkSteps.eq_2	PacSat.ReflectSound	documented	propext
+PacSat.evalCombo_sound	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.combineGo.eq_1	PacSat.ReflectSound	documented	
+PacSat.monLt.eq_4	PacSat.ReflectSound	documented	
+PacSat.evalMono_cons	PacSat.ReflectSound	documented	
+PacSat.envVanishes_install	PacSat.ReflectSound	documented	propext,Quot.sound
+PacSat.polyEq_sound	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.polyEq.eq_1	PacSat.ReflectSound	documented	
+PacSat.products_sound	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.mergeAddFuel.eq_1	PacSat.ReflectSound	documented	
+PacSat.mergeAddFuel.eq_def	PacSat.ReflectSound	documented	Quot.sound
+PacSat.mergeAllFuel.eq_4	PacSat.ReflectSound	documented	propext
+PacSat.evalMono_sortMono	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.checkParsed.eq_1	PacSat.ReflectSound	documented	propext
+PacSat.emptyEnv.eq_1	PacSat.ReflectSound	documented	
+PacSat.evalMono_append	PacSat.ReflectSound	documented	propext
+PacSat.monMergeFuel.eq_3	PacSat.ReflectSound	documented	
+PacSat.evalPoly_map_sortMono	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.mergePairs.eq_def	PacSat.ReflectSound	documented	propext
+PacSat.evalPoly_combineAdjacent	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.msort_perm	PacSat.ReflectSound	documented	propext,Quot.sound
+PacSat.monLt.eq_2	PacSat.ReflectSound	documented	
+PacSat.insertSorted.eq_1	PacSat.ReflectSound	documented	
+PacSat.polyMul.eq_1	PacSat.ReflectSound	documented	
+PacSat.evalPoly_nil	PacSat.ReflectSound	documented	
+PacSat.evalPoly_sortTerms	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.checkCert_sound	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.mergeAllFuel.eq_3	PacSat.ReflectSound	documented	propext
+PacSat.idem_beta	PacSat.ReflectSound	documented	propext
+PacSat.monLt_eq_of_not_lt	PacSat.ReflectSound	documented	propext,Quot.sound
+PacSat.mergeAllFuel_vanish	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.evalPoly_append	PacSat.ReflectSound	documented	propext
+PacSat.evalCombo.eq_1	PacSat.ReflectSound	documented	propext
+PacSat.checkSteps_sound	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.evalPoly_combineGo	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.evalPoly_reverseAux	PacSat.ReflectSound	documented	propext,Quot.sound
+PacSat.mergePairs.eq_1	PacSat.ReflectSound	documented	propext
+PacSat.envVanishes_empty	PacSat.ReflectSound	documented	propext
+PacSat.mergeAllFuel.eq_2	PacSat.ReflectSound	documented	propext
+PacSat.envVanishes_set	PacSat.ReflectSound	documented	propext,Quot.sound
+PacSat.normalize.eq_1	PacSat.ReflectSound	documented	
+PacSat.evalPoly_perm	PacSat.ReflectSound	documented	propext,Quot.sound
+PacSat.mergePairs_vanish	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.evalMono_reverse	PacSat.ReflectSound	documented	propext
+PacSat.monMergeFuel.eq_1	PacSat.ReflectSound	documented	
+PacSat.combineAdjacent.eq_1	PacSat.ReflectSound	documented	
+PacSat.monMergeFuel.eq_4	PacSat.ReflectSound	documented	
+PacSat.evalPoly_mergeAdd	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.evalPoly_polyMul	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.mergeAllFuel.eq_def	PacSat.ReflectSound	documented	propext
+PacSat.checkSteps_concl	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.monMergeFuel.eq_2	PacSat.ReflectSound	documented	
+PacSat.monMergeFuel.eq_def	PacSat.ReflectSound	documented	
+PacSat.mergeAllFuel.eq_1	PacSat.ReflectSound	documented	propext
+PacSat.evalPoly_map_scale	PacSat.ReflectSound	documented	propext,Quot.sound
+PacSat.insertSorted.eq_def	PacSat.ReflectSound	documented	
+PacSat.mergeAdd.eq_1	PacSat.ReflectSound	documented	
+PacSat.combineAdjacent.eq_2	PacSat.ReflectSound	documented	
+PacSat.checkCertK_sound	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.evalPoly_products	PacSat.ReflectSound	documented	propext,Quot.sound
+PacSat.evalMono_insertSorted	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.stepEq_sound	PacSat.ReflectSound	documented	propext,Quot.sound,Classical.choice
+PacSat.evalMono_monMergeFuel	PacSat.ReflectSound	documented	propext,Quot.sound
+PacSat.monLt.eq_def	PacSat.ReflectSound	documented	
+PacSat.monLt.eq_1	PacSat.ReflectSound	documented	
+PacSat.mergeAddFuel.eq_4	PacSat.ReflectSound	documented	
+PacSat.products.eq_2	PacSat.ReflectSound	documented	propext
+PacSat.mergeAddFuel.eq_3	PacSat.ReflectSound	documented	Quot.sound
+PacSat.evalMono_nil	PacSat.ReflectSound	documented	
+PacSat.checkSteps.eq_1	PacSat.ReflectSound	documented	propext
+PacSat.evalPoly_cons	PacSat.ReflectSound	documented	
+PacSat.evalMono.eq_1	PacSat.ReflectSound	documented	
+PacSat.evalPoly_cons'	PacSat.ReflectSound	documented	
+PacSat.alignOk_size	PacSat.Sat	documented	propext,Quot.sound
+PacSat.alignVar_spec	PacSat.Sat	documented	propext,Quot.sound
+PacSat.Aig.denote_split	PacSat.Sat	documented	propext,Quot.sound
+PacSat.andAt_eq	PacSat.Sat	documented	propext
+PacSat.evalDlit_neg	PacSat.Sat	documented	propext,Quot.sound
+PacSat.getD_ne_zero_lt	PacSat.Sat	documented	propext
+PacSat.align_denote	PacSat.Sat	documented	propext,Quot.sound,Classical.choice
+PacSat.alignOk_ninputs	PacSat.Sat	documented	propext,Quot.sound
+PacSat.alignOk.eq_1	PacSat.Sat	documented	propext
+PacSat.alignLit.eq_1	PacSat.Sat	documented	
+PacSat.andAt.eq_1	PacSat.Sat	documented	
+PacSat.alignVar.eq_1	PacSat.Sat	documented	
+PacSat.wvalS.eq_2	PacSat.Spec	documented	propext
+PacSat.wval.eq_1	PacSat.Spec	documented	propext
+PacSat.bValS.eq_1	PacSat.Spec	documented	propext,Quot.sound
+PacSat.checkSpecS_ne_nil	PacSat.Spec	documented	propext,Quot.sound,Classical.choice
+PacSat.bitsVal.eq_2	PacSat.Spec	documented	
+PacSat.wval.eq_2	PacSat.Spec	documented	propext
+PacSat.toNat_ofBoolListLE_map	PacSat.Spec	documented	propext,Quot.sound
+PacSat.specPolyS.eq_1	PacSat.Spec	documented	propext
+PacSat.bVal.eq_1	PacSat.Spec	documented	propext,Quot.sound
+PacSat.is_multiplier_signed	PacSat.Spec	documented	propext,Quot.sound,Classical.choice
+PacSat.bitsVal.eq_def	PacSat.Spec	documented	
+PacSat.checkSpec_eq	PacSat.Spec	documented	propext,Quot.sound,Classical.choice
+PacSat.bitsValS_eq_bitsVal	PacSat.Spec	documented	propext,Quot.sound
+PacSat.is_multiplier_alg	PacSat.Spec	documented	propext,Quot.sound,Classical.choice
+PacSat.wpolyS.eq_1	PacSat.Spec	documented	propext
+PacSat.wvalS.eq_1	PacSat.Spec	documented	propext
+PacSat.outIdx.eq_1	PacSat.Spec	documented	
+PacSat.checkSpecS_eq	PacSat.Spec	documented	propext,Quot.sound,Classical.choice
+PacSat.bitsVal_lt	PacSat.Spec	documented	propext,Classical.choice,Quot.sound
+PacSat.bitsValS.eq_2	PacSat.Spec	documented	propext
+PacSat.aValS.eq_1	PacSat.Spec	documented	propext,Quot.sound
+PacSat.wpoly.eq_def	PacSat.Spec	documented	
+PacSat.beta_natCast	PacSat.Spec	documented	propext
+PacSat.outValS.eq_1	PacSat.Spec	documented	propext,Quot.sound
+PacSat.wvalS_βsig	PacSat.Spec	documented	propext,Quot.sound
+PacSat.wval_βsig	PacSat.Spec	documented	propext,Quot.sound
+PacSat.wpoly.eq_2	PacSat.Spec	documented	
+PacSat.bitsValS.eq_3	PacSat.Spec	documented	propext
+PacSat.bitsVal.eq_1	PacSat.Spec	documented	
+PacSat.wpolyS.eq_def	PacSat.Spec	documented	propext
+PacSat.evalPoly_polyScale	PacSat.Spec	documented	propext,Quot.sound
+PacSat.evalPoly_wpolyS	PacSat.Spec	documented	propext,Quot.sound
+PacSat.wpolyS.eq_2	PacSat.Spec	documented	propext
+PacSat.toInt_ofBoolListLE_map	PacSat.Spec	documented	propext,Quot.sound,Classical.choice
+PacSat.evalPoly_wpoly	PacSat.Spec	documented	propext,Quot.sound
+PacSat.bitsValS_bounds	PacSat.Spec	documented	propext,Classical.choice,Quot.sound
+PacSat.polyScale.eq_1	PacSat.Spec	documented	
+PacSat.evalPoly_specPoly	PacSat.Spec	documented	propext,Quot.sound,Classical.choice
+PacSat.is_multiplier_bv	PacSat.Spec	documented	propext,Quot.sound,Classical.choice
+PacSat.outVal.eq_1	PacSat.Spec	documented	propext,Quot.sound
+PacSat.bitsValS.eq_def	PacSat.Spec	documented	propext
+PacSat.specPoly.eq_1	PacSat.Spec	documented	
+PacSat.wvalS.eq_3	PacSat.Spec	documented	propext
+PacSat.msb_ofBoolListLE_map	PacSat.Spec	documented	propext,Quot.sound
+PacSat.bitsValS.eq_1	PacSat.Spec	documented	propext
+PacSat.wpolyS.eq_3	PacSat.Spec	documented	propext
+PacSat.wval.eq_def	PacSat.Spec	documented	propext
+PacSat.evalPoly_specPolyS	PacSat.Spec	documented	propext,Quot.sound,Classical.choice
+PacSat.wvalS.eq_def	PacSat.Spec	documented	propext
+PacSat.wpoly.eq_1	PacSat.Spec	documented	
+PacSat.is_multiplier_signed_bv	PacSat.Spec	documented	propext,Quot.sound,Classical.choice
+PacSat.aVal.eq_1	PacSat.Spec	documented	propext,Quot.sound
+PacSat.layoutOk.eq_1	PacSat.Spec	documented	propext,Quot.sound
+PacSat.fileMatchesTM.eq_1	PacSat.TalismanAiger	documented	
+PacSat.denote_prefix_agree	PacSat.TalismanAiger	documented	propext,Quot.sound,Classical.choice
+PacSat.fileMatchesTM_spec	PacSat.TalismanAiger	documented	propext,Quot.sound,Classical.choice
+PacSat.is_multiplier_gp	PacSat.TalismanAiger	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.bVarsTM_eq	PacSat.TalismanAiger	documented	propext,Quot.sound
+PacSat.aVarsTM_eq	PacSat.TalismanAiger	documented	propext,Quot.sound
+PacSat.layoutOk_mem	PacSat.TalismanAiger	documented	propext,Quot.sound,Classical.choice
+PacSat.alignOkTM.eq_1	PacSat.TalismanAlign	documented	
+PacSat.alignVarTM.eq_1	PacSat.TalismanAlign	documented	
+PacSat.evalMono_alignVarTM_eq	PacSat.TalismanAlign	documented	propext,Quot.sound,Classical.choice
+PacSat.GuessRecordTM.mk.inj	PacSat.TalismanAlign	documented	
+PacSat.guessRecordOkTM_vanish	PacSat.TalismanAlign	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.alignLitTM.eq_1	PacSat.TalismanAlign	documented	
+PacSat.evalPoly_relabelPoly	PacSat.TalismanAlign	documented	propext
+PacSat.evalMono_relabelMono	PacSat.TalismanAlign	documented	propext
+PacSat.alignOkTM_size	PacSat.TalismanAlign	documented	propext,Quot.sound
+PacSat.GuessRecordTM.mk.injEq	PacSat.TalismanAlign	documented	propext
+PacSat.GuessRecordTM.mk.sizeOf_spec	PacSat.TalismanAlign	documented	
+PacSat.evalPoly_alignVarTM_eq	PacSat.TalismanAlign	documented	propext,Quot.sound,Classical.choice
+PacSat.guessRecordOkTM.eq_1	PacSat.TalismanAlign	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.align_denoteTM	PacSat.TalismanAlign	documented	propext,Quot.sound,Classical.choice
+PacSat.relabelPoly.eq_1	PacSat.TalismanAlign	documented	
+PacSat.alignOkTM_and	PacSat.TalismanAlign	documented	propext,Quot.sound
+PacSat.axiomOkTM_sound	PacSat.TalismanAxioms	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.axiomsOkTM.eq_1	PacSat.TalismanAxioms	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.axiomsOkTM_sound	PacSat.TalismanAxioms	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.spec_vanishesTM	PacSat.TalismanAxioms	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.checkAllTM_eq	PacSat.TalismanAxioms	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.axiomOkTM.eq_1	PacSat.TalismanAxioms	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.evalPoly_andPolyTM	PacSat.TalismanEncode	documented	propext,Quot.sound,Classical.choice
+PacSat.deriveAxiomsTM_vanish	PacSat.TalismanEncode	documented	propext,Quot.sound,Classical.choice
+PacSat.litPolyTM.eq_1	PacSat.TalismanEncode	documented	
+PacSat.andPolyTM.eq_1	PacSat.TalismanEncode	documented	
+PacSat.evalPoly_litPolyTM	PacSat.TalismanEncode	documented	propext,Quot.sound
+PacSat.evalPoly_modulusTM	PacSat.TalismanEncode	documented	propext,Quot.sound
+PacSat.deriveAxiomsTM.eq_1	PacSat.TalismanEncode	documented	propext
+PacSat.βTM.eq_1	PacSat.TalismanEncode	documented	propext,Quot.sound
+PacSat.idem_βTM	PacSat.TalismanEncode	documented	propext,Quot.sound
+PacSat.varsOk.eq_1	PacSat.TalismanGuess	documented	
+PacSat.guessCnf_sat	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.evalPoly_signFold	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.carryVar.eq_1	PacSat.TalismanGuess	documented	
+PacSat.stepInts_sat	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.accVar_ne_zero	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.falseCarry.eq_1	PacSat.TalismanGuess	documented	
+PacSat.weightSum_nonneg	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.varVal_carry	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.addendVar.eq_1	PacSat.TalismanGuess	documented	propext
+PacSat.faCarryInts_sat	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.evalDlit_litVal	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.partialSum_eq_sumOf	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.lt_two_pow_bitWidth	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.carryInVar.eq_1	PacSat.TalismanGuess	documented	
+PacSat.faSumInts_sat	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.guessInts_sat	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.neInts_sat	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.div_mod_recover	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.guessInts.eq_1	PacSat.TalismanGuess	documented	propext
+PacSat.signFold.eq_1	PacSat.TalismanGuess	documented	
+PacSat.bval.eq_1	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.contribNat.eq_1	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.gateInts_sat	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.varVal_gate	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.slit_ne_zero	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.evalDlit_neg_var	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.weightSum_toNat	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.varVal.eq_1	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.varVal_sum	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.carryInVar_ne_zero	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.signFold.eq_def	PacSat.TalismanGuess	documented	
+PacSat.partialSum.eq_def	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.neInts.eq_1	PacSat.TalismanGuess	documented	propext
+PacSat.carryInVar_val	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.faSumInts.eq_1	PacSat.TalismanGuess	documented	
+PacSat.guessCnf.eq_1	PacSat.TalismanGuess	documented	propext
+PacSat.addendVar_val	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.partialSum.eq_2	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.guessOk.eq_1	PacSat.TalismanGuess	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.litVal.eq_1	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.varVal_false_addend	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.guess_axiom_vanishes'	PacSat.TalismanGuess	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.evalDlit_slit	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.carryInVar.eq_2	PacSat.TalismanGuess	documented	
+PacSat.gateInts.eq_1	PacSat.TalismanGuess	documented	
+PacSat.partialSum.eq_1	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.conBV_eq	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.childrenOk_snd	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.accVar_val	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.stepInts.eq_1	PacSat.TalismanGuess	documented	propext
+PacSat.sumVar_ne_zero	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.accBV_zero_bit	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.faCarryInts.eq_1	PacSat.TalismanGuess	documented	
+PacSat.sumOf.eq_1	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.carryVar_ne_zero	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.signFold.eq_2	PacSat.TalismanGuess	documented	
+PacSat.adderInts.eq_1	PacSat.TalismanGuess	documented	propext
+PacSat.sumOf_append_single	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.sumOf_le	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.sumVar_cast	PacSat.TalismanGuess	documented	propext
+PacSat.falseAcc.eq_1	PacSat.TalismanGuess	documented	
+PacSat.accBV.eq_1	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.accVar.eq_1	PacSat.TalismanGuess	documented	
+PacSat.sumOf.eq_2	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.weightSumNat_take_le	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.weightSum.eq_1	PacSat.TalismanGuess	documented	propext
+PacSat.weightSumNat.eq_1	PacSat.TalismanGuess	documented	propext
+PacSat.childrenOk.eq_1	PacSat.TalismanGuess	documented	
+PacSat.falseVar_unit_sat	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.addendVar_ne_zero	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.conBV.eq_1	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.guess_axiom_vanishes	PacSat.TalismanGuess	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.sumVar.eq_1	PacSat.TalismanGuess	documented	
+PacSat.varVal_false_carry	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.signFold_pos	PacSat.TalismanGuess	documented	Quot.sound,propext
+PacSat.falseAddend.eq_1	PacSat.TalismanGuess	documented	
+PacSat.sumOf.eq_def	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.varVal_false_acc	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.signFold_lits	PacSat.TalismanGuess	documented	Quot.sound,propext,Classical.choice
+PacSat.accBV_succ	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.partialSum_length	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.isLinear.eq_1	PacSat.TalismanGuess	documented	
+PacSat.partialSum_le	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.subcircuitInts.eq_1	PacSat.TalismanGuess	documented	
+PacSat.carryVar_cast	PacSat.TalismanGuess	documented	propext
+PacSat.adderBase.eq_1	PacSat.TalismanGuess	documented	
+PacSat.evalDlit_pos_var	PacSat.TalismanGuess	documented	propext,Quot.sound,Classical.choice
+PacSat.accVar.eq_2	PacSat.TalismanGuess	documented	
+PacSat.childrenOk_fst	PacSat.TalismanGuess	documented	propext,Quot.sound
+PacSat.specPolyTM.eq_1	PacSat.TalismanSpec	documented	propext
+PacSat.evalPoly_specPolyTM	PacSat.TalismanSpec	documented	propext,Quot.sound,Classical.choice
+PacSat.ppLayoutOk.eq_1	PacSat.TalismanSpec	documented	
+PacSat.bValTM.eq_1	PacSat.TalismanSpec	documented	propext,Quot.sound
+PacSat.bVarsTM.eq_1	PacSat.TalismanSpec	documented	
+PacSat.ppOrder.eq_1	PacSat.TalismanSpec	documented	
+PacSat.is_multiplierTM	PacSat.TalismanSpec	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.ppPolyPos_eq	PacSat.TalismanSpec	documented	propext,Quot.sound
+PacSat.wval_βTM	PacSat.TalismanSpec	documented	propext,Quot.sound
+PacSat.outValTM.eq_1	PacSat.TalismanSpec	documented	propext,Quot.sound
+PacSat.aVarsTM.eq_1	PacSat.TalismanSpec	documented	
+PacSat.ppPolyPos.eq_1	PacSat.TalismanSpec	documented	propext
+PacSat.toArray_getD	PacSat.TalismanSpec	documented	propext
+PacSat.checkSpecTM_eq	PacSat.TalismanSpec	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.is_multiplier_bvTM	PacSat.TalismanSpec	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.aValTM.eq_1	PacSat.TalismanSpec	documented	propext,Quot.sound
+PacSat.outVarsTM.eq_1	PacSat.TalismanSpec	documented	
+PacSat.is_multiplier_bv_of_fileTM	PacSat.TalismanTactic	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice
+PacSat.checkFileTM.eq_1	PacSat.TalismanTactic	documented	propext,MARK.bv_decide,Quot.sound,Classical.choice

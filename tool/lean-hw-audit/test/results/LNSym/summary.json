@@ -1,0 +1,2651 @@
+{
+  "batches": [
+    {
+      "crosschecks": 162,
+      "mismatches": 0,
+      "modules": [
+        "Arm",
+        "Arm.Attr",
+        "Arm.BVDecideEnums",
+        "Arm.BitVec",
+        "Arm.Cfg.Cfg",
+        "Arm.Cosim",
+        "Arm.Decode",
+        "Arm.Decode.BR",
+        "Arm.Decode.DPI",
+        "Arm.Decode.DPR",
+        "Arm.Decode.DPSFP",
+        "Arm.Decode.LDST",
+        "Arm.Exec",
+        "Arm.FromMathlib",
+        "Arm.Insts",
+        "Arm.Insts.BR.Compare_branch",
+        "Arm.Insts.BR.Cond_branch_imm",
+        "Arm.Insts.BR.Hints",
+        "Arm.Insts.BR.Insts",
+        "Arm.Insts.BR.Uncond_branch_imm",
+        "Arm.Insts.BR.Uncond_branch_reg",
+        "Arm.Insts.Common",
+        "Arm.Insts.CosimM",
+        "Arm.Insts.DPI.Add_sub_imm",
+        "Arm.Insts.DPI.Bitfield",
+        "Arm.Insts.DPI.Insts",
+        "Arm.Insts.DPI.Logical_imm",
+        "Arm.Insts.DPI.Move_wide_imm",
+        "Arm.Insts.DPI.PC_rel_addressing",
+        "Arm.Insts.DPR.Add_sub_carry",
+        "Arm.Insts.DPR.Add_sub_shifted_reg",
+        "Arm.Insts.DPR.Conditional_select",
+        "Arm.Insts.DPR.Data_processing_one_source",
+        "Arm.Insts.DPR.Data_processing_three_source",
+        "Arm.Insts.DPR.Data_processing_two_source",
+        "Arm.Insts.DPR.Insts",
+        "Arm.Insts.DPR.Logical_shifted_reg",
+        "Arm.Insts.DPSFP.Advanced_simd_copy",
+        "Arm.Insts.DPSFP.Advanced_simd_extract",
+        "Arm.Insts.DPSFP.Advanced_simd_modified_immediate",
+        "Arm.Insts.DPSFP.Advanced_simd_permute",
+        "Arm.Insts.DPSFP.Advanced_simd_scalar_copy",
+        "Arm.Insts.DPSFP.Advanced_simd_scalar_shift_by_immediate",
+        "Arm.Insts.DPSFP.Advanced_simd_shift_by_immediate",
+        "Arm.Insts.DPSFP.Advanced_simd_table_lookup",
+        "Arm.Insts.DPSFP.Advanced_simd_three_different",
+        "Arm.Insts.DPSFP.Advanced_simd_three_same",
+        "Arm.Insts.DPSFP.Advanced_simd_two_reg_misc",
+        "Arm.Insts.DPSFP.Conversion_between_FP_and_Int",
+        "Arm.Insts.DPSFP.Crypto_aes",
+        "Arm.Insts.DPSFP.Crypto_four_reg",
+        "Arm.Insts.DPSFP.Crypto_three_reg_sha512",
+        "Arm.Insts.DPSFP.Crypto_two_reg_sha512",
+        "Arm.Insts.DPSFP.Insts",
+        "Arm.Insts.LDST.Advanced_simd_multiple_struct",
+        "Arm.Insts.LDST.Insts",
+        "Arm.Insts.LDST.Reg_imm",
+        "Arm.Insts.LDST.Reg_pair",
+        "Arm.Insts.LDST.Reg_unscaled_imm",
+        "Arm.Map",
+        "Arm.Memory.AddressNormalization",
+        "Arm.Memory.Attr",
+        "Arm.Memory.Common",
+        "Arm.Memory.MemOmega",
+        "Arm.Memory.MemoryProofs",
+        "Arm.Memory.Separate",
+        "Arm.Memory.SeparateAutomation",
+        "Arm.Memory.SeparateProofs",
+        "Arm.MinTheory",
+        "Arm.State",
+        "Arm.Syntax",
+        "Arm.Util",
+        "Correctness",
+        "Correctness.ArmSpec",
+        "Correctness.Basic",
+        "Correctness.Correctness",
+        "Correctness.Iterate",
+        "Correctness.VCGen",
+        "Proofs",
+        "Proofs.AES-GCM.AESGCMEncKernelPre",
+        "Proofs.AES-GCM.AESGCMEncKernelSym",
+        "Proofs.AES-GCM.AESHWEncryptSym",
+        "Proofs.AES-GCM.GCM",
+        "Proofs.AES-GCM.GCMGmultV8Sym",
+        "Proofs.AES-GCM.GCMInitV8Pre",
+        "Proofs.AES-GCM.GCMInitV8Sym",
+        "Proofs.Experiments.Abs.Abs",
+        "Proofs.Experiments.Abs.AbsVCG",
+        "Proofs.Experiments.Abs.AbsVCGTandem",
+        "Proofs.Experiments.AddLoop.AddLoop",
+        "Proofs.Experiments.AddLoop.AddLoopTandem",
+        "Proofs.Experiments.Max.MaxProgram",
+        "Proofs.Experiments.Max.MaxTandem",
+        "Proofs.Experiments.Memcpy.MemCpyVCG",
+        "Proofs.Experiments.MemoryAliasing",
+        "Proofs.Experiments.SHA512MemoryAliasing",
+        "Proofs.Experiments.Summary1",
+        "Proofs.Experiments.VCGen.AddLoopVCGen",
+        "Proofs.Experiments.VCGen.Popcount32VCGen",
+        "Proofs.Experiments.VCGen.SHA512Groups",
+        "Proofs.Experiments.VCGen.SHA512Groups0",
+        "Proofs.Experiments.VCGen.SHA512Groups1",
+        "Proofs.Experiments.VCGen.SHA512Groups2",
+        "Proofs.Experiments.VCGen.SHA512Groups3",
+        "Proofs.Experiments.VCGen.SHA512Rounds",
+        "Proofs.Experiments.VCGen.SHA512VCGen",
+        "Proofs.MultiInsts",
+        "Proofs.Popcount32",
+        "Proofs.Proofs",
+        "Proofs.SHA512.SHA512",
+        "Proofs.SHA512.SHA512BlockSym",
+        "Proofs.SHA512.SHA512Loop",
+        "Proofs.SHA512.SHA512LoopBlocks",
+        "Proofs.SHA512.SHA512Prelude",
+        "Proofs.SHA512.SHA512StepLemmas",
+        "Proofs.SHA512.SHA512Sym",
+        "Proofs.SHA512.SHA512_block_armv8_rules",
+        "Specs",
+        "Specs.AESArm",
+        "Specs.AESCommon",
+        "Specs.AESV8",
+        "Specs.GCM",
+        "Specs.GCMV8",
+        "Specs.SHA512",
+        "Specs.SHA512Common",
+        "Specs.Specs",
+        "Tactics.Aggregate",
+        "Tactics.Attr",
+        "Tactics.BvOmegaBench",
+        "Tactics.CSE",
+        "Tactics.ClearNamed",
+        "Tactics.Common",
+        "Tactics.FetchAndDecode",
+        "Tactics.IntroHyp",
+        "Tactics.Name",
+        "Tactics.PruneUpdates",
+        "Tactics.PruneUpdatesLogic",
+        "Tactics.Rename",
+        "Tactics.Simp",
+        "Tactics.SkipProof",
+        "Tactics.StepThms",
+        "Tactics.Sym",
+        "Tactics.Sym.AxEffects",
+        "Tactics.Sym.Common",
+        "Tactics.Sym.Context",
+        "Tactics.Sym.LCtxSearch",
+        "Tactics.Sym.MemoryEffects",
+        "Tactics.Sym.ProgramInfo",
+        "Tactics.SymBlock",
+        "Tactics.VCGen"
+      ],
+      "stem": "closure-batch-0"
+    }
+  ],
+  "counts": {
+    "bv_decide": 196,
+    "custom_axiom": 0,
+    "kernel": 2696,
+    "kernel_skipped": 0,
+    "native_decide": 1,
+    "sorry": 14
+  },
+  "counts_by_kind": {
+    "documented": {
+      "bv_decide": 150,
+      "custom_axiom": 0,
+      "kernel": 2348,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 14
+    },
+    "supplemental": {
+      "bv_decide": 46,
+      "custom_axiom": 0,
+      "kernel": 348,
+      "kernel_skipped": 0,
+      "native_decide": 1,
+      "sorry": 0
+    }
+  },
+  "counts_by_module": {
+    "Arm": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Attr": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.BVDecideEnums": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.BitVec": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 84,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Cfg.Cfg": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Cosim": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Decode": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Decode.BR": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Decode.DPI": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Decode.DPR": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Decode.DPSFP": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Decode.LDST": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Exec": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.FromMathlib": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.BR.Compare_branch": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.BR.Cond_branch_imm": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.BR.Hints": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.BR.Insts": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.BR.Uncond_branch_imm": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.BR.Uncond_branch_reg": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.Common": {
+      "bv_decide": 11,
+      "custom_axiom": 0,
+      "kernel": 26,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.CosimM": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPI.Add_sub_imm": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPI.Bitfield": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPI.Insts": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPI.Logical_imm": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPI.Move_wide_imm": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPI.PC_rel_addressing": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPR.Add_sub_carry": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPR.Add_sub_shifted_reg": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPR.Conditional_select": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPR.Data_processing_one_source": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPR.Data_processing_three_source": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPR.Data_processing_two_source": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPR.Insts": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPR.Logical_shifted_reg": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_copy": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_extract": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_modified_immediate": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_permute": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_scalar_copy": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_scalar_shift_by_immediate": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_shift_by_immediate": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_table_lookup": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_three_different": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_three_same": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Advanced_simd_two_reg_misc": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Conversion_between_FP_and_Int": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Crypto_aes": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Crypto_four_reg": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Crypto_three_reg_sha512": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Crypto_two_reg_sha512": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.DPSFP.Insts": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.LDST.Advanced_simd_multiple_struct": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.LDST.Insts": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.LDST.Reg_imm": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.LDST.Reg_pair": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Insts.LDST.Reg_unscaled_imm": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Map": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 22,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Memory.AddressNormalization": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Memory.Attr": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Memory.Common": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Memory.MemOmega": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Memory.MemoryProofs": {
+      "bv_decide": 17,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Memory.Separate": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 43,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Memory.SeparateAutomation": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Memory.SeparateProofs": {
+      "bv_decide": 17,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.MinTheory": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.State": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 70,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Syntax": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Arm.Util": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Correctness": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Correctness.ArmSpec": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Correctness.Basic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Correctness.Correctness": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 27,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Correctness.Iterate": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Correctness.VCGen": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.AES-GCM.AESGCMEncKernelPre": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 718,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.AES-GCM.AESGCMEncKernelSym": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 1
+    },
+    "Proofs.AES-GCM.AESHWEncryptSym": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 21,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.AES-GCM.GCM": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.AES-GCM.GCMGmultV8Sym": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 34,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 3
+    },
+    "Proofs.AES-GCM.GCMInitV8Pre": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 150,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.AES-GCM.GCMInitV8Sym": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.Abs.Abs": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.Abs.AbsVCG": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 13,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.Abs.AbsVCGTandem": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.AddLoop.AddLoop": {
+      "bv_decide": 3,
+      "custom_axiom": 0,
+      "kernel": 21,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 1
+    },
+    "Proofs.Experiments.AddLoop.AddLoopTandem": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.Max.MaxProgram": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.Max.MaxTandem": {
+      "bv_decide": 6,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.Memcpy.MemCpyVCG": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 83,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 1
+    },
+    "Proofs.Experiments.MemoryAliasing": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 45,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 5
+    },
+    "Proofs.Experiments.SHA512MemoryAliasing": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.Summary1": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.VCGen.AddLoopVCGen": {
+      "bv_decide": 5,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.VCGen.Popcount32VCGen": {
+      "bv_decide": 4,
+      "custom_axiom": 0,
+      "kernel": 25,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.VCGen.SHA512Groups": {
+      "bv_decide": 6,
+      "custom_axiom": 0,
+      "kernel": 506,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.VCGen.SHA512Groups0": {
+      "bv_decide": 10,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.VCGen.SHA512Groups1": {
+      "bv_decide": 10,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.VCGen.SHA512Groups2": {
+      "bv_decide": 10,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.VCGen.SHA512Groups3": {
+      "bv_decide": 10,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.VCGen.SHA512Rounds": {
+      "bv_decide": 4,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Experiments.VCGen.SHA512VCGen": {
+      "bv_decide": 25,
+      "custom_axiom": 0,
+      "kernel": 41,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.MultiInsts": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Popcount32": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 27,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.Proofs": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.SHA512.SHA512": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.SHA512.SHA512BlockSym": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 1
+    },
+    "Proofs.SHA512.SHA512Loop": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 1
+    },
+    "Proofs.SHA512.SHA512LoopBlocks": {
+      "bv_decide": 42,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.SHA512.SHA512Prelude": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 1
+    },
+    "Proofs.SHA512.SHA512StepLemmas": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 504,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.SHA512.SHA512Sym": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Proofs.SHA512.SHA512_block_armv8_rules": {
+      "bv_decide": 5,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Specs": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Specs.AESArm": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Specs.AESCommon": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Specs.AESV8": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Specs.GCM": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Specs.GCMV8": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Specs.SHA512": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Specs.SHA512Common": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Specs.Specs": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.Aggregate": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.Attr": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.BvOmegaBench": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.CSE": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.ClearNamed": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.Common": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.FetchAndDecode": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.IntroHyp": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.Name": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.PruneUpdates": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.PruneUpdatesLogic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 1,
+      "sorry": 0
+    },
+    "Tactics.Rename": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.Simp": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.SkipProof": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.StepThms": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.Sym": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.Sym.AxEffects": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.Sym.Common": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.Sym.Context": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.Sym.LCtxSearch": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.Sym.MemoryEffects": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.Sym.ProgramInfo": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.SymBlock": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tactics.VCGen": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 28,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "crosschecks": {
+    "count": 162,
+    "mismatches": 0
+  },
+  "custom_axioms": {},
+  "documented_modules": [
+    "Correctness",
+    "Correctness.ArmSpec",
+    "Correctness.Basic",
+    "Correctness.Correctness",
+    "Correctness.Iterate",
+    "Correctness.VCGen",
+    "Proofs",
+    "Proofs.AES-GCM.AESGCMEncKernelPre",
+    "Proofs.AES-GCM.AESGCMEncKernelSym",
+    "Proofs.AES-GCM.AESHWEncryptSym",
+    "Proofs.AES-GCM.GCM",
+    "Proofs.AES-GCM.GCMGmultV8Sym",
+    "Proofs.AES-GCM.GCMInitV8Pre",
+    "Proofs.AES-GCM.GCMInitV8Sym",
+    "Proofs.Experiments.Abs.Abs",
+    "Proofs.Experiments.Abs.AbsVCG",
+    "Proofs.Experiments.Abs.AbsVCGTandem",
+    "Proofs.Experiments.AddLoop.AddLoop",
+    "Proofs.Experiments.AddLoop.AddLoopTandem",
+    "Proofs.Experiments.Max.MaxProgram",
+    "Proofs.Experiments.Max.MaxTandem",
+    "Proofs.Experiments.Memcpy.MemCpyVCG",
+    "Proofs.Experiments.MemoryAliasing",
+    "Proofs.Experiments.SHA512MemoryAliasing",
+    "Proofs.Experiments.Summary1",
+    "Proofs.Experiments.VCGen.AddLoopVCGen",
+    "Proofs.Experiments.VCGen.Popcount32VCGen",
+    "Proofs.Experiments.VCGen.SHA512Groups",
+    "Proofs.Experiments.VCGen.SHA512Groups0",
+    "Proofs.Experiments.VCGen.SHA512Groups1",
+    "Proofs.Experiments.VCGen.SHA512Groups2",
+    "Proofs.Experiments.VCGen.SHA512Groups3",
+    "Proofs.Experiments.VCGen.SHA512Rounds",
+    "Proofs.Experiments.VCGen.SHA512VCGen",
+    "Proofs.MultiInsts",
+    "Proofs.Popcount32",
+    "Proofs.Proofs",
+    "Proofs.SHA512.SHA512",
+    "Proofs.SHA512.SHA512BlockSym",
+    "Proofs.SHA512.SHA512Loop",
+    "Proofs.SHA512.SHA512LoopBlocks",
+    "Proofs.SHA512.SHA512Prelude",
+    "Proofs.SHA512.SHA512StepLemmas",
+    "Proofs.SHA512.SHA512Sym",
+    "Proofs.SHA512.SHA512_block_armv8_rules",
+    "Specs",
+    "Specs.AESArm",
+    "Specs.AESCommon",
+    "Specs.AESV8",
+    "Specs.GCM",
+    "Specs.GCMV8",
+    "Specs.SHA512",
+    "Specs.SHA512Common",
+    "Specs.Specs"
+  ],
+  "exit_code": 1,
+  "generated_excluded": 1135,
+  "import_conflict_splits": [],
+  "kernel_skipped": [],
+  "missing_sources": [],
+  "modules": [
+    "Arm",
+    "Arm.Attr",
+    "Arm.BVDecideEnums",
+    "Arm.BitVec",
+    "Arm.Cfg.Cfg",
+    "Arm.Cosim",
+    "Arm.Decode",
+    "Arm.Decode.BR",
+    "Arm.Decode.DPI",
+    "Arm.Decode.DPR",
+    "Arm.Decode.DPSFP",
+    "Arm.Decode.LDST",
+    "Arm.Exec",
+    "Arm.FromMathlib",
+    "Arm.Insts",
+    "Arm.Insts.BR.Compare_branch",
+    "Arm.Insts.BR.Cond_branch_imm",
+    "Arm.Insts.BR.Hints",
+    "Arm.Insts.BR.Insts",
+    "Arm.Insts.BR.Uncond_branch_imm",
+    "Arm.Insts.BR.Uncond_branch_reg",
+    "Arm.Insts.Common",
+    "Arm.Insts.CosimM",
+    "Arm.Insts.DPI.Add_sub_imm",
+    "Arm.Insts.DPI.Bitfield",
+    "Arm.Insts.DPI.Insts",
+    "Arm.Insts.DPI.Logical_imm",
+    "Arm.Insts.DPI.Move_wide_imm",
+    "Arm.Insts.DPI.PC_rel_addressing",
+    "Arm.Insts.DPR.Add_sub_carry",
+    "Arm.Insts.DPR.Add_sub_shifted_reg",
+    "Arm.Insts.DPR.Conditional_select",
+    "Arm.Insts.DPR.Data_processing_one_source",
+    "Arm.Insts.DPR.Data_processing_three_source",
+    "Arm.Insts.DPR.Data_processing_two_source",
+    "Arm.Insts.DPR.Insts",
+    "Arm.Insts.DPR.Logical_shifted_reg",
+    "Arm.Insts.DPSFP.Advanced_simd_copy",
+    "Arm.Insts.DPSFP.Advanced_simd_extract",
+    "Arm.Insts.DPSFP.Advanced_simd_modified_immediate",
+    "Arm.Insts.DPSFP.Advanced_simd_permute",
+    "Arm.Insts.DPSFP.Advanced_simd_scalar_copy",
+    "Arm.Insts.DPSFP.Advanced_simd_scalar_shift_by_immediate",
+    "Arm.Insts.DPSFP.Advanced_simd_shift_by_immediate",
+    "Arm.Insts.DPSFP.Advanced_simd_table_lookup",
+    "Arm.Insts.DPSFP.Advanced_simd_three_different",
+    "Arm.Insts.DPSFP.Advanced_simd_three_same",
+    "Arm.Insts.DPSFP.Advanced_simd_two_reg_misc",
+    "Arm.Insts.DPSFP.Conversion_between_FP_and_Int",
+    "Arm.Insts.DPSFP.Crypto_aes",
+    "Arm.Insts.DPSFP.Crypto_four_reg",
+    "Arm.Insts.DPSFP.Crypto_three_reg_sha512",
+    "Arm.Insts.DPSFP.Crypto_two_reg_sha512",
+    "Arm.Insts.DPSFP.Insts",
+    "Arm.Insts.LDST.Advanced_simd_multiple_struct",
+    "Arm.Insts.LDST.Insts",
+    "Arm.Insts.LDST.Reg_imm",
+    "Arm.Insts.LDST.Reg_pair",
+    "Arm.Insts.LDST.Reg_unscaled_imm",
+    "Arm.Map",
+    "Arm.Memory.AddressNormalization",
+    "Arm.Memory.Attr",
+    "Arm.Memory.Common",
+    "Arm.Memory.MemOmega",
+    "Arm.Memory.MemoryProofs",
+    "Arm.Memory.Separate",
+    "Arm.Memory.SeparateAutomation",
+    "Arm.Memory.SeparateProofs",
+    "Arm.MinTheory",
+    "Arm.State",
+    "Arm.Syntax",
+    "Arm.Util",
+    "Correctness",
+    "Correctness.ArmSpec",
+    "Correctness.Basic",
+    "Correctness.Correctness",
+    "Correctness.Iterate",
+    "Correctness.VCGen",
+    "Proofs",
+    "Proofs.AES-GCM.AESGCMEncKernelPre",
+    "Proofs.AES-GCM.AESGCMEncKernelSym",
+    "Proofs.AES-GCM.AESHWEncryptSym",
+    "Proofs.AES-GCM.GCM",
+    "Proofs.AES-GCM.GCMGmultV8Sym",
+    "Proofs.AES-GCM.GCMInitV8Pre",
+    "Proofs.AES-GCM.GCMInitV8Sym",
+    "Proofs.Experiments.Abs.Abs",
+    "Proofs.Experiments.Abs.AbsVCG",
+    "Proofs.Experiments.Abs.AbsVCGTandem",
+    "Proofs.Experiments.AddLoop.AddLoop",
+    "Proofs.Experiments.AddLoop.AddLoopTandem",
+    "Proofs.Experiments.Max.MaxProgram",
+    "Proofs.Experiments.Max.MaxTandem",
+    "Proofs.Experiments.Memcpy.MemCpyVCG",
+    "Proofs.Experiments.MemoryAliasing",
+    "Proofs.Experiments.SHA512MemoryAliasing",
+    "Proofs.Experiments.Summary1",
+    "Proofs.Experiments.VCGen.AddLoopVCGen",
+    "Proofs.Experiments.VCGen.Popcount32VCGen",
+    "Proofs.Experiments.VCGen.SHA512Groups",
+    "Proofs.Experiments.VCGen.SHA512Groups0",
+    "Proofs.Experiments.VCGen.SHA512Groups1",
+    "Proofs.Experiments.VCGen.SHA512Groups2",
+    "Proofs.Experiments.VCGen.SHA512Groups3",
+    "Proofs.Experiments.VCGen.SHA512Rounds",
+    "Proofs.Experiments.VCGen.SHA512VCGen",
+    "Proofs.MultiInsts",
+    "Proofs.Popcount32",
+    "Proofs.Proofs",
+    "Proofs.SHA512.SHA512",
+    "Proofs.SHA512.SHA512BlockSym",
+    "Proofs.SHA512.SHA512Loop",
+    "Proofs.SHA512.SHA512LoopBlocks",
+    "Proofs.SHA512.SHA512Prelude",
+    "Proofs.SHA512.SHA512StepLemmas",
+    "Proofs.SHA512.SHA512Sym",
+    "Proofs.SHA512.SHA512_block_armv8_rules",
+    "Specs",
+    "Specs.AESArm",
+    "Specs.AESCommon",
+    "Specs.AESV8",
+    "Specs.GCM",
+    "Specs.GCMV8",
+    "Specs.SHA512",
+    "Specs.SHA512Common",
+    "Specs.Specs",
+    "Tactics.Aggregate",
+    "Tactics.Attr",
+    "Tactics.BvOmegaBench",
+    "Tactics.CSE",
+    "Tactics.ClearNamed",
+    "Tactics.Common",
+    "Tactics.FetchAndDecode",
+    "Tactics.IntroHyp",
+    "Tactics.Name",
+    "Tactics.PruneUpdates",
+    "Tactics.PruneUpdatesLogic",
+    "Tactics.Rename",
+    "Tactics.Simp",
+    "Tactics.SkipProof",
+    "Tactics.StepThms",
+    "Tactics.Sym",
+    "Tactics.Sym.AxEffects",
+    "Tactics.Sym.Common",
+    "Tactics.Sym.Context",
+    "Tactics.Sym.LCtxSearch",
+    "Tactics.Sym.MemoryEffects",
+    "Tactics.Sym.ProgramInfo",
+    "Tactics.SymBlock",
+    "Tactics.VCGen"
+  ],
+  "native_impl_findings": [
+    {
+      "axiom": "AbsVCG.partial_correctness._native.bv_decide.ax_1_13",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Abs.AbsVCG",
+          "theorem": "AbsVCG.partial_correctness"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "AbsVCG.partial_correctness._native.bv_decide.ax_1_18",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Abs.AbsVCG",
+          "theorem": "AbsVCG.partial_correctness"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "AbsVCGTandem.correctness._native.bv_decide.ax_1_28",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Abs.AbsVCGTandem",
+          "theorem": "AbsVCGTandem.correctness"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "AbsVCGTandem.correctness._native.bv_decide.ax_1_33",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Abs.AbsVCGTandem",
+          "theorem": "AbsVCGTandem.correctness"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "AddLoop.acc_step._native.bv_decide.ax_1_5",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.AddLoopVCGen",
+          "theorem": "AddLoop.correctness_vcgen"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.AddLoopVCGen",
+          "theorem": "AddLoop.partial_correctness_vcgen"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Aligned_BitVecAdd_64_4._native.bv_decide.ax_1_5",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Max.MaxTandem",
+          "theorem": "MaxTandem.partial_correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Aligned_BitVecSub_64_4._native.bv_decide.ax_1_5",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Max.MaxTandem",
+          "theorem": "MaxTandem.partial_correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "MaxTandem.partial_correctness._native.bv_decide.ax_1_22",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Max.MaxTandem",
+          "theorem": "MaxTandem.partial_correctness"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "MaxTandem.partial_correctness._native.bv_decide.ax_1_28",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Max.MaxTandem",
+          "theorem": "MaxTandem.partial_correctness"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "MaxTandem.partial_correctness._native.bv_decide.ax_1_34",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Max.MaxTandem",
+          "theorem": "MaxTandem.partial_correctness"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Memory.read_write_bytes_different._native.bv_decide.ax_1_9",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Max.MaxTandem",
+          "theorem": "MaxTandem.partial_correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "SHA512VCGen.ext_hi._native.bv_decide.ax_1_5",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "SHA512VCGen.ext_lo._native.bv_decide.ax_1_5",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "SHA512VCGen.ofLanes_eq._native.bv_decide.ax_1_12",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "SHA512VCGen.ofLanes_eq._native.bv_decide.ax_1_17",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "SHA512VCGen.ofLanes_eq._native.bv_decide.ax_1_22",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "SHA512VCGen.ofLanes_eq._native.bv_decide.ax_1_27",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "SHA512VCGen.ofLanes_eq._native.bv_decide.ax_1_32",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "SHA512VCGen.ofLanes_eq._native.bv_decide.ax_1_37",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "SHA512VCGen.ofLanes_eq._native.bv_decide.ax_1_42",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "SHA512VCGen.ofLanes_eq._native.bv_decide.ax_1_7",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "SHA512VCGen.rev_elems_be._native.bv_decide.ax_1_6",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "SHA512VCGen.toBitVec_of_lanes._native.bv_decide.ax_1_6",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "_private.Proofs.Experiments.AddLoop.AddLoop.0.AddLoop.non_zero_one_bit_is_one._native.bv_decide.ax_1_5",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.AddLoop.AddLoop",
+          "theorem": "AddLoop.effects_of_nextc_from_0x4005b4_cond_holds_false"
+        },
+        {
+          "module": "Proofs.Experiments.AddLoop.AddLoop",
+          "theorem": "AddLoop.nextc_to_run_from_0x4005b4_cond_holds_false"
+        },
+        {
+          "module": "Proofs.Experiments.AddLoop.AddLoop",
+          "theorem": "AddLoop.partial_correctness"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "_private.Proofs.Experiments.AddLoop.AddLoopTandem.0.AddLoopTandem.non_one_bit_is_zero._native.bv_decide.ax_1_5",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.AddLoop.AddLoopTandem",
+          "theorem": "AddLoopTandem.correctness"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "binary_vector_op_aux_add_128_simp._native.bv_decide.ax_1_6",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "mem_separate_contiguous_regions._native.bv_decide.ax_1_5",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Max.MaxTandem",
+          "theorem": "MaxTandem.partial_correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "mem_separate_starting_addresses_neq._native.bv_decide.ax_1_5",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Max.MaxTandem",
+          "theorem": "MaxTandem.partial_correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "sgt_iff_n_eq_v_and_z_eq_0_32._native.bv_decide.ax_1_11",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Max.MaxTandem",
+          "theorem": "MaxTandem.partial_correctness"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "sgt_iff_n_eq_v_and_z_eq_0_32._native.bv_decide.ax_1_6",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Max.MaxTandem",
+          "theorem": "MaxTandem.partial_correctness"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "sha512_message_schedule_rule._native.bv_decide.ax_1_8",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "sha512h2_rule._native.bv_decide.ax_1_9",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.correctness"
+        },
+        {
+          "module": "Proofs.Experiments.VCGen.SHA512VCGen",
+          "theorem": "SHA512VCGen.sha512_correct"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "sle_iff_not_n_eq_v_and_z_eq_0_32._native.bv_decide.ax_1_11",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Max.MaxTandem",
+          "theorem": "MaxTandem.partial_correctness"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "sle_iff_not_n_eq_v_and_z_eq_0_32._native.bv_decide.ax_1_6",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Proofs.Experiments.Max.MaxTandem",
+          "theorem": "MaxTandem.partial_correctness"
+        }
+      ],
+      "status": "resolved"
+    }
+  ],
+  "project": "$ROOT/artifacts/LNSym",
+  "runtime_seconds": 112.63,
+  "sorry_theorems": [
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.AES-GCM.AESGCMEncKernelSym",
+      "theorem": "AESGCMEncKernelProgram.aes_gcm_enc_kernel_program_run_xx"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.AES-GCM.GCMGmultV8Sym",
+      "theorem": "GCMGmultV8Program.DPSFP.polynomial_mult_append"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "GCMGmultV8Program.rev_elems_128_8_eq_rev_elems_64_8_extractLsb'._native.bv_decide.ax_1_5",
+        "GCMGmultV8Program.rev_elems_64_8_append_eq_rev_elems_128_8._native.bv_decide.ax_1_5",
+        "MARK.bv_decide",
+        "Memory.read_write_bytes_different._native.bv_decide.ax_1_9",
+        "Quot.sound",
+        "_private.Proofs.\u00abAES-GCM\u00bb.GCMGmultV8Sym.0.GCMGmultV8Program.BitVec.and_high_to_extractLsb'_concat._native.bv_decide.ax_1_5",
+        "_private.Proofs.\u00abAES-GCM\u00bb.GCMGmultV8Sym.0.GCMGmultV8Program.BitVec.extractLsb'_64_128_of_appends._native.bv_decide.ax_1_5",
+        "_private.Proofs.\u00abAES-GCM\u00bb.GCMGmultV8Sym.0.GCMGmultV8Program.lsb_from_extractLsb'_of_append_self._native.bv_decide.ax_1_5",
+        "_private.Proofs.\u00abAES-GCM\u00bb.GCMGmultV8Sym.0.GCMGmultV8Program.msb_from_extractLsb'_of_append_self._native.bv_decide.ax_1_5",
+        "mem_separate_contiguous_regions._native.bv_decide.ax_1_5",
+        "mem_separate_starting_addresses_neq._native.bv_decide.ax_1_5",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.AES-GCM.GCMGmultV8Sym",
+      "theorem": "GCMGmultV8Program.gcm_gmult_v8_program_run_27"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.AES-GCM.GCMGmultV8Sym",
+      "theorem": "GCMGmultV8Program.gcm_polyval_mul_eq_polynomial_mult"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.Experiments.AddLoop.AddLoop",
+      "theorem": "AddLoop.termination"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.Experiments.Memcpy.MemCpyVCG",
+      "theorem": "Memcpy.termination"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.Experiments.MemoryAliasing",
+      "theorem": "ExprVisitor.MemOptions.test_fail_if_unchanged"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.Experiments.MemoryAliasing",
+      "theorem": "ExprVisitor.MemOptions.test_no_fail_if_unchanged"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.Experiments.MemoryAliasing",
+      "theorem": "MemSeparate.separate_7"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.Experiments.MemoryAliasing",
+      "theorem": "MemSeparate.separate_8"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.Experiments.MemoryAliasing",
+      "theorem": "ReadOverlappingWrite.test_write_zero"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "MARK.bv_decide",
+        "Quot.sound",
+        "SHA512.extractLsb'_append_swap._native.bv_decide.ax_1_5",
+        "binary_vector_op_aux_add_128_simp._native.bv_decide.ax_1_6",
+        "propext",
+        "sha512_message_schedule_rule._native.bv_decide.ax_1_8",
+        "sha512h2_rule._native.bv_decide.ax_1_9",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.SHA512.SHA512BlockSym",
+      "theorem": "SHA512.sha512_loop_sym"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.SHA512.SHA512Loop",
+      "theorem": "SHA512.sha512_block_armv8_loop_2"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Proofs.SHA512.SHA512Prelude",
+      "theorem": "SHA512.sha512_block_armv8_prelude"
+    }
+  ],
+  "source_scan": {
+    "counts": {
+      "admit": 0,
+      "axiom_decl": 1,
+      "bv_decide": 83,
+      "debug_skipKernelTC": 5,
+      "decide_native": 0,
+      "extern_attr": 0,
+      "implemented_by": 1,
+      "maxHeartbeats_0": 2,
+      "native_decide": 194,
+      "ofReduceBool": 0,
+      "sorry": 38,
+      "unsafe_decl": 0
+    },
+    "files": [
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Arm/BVDecideEnums.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Arm/State.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Arm/Util.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 16,
+          "native_decide": 4
+        },
+        "file": "$ROOT/artifacts/LNSym/Arm/Insts/Common.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Arm/Insts/DPSFP/Advanced_simd_copy.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Arm/Memory/MemoryProofs.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Benchmarks/SHA512_150.lean"
+      },
+      {
+        "counts": {
+          "debug_skipKernelTC": 1,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Benchmarks/SHA512_150_noKernel_noLint.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Benchmarks/SHA512_225.lean"
+      },
+      {
+        "counts": {
+          "debug_skipKernelTC": 1,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Benchmarks/SHA512_225_noKernel_noLint.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Benchmarks/SHA512_400.lean"
+      },
+      {
+        "counts": {
+          "debug_skipKernelTC": 1,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Benchmarks/SHA512_400_noKernel_noLint.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Benchmarks/SHA512_50.lean"
+      },
+      {
+        "counts": {
+          "debug_skipKernelTC": 1,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Benchmarks/SHA512_50_noKernel_noLint.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Benchmarks/SHA512_75.lean"
+      },
+      {
+        "counts": {
+          "debug_skipKernelTC": 1,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Benchmarks/SHA512_75_noKernel_noLint.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Correctness/Iterate.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 12
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Bit_twiddling.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Popcount32.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Simple.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/AES-GCM/AESGCMEncKernelSym.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 6,
+          "native_decide": 1,
+          "sorry": 3
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/AES-GCM/GCMGmultV8Sym.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/AES-GCM/GCMInitV8Sym.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/MemoryAliasing.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/Abs/Abs.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/Abs/AbsVCG.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/Abs/AbsVCGTandem.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 5,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/AddLoop/AddLoop.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 6
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/AddLoop/AddLoopTandem.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 4
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/Max/MaxTandem.lean"
+      },
+      {
+        "counts": {
+          "maxHeartbeats_0": 1,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/Memcpy/MemCpyVCG.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/Memcpy/Memcpy.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/AddLoopVCGen.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/Popcount32VCGen.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/SHA512Groups.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/SHA512Rounds.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 6
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/Experiments/VCGen/SHA512VCGen.lean"
+      },
+      {
+        "counts": {
+          "maxHeartbeats_0": 1,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/SHA512/SHA512BlockSym.lean"
+      },
+      {
+        "counts": {
+          "sorry": 5
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/SHA512/SHA512Loop.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/SHA512/SHA512LoopBlocks.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/SHA512/SHA512Prelude.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 4
+        },
+        "file": "$ROOT/artifacts/LNSym/Proofs/SHA512/SHA512_block_armv8_rules.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 3
+        },
+        "file": "$ROOT/artifacts/LNSym/Specs/AESV8.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Specs/GCMV8.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Tactics/PruneUpdatesLogic.lean"
+      },
+      {
+        "counts": {
+          "axiom_decl": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Tactics/SkipProof.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 13
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/BranchTest.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 14
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/LDSTTest.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 7
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/SMovUMovTest.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 21
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/XZRTest.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 24
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/AES-GCM/AESGCMProgramTests.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 36
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/AES-GCM/AESGCMSpecTest.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/AES-GCM/AESSpecTest.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 31
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/AES-GCM/AESV8ProgramTests.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 10
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/AES-GCM/AESV8SpecTests.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 16
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/AES-GCM/GCMProgramTests.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 4
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/AES-GCM/GCMSpecTests.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 4
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/SHA2/SHA512ProgramTest.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 2
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/SHA2/SHA512SpecTest.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/SHA2/SHA512StandardSpecTest.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1,
+          "sorry": 6
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/Tactics/CSE.lean"
+      },
+      {
+        "counts": {
+          "sorry": 3
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/Tactics/Sym.lean"
+      },
+      {
+        "counts": {
+          "sorry": 3
+        },
+        "file": "$ROOT/artifacts/LNSym/Tests/Tactics/SymBlock.lean"
+      }
+    ],
+    "lean_files": 214
+  }
+}

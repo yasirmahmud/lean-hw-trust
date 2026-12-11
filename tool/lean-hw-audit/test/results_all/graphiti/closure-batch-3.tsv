@@ -1,0 +1,15 @@
+Graphiti.LoopRewrite.rhsGhostLower.eq_1	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	propext
+Graphiti.LoopRewrite.rhsLower.eq_1	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	propext
+Graphiti.LoopRewrite.lhs.eq_1	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	propext,Quot.sound
+Graphiti.LoopRewrite.rhs_extract.eq_1	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	propext
+Graphiti.LoopRewrite.rhs.eq_1	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	
+Graphiti.LoopRewrite.NatModule.tagger_untagger_val_ghost.eq_1	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	
+Graphiti.LoopRewrite.ghost_rhs_extract.eq_1	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	propext
+Graphiti.LoopRewrite.liftF.eq_1	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	
+Graphiti.LoopRewrite.rewrite.eq_1	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	propext,Quot.sound
+Graphiti.LoopRewrite.double_check_empty_snd	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	propext,Quot.sound
+Graphiti.LoopRewrite.ghost_rhs.eq_1	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	propext
+Graphiti.LoopRewrite.StringModule.tagger_untagger_val_ghost.eq_1	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	propext
+Graphiti.LoopRewrite.lhs_extract.eq_1	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	propext,Quot.sound
+Graphiti.LoopRewrite.lhsLower.eq_1	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	propext,Quot.sound
+Graphiti.LoopRewrite.rhs_ghost_type_independent	Graphiti.Core.Dataflow.Rewrites.LoopRewrite	documented	propext

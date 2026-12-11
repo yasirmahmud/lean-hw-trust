@@ -1,0 +1,646 @@
+[
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Designs.AsyncFifo.Challenge",
+    "ordinal": 1,
+    "theorem": "HDLean.AsyncFifo.Challenge.enqueue_progress"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Designs.AsyncFifo.Progress",
+    "ordinal": 26,
+    "theorem": "HDLean.AsyncFifo.fair_three_edges"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Designs.AsyncFifo.Proof",
+    "ordinal": 51,
+    "theorem": "HDLean.AsyncFifo.reset_progress"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Designs.AsyncFifo.QueueRefinement",
+    "ordinal": 76,
+    "theorem": "HDLean.AsyncFifo.queue_length"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Designs.AsyncFifo.Word",
+    "ordinal": 101,
+    "theorem": "HDLean.AsyncFifo.Word.extIns_event"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Designs.AsyncFifo.Word",
+    "ordinal": 126,
+    "theorem": "HDLean.AsyncFifo.Word.RRegs.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Designs.AsyncFifo.Word",
+    "ordinal": 151,
+    "theorem": "HDLean.AsyncFifo.Word.rsem"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Designs.AsyncFifo.Word",
+    "ordinal": 176,
+    "theorem": "HDLean.Rtl.MDesign.syncIns.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Designs.CircularFifo.Challenge",
+    "ordinal": 201,
+    "theorem": "HDLean.CircularFifo.Challenge.correctness"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Designs.Euler.Kit",
+    "ordinal": 226,
+    "theorem": "HDLean.Euler.SolverIn.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Designs.Euler.P010",
+    "ordinal": 251,
+    "theorem": "HDLean.Euler.P010.Engine.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Designs.Euler.P043",
+    "ordinal": 276,
+    "theorem": "HDLean.Euler.P043.Lane.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Designs.Euler.P058",
+    "ordinal": 301,
+    "theorem": "HDLean.Euler.P058.Coll.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Designs.Euler.Report",
+    "ordinal": 326,
+    "theorem": "HDLean.Euler.Report.RepIn.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Designs.Fifo.CircularProof",
+    "ordinal": 351,
+    "theorem": "HDLean.Fifo.Circular.Ghost.advance.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Designs.Fifo.CircularWord",
+    "ordinal": 376,
+    "theorem": "HDLean.Fifo.Circular.Word.ctx.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Designs.Fifo.CircularWord",
+    "ordinal": 401,
+    "theorem": "HDLean.Fifo.Circular.Word.Regs.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Designs.Fifo.Word",
+    "ordinal": 426,
+    "theorem": "HDLean.Fifo.Word.correct"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Designs.RAM.Interface",
+    "ordinal": 451,
+    "theorem": "HDLean.RAM.Word.In.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Designs.SkidBuffer.Word",
+    "ordinal": 476,
+    "theorem": "HDLean.SkidBuffer.Word.design_step"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Designs.Toy16.Word",
+    "ordinal": 501,
+    "theorem": "HDLean.Toy16.Word.CpuRegs.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Designs.Toy16.WordProof",
+    "ordinal": 526,
+    "theorem": "HDLean.Toy16.Word.correctness_impl"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Designs.Toy16.WordRefinement",
+    "ordinal": 551,
+    "theorem": "HDLean.Toy16.Word.next_regs"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Designs.Toy16.WordRefinement",
+    "ordinal": 576,
+    "theorem": "HDLean.Toy16.Word.Hw.bsel.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Backend.AigerProved",
+    "ordinal": 601,
+    "theorem": "HDLean.Backend.Proved.Header.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Backend.Graph",
+    "ordinal": 626,
+    "theorem": "HDLean.Backend.instBEqGate.beq_spec_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Backend.Graph",
+    "ordinal": 651,
+    "theorem": "HDLean.Backend.Logic.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Backend.TextCodec",
+    "ordinal": 676,
+    "theorem": "HDLean.Backend.Text.parsePrefixed.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Backend.TextGrammar",
+    "ordinal": 701,
+    "theorem": "HDLean.Backend.Text.Grammar.repeatEncode.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Backend.Validate",
+    "ordinal": 726,
+    "theorem": "HDLean.Backend.Validate.select_wellFormed"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Core.Dag",
+    "ordinal": 751,
+    "theorem": "HDLean.Dag.Op.not.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Lib.Memory",
+    "ordinal": 776,
+    "theorem": "HDLean.ram.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Netlist.DagLower",
+    "ordinal": 801,
+    "theorem": "HDLean.Backend.Graph.values.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Netlist.DagLower",
+    "ordinal": 826,
+    "theorem": "HDLean.Dag.opWires.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Netlist.DagLower",
+    "ordinal": 851,
+    "theorem": "HDLean.Dag.initial_input"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Netlist.DagLower",
+    "ordinal": 876,
+    "theorem": "HDLean.Dag.lowerMuxes_wf"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Netlist.DagTight",
+    "ordinal": 901,
+    "theorem": "HDLean.Dag.TightRel.bound"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Netlist.DagTight",
+    "ordinal": 926,
+    "theorem": "HDLean.Dag.TightRel.value"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Netlist.Optimize",
+    "ordinal": 951,
+    "theorem": "HDLean.Dag.lowerOpt_next_size"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Blast.Cell",
+    "ordinal": 976,
+    "theorem": "HDLean.Rtl.Blast.blastOp.eq_3"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Blast.Cell",
+    "ordinal": 1001,
+    "theorem": "HDLean.Rtl.Blast.BFrame.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Blast.Cell",
+    "ordinal": 1026,
+    "theorem": "HDLean.Rtl.Blast.blastOp.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Rtl.Blast.Correct",
+    "ordinal": 1051,
+    "theorem": "HDLean.Rtl.Blast.blastWith_ok"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Rtl.Blast.Correct",
+    "ordinal": 1076,
+    "theorem": "HDLean.Rtl.Blast.bitsOf_mod"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Rtl.Blast.Correct",
+    "ordinal": 1101,
+    "theorem": "HDLean.Rtl.Blast.stepCell_other"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Blast.Module",
+    "ordinal": 1126,
+    "theorem": "HDLean.Rtl.Blast.regAtoms.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Blast.Module",
+    "ordinal": 1151,
+    "theorem": "HDLean.Rtl.Blast.regsEnc.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Blast.Reset",
+    "ordinal": 1176,
+    "theorem": "HDLean.Rtl.Blast.applyReset.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Blast.ToDag",
+    "ordinal": 1201,
+    "theorem": "HDLean.Rtl.Blast.opsFrom.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Rtl.Blast.Vec",
+    "ordinal": 1226,
+    "theorem": "HDLean.Rtl.Blast.Denotes.mono"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Rtl.Blast.Vec",
+    "ordinal": 1251,
+    "theorem": "HDLean.Rtl.Blast.denotes_ofFn"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Build",
+    "ordinal": 1276,
+    "theorem": "HDLean.Rtl.Build.Sig.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Rtl.Compact",
+    "ordinal": 1301,
+    "theorem": "HDLean.Rtl.Design.compact_output"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Compact",
+    "ordinal": 1326,
+    "theorem": "HDLean.Rtl.Opt.compactWith.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Hoare",
+    "ordinal": 1351,
+    "theorem": "HDLean.Rtl.Op.evalBV.eq_4"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Rtl.Hoare",
+    "ordinal": 1376,
+    "theorem": "HDLean.Rtl.Build.mux_ensures"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Rtl.Hoare",
+    "ordinal": 1401,
+    "theorem": "HDLean.Rtl.Build.bin_ensures"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Hoare",
+    "ordinal": 1426,
+    "theorem": "HDLean.Rtl.Module.scope.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Rtl.Lex",
+    "ordinal": 1451,
+    "theorem": "HDLean.Rtl.Lex.classify_module"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Lex",
+    "ordinal": 1476,
+    "theorem": "HDLean.Rtl.Lex.symbolic.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Lex",
+    "ordinal": 1501,
+    "theorem": "HDLean.Rtl.Lex.classify.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Rtl.Mealy",
+    "ordinal": 1526,
+    "theorem": "HDLean.Rtl.Build.readRegs_ensures"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.MealyCells",
+    "ordinal": 1551,
+    "theorem": "HDLean.Rtl.Build.RegCell.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Rtl.MealyDesign",
+    "ordinal": 1576,
+    "theorem": "HDLean.Rtl.Build.State.instMods_toModule"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Multi",
+    "ordinal": 1601,
+    "theorem": "HDLean.Rtl.MDesign.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.MultiText",
+    "ordinal": 1626,
+    "theorem": "HDLean.Rtl.MultiText.headerOfIL.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Named",
+    "ordinal": 1651,
+    "theorem": "HDLean.Rtl.Lanes.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Optimize",
+    "ordinal": 1676,
+    "theorem": "HDLean.Rtl.Op.args.eq_8"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Optimize",
+    "ordinal": 1701,
+    "theorem": "HDLean.Rtl.Op.args.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Optimize",
+    "ordinal": 1726,
+    "theorem": "HDLean.Rtl.Opt.Info.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.RTLIL",
+    "ordinal": 1751,
+    "theorem": "HDLean.Rtl.IL.wrWord.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.RTLILProof",
+    "ordinal": 1776,
+    "theorem": "HDLean.Rtl.IL.decBody.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.RTLILProof",
+    "ordinal": 1801,
+    "theorem": "HDLean.Rtl.IL.cellStmts.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.RTLILProof",
+    "ordinal": 1826,
+    "theorem": "HDLean.Rtl.IL.decBody.eq_6"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.RTLILStmt",
+    "ordinal": 1851,
+    "theorem": "HDLean.Rtl.IL.PStmt.cell.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.RTLILStmt",
+    "ordinal": 1876,
+    "theorem": "HDLean.Rtl.IL.decStmts.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.RTLILStmt",
+    "ordinal": 1901,
+    "theorem": "HDLean.Rtl.IL.Stmt.memory.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.RTLILStmt",
+    "ordinal": 1926,
+    "theorem": "HDLean.Rtl.IL.decStmt.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.RTLILStmt",
+    "ordinal": 1951,
+    "theorem": "HDLean.Rtl.IL.PStmt.lines.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Syntax",
+    "ordinal": 1976,
+    "theorem": "HDLean.Rtl.Reg.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Syntax",
+    "ordinal": 2001,
+    "theorem": "HDLean.Rtl.Op.mux.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Syntax",
+    "ordinal": 2026,
+    "theorem": "HDLean.Rtl.Scope.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.Syntax",
+    "ordinal": 2051,
+    "theorem": "HDLean.Rtl.Op.bin.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.SystemVerilog",
+    "ordinal": 2076,
+    "theorem": "HDLean.Rtl.SV.decodeExpr.eq_17"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.SystemVerilog",
+    "ordinal": 2101,
+    "theorem": "HDLean.Rtl.SV.cellLines.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.SystemVerilog",
+    "ordinal": 2126,
+    "theorem": "HDLean.Rtl.SV.decodeExpr.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.SystemVerilog",
+    "ordinal": 2151,
+    "theorem": "HDLean.Rtl.SV.decodeExpr.eq_13"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.SystemVerilog",
+    "ordinal": 2176,
+    "theorem": "HDLean.Rtl.SV.assignLine.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Rtl.TextBase",
+    "ordinal": 2201,
+    "theorem": "HDLean.Rtl.Emit.fixedLine.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Rtl.Valid",
+    "ordinal": 2226,
+    "theorem": "HDLean.Rtl.Scope.Le.inputs"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "HDLean.Semantics.Clock",
+    "ordinal": 2251,
+    "theorem": "HDLean.Sync2.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "HDLean.Semantics.Machine",
+    "ordinal": 2276,
+    "theorem": "HDLean.Machine.stateAt_zero"
+  }
+]

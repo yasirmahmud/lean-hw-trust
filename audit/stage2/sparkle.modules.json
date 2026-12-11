@@ -1,0 +1,1250 @@
+{
+  "queries": [
+    {
+      "target": "Sparkle.Verification.ISAProps",
+      "exit": 1,
+      "modules": []
+    },
+    {
+      "target": "Sparkle.Verification.CDCProps",
+      "exit": 1,
+      "modules": []
+    },
+    {
+      "target": "Sparkle.Verification.CounterProps",
+      "exit": 1,
+      "modules": []
+    },
+    {
+      "target": "SparkleProof",
+      "exit": 0,
+      "modules": [
+        "SparkleProof.Core",
+        "SparkleProof.Single"
+      ]
+    }
+  ],
+  "modules": {
+    "Sparkle.Verification.ALUProps": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/ALUProps.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.ArbiterProps": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/ArbiterProps.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.Basic": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/Basic.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.CDCProps": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/CDCProps.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.CSRProps": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/CSRProps.lean",
+      "bv_decide": true
+    },
+    "Sparkle.Verification.CoSim": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/CoSim.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.Cost": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/Cost.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.CostCmd": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/CostCmd.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.CostTargets": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/CostTargets.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.CounterProps": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/CounterProps.lean",
+      "bv_decide": true
+    },
+    "Sparkle.Verification.Divider.BitProof": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/Divider/BitProof.lean",
+      "bv_decide": true
+    },
+    "Sparkle.Verification.Divider.Bridge": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/Divider/Bridge.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.Divider.Correct": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/Divider/Correct.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.Divider.Math": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/Divider/Math.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.Divider.States33": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/Divider/States33.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.Equivalence": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/Equivalence.lean",
+      "bv_decide": true
+    },
+    "Sparkle.Verification.FixedPointProps": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/FixedPointProps.lean",
+      "bv_decide": true
+    },
+    "Sparkle.Verification.ISAProps": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/ISAProps.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.LoopProps": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/LoopProps.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.MulProps": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/MulProps.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.PipelineProps": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/PipelineProps.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.RV32Props": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/RV32Props.lean",
+      "bv_decide": true
+    },
+    "Sparkle.Verification.SignalDSLProps": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/SignalDSLProps.lean",
+      "bv_decide": false
+    },
+    "Sparkle.Verification.Temporal": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Verification/Temporal.lean",
+      "bv_decide": false
+    },
+    "SparkleProof.Core": {
+      "path": "$ROOT/artifacts/sparkle/SparkleProof/Core.lean",
+      "bv_decide": false
+    },
+    "SparkleProof.Single": {
+      "path": "$ROOT/artifacts/sparkle/SparkleProof/Single.lean",
+      "bv_decide": false
+    },
+    "IP.BitNet": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Attention.DotProduct": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Attention/DotProduct.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Attention.MultiHead": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Attention/MultiHead.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Attention.QKVProjection": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Attention/QKVProjection.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Attention.Quantize": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Attention/Quantize.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Attention.ScoreVMul": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Attention/ScoreVMul.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Attention.Softmax": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Attention/Softmax.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Attention.Top": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Attention/Top.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.BitLinear.BitWidth": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/BitLinear/BitWidth.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.BitLinear.Core": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/BitLinear/Core.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.BitLinear.Dynamic": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/BitLinear/Dynamic.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.BitLinear.Scale": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/BitLinear/Scale.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.BitLinear.Top": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/BitLinear/Top.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Config": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Config.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Layers.ElemMul": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Layers/ElemMul.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Layers.FFN": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Layers/FFN.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Layers.RMSNorm": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Layers/RMSNorm.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Layers.ReLUSq": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Layers/ReLUSq.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Layers.ResidualAdd": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Layers/ResidualAdd.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.MemoryMap": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/MemoryMap.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Primitives.Rom": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Primitives/Rom.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Proof.AttentionBitWidth": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/AttentionBitWidth.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Proof.BitWidthTheorems": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/BitWidthTheorems.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Proof.DotProductCorrectness": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/DotProductCorrectness.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Proof.ElemMulCorrectness": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/ElemMulCorrectness.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Proof.ReLUSqCorrectness": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/ReLUSqCorrectness.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Proof.ResidualCorrectness": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/ResidualCorrectness.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Proof.ScaleCorrectness": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/ScaleCorrectness.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Proof.SoftmaxCorrectness": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/SoftmaxCorrectness.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.SignalHelpers": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/SignalHelpers.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.SoC.Top": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/SoC/Top.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Spec.DotProduct": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Spec/DotProduct.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Spec.FixedPoint": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Spec/FixedPoint.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.BitNet.Types": {
+      "path": "$ROOT/artifacts/sparkle/IP/BitNet/Types.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.ALU.Compute": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/ALU/Compute.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.AMO.Compute": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/AMO/Compute.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.AMO.Decode": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/AMO/Decode.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.AMO.LRSCAcrossTrap": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/AMO/LRSCAcrossTrap.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.AMO.PendingWrite": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/AMO/PendingWrite.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.AMO.Reservation": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/AMO/Reservation.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.AMO.SC": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/AMO/SC.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.BitNetPeripheral": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/BitNetPeripheral.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Bus": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Bus.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Bus.DMEMWriteMux": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Bus/DMEMWriteMux.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Bus.Decoder": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Bus/Decoder.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Bus.LoadWidth": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Bus/LoadWidth.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Bus.PeripheralWE": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Bus/PeripheralWE.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Bus.RdataMux": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Bus/RdataMux.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Bus.StoreData": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Bus/StoreData.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Bus.StoreWidth": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Bus/StoreWidth.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CLINT": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CLINT.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CLINT.CommitTrapInv": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CLINT/CommitTrapInv.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CLINT.Decode": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CLINT/Decode.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CLINT.Timer": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CLINT/Timer.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.AddrDecoder": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/AddrDecoder.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.Commit": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/Commit.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.CommitTrapInv": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/CommitTrapInv.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.File": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/File.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.Funct3": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/Funct3.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.MIP": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/MIP.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.MStatus": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/MStatus.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.MStatusBits": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/MStatusBits.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.MStatusNext": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/MStatusNext.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.MipSoft": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/MipSoft.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.NewValue": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/NewValue.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.PMPRange": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/PMPRange.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.ReadMux": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/ReadMux.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.Sstatus": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/Sstatus.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.Supervisor": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/Supervisor.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.CSR.Types": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/CSR/Types.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Core": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Core.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Decoder.AluControl": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/AluControl.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Decoder.Control": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/Control.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Decoder.Fields": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/Fields.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Decoder.ImmGen": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/ImmGen.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Decoder.Opcode": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/Opcode.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Decoder.System": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/System.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Divider": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Divider.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.JITDebug": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/JITDebug.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMIO.BitNet": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMIO/BitNet.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMIO.CommitTrapInv": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMIO/CommitTrapInv.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.DMiss": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/DMiss.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.FSM": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/FSM.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.Fill": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/Fill.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.IfetchFault": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/IfetchFault.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.NeedTranslate": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/NeedTranslate.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.PA": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/PA.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.PTE": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/PTE.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.PTWAddr": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/PTWAddr.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.PTWFSM": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/PTWFSM.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.PTWLatch": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/PTWLatch.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.PTWReq": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/PTWReq.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.Satp": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/Satp.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.State": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/State.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.TLB": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/TLB.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.MMU.Top": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/MMU/Top.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Mext.Div": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Mext/Div.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Mext.DivPending": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Mext/DivPending.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Mext.Mul": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Mext/Mul.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.AbortGuarantee": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/AbortGuarantee.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.AluResult": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/AluResult.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.AluSrc": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/AluSrc.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.BranchComp": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/BranchComp.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.DelayReg": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/DelayReg.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.FlushSquash": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/FlushSquash.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.Forward": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/Forward.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.Hazard": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/Hazard.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.IDEXRegInput": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/IDEXRegInput.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.IFID": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/IFID.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.IFetchSrc": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/IFetchSrc.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.IdexLive": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/IdexLive.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.MMURedirectInv": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/MMURedirectInv.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.PCNext": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/PCNext.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.Regfile": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/Regfile.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.RegfileTrapInv": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/RegfileTrapInv.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.SideEffectsTrapInv": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/SideEffectsTrapInv.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.Stall": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/Stall.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.StoreDuringTrap": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/StoreDuringTrap.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.StoreLoadFwd": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/StoreLoadFwd.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.SuppressEXWB": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/SuppressEXWB.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Pipeline.Writeback": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/Writeback.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Privilege.PrivMode": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Privilege/PrivMode.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.SoC": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/SoC.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Trap": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Trap.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Trap.Cause": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Trap/Cause.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Trap.Delegation": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Trap/Delegation.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Trap.Entry": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Trap/Entry.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Trap.IRQEnable": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Trap/IRQEnable.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Trap.TrapPC": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Trap/TrapPC.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Trap.TrapTaken": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Trap/TrapTaken.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Types": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Types.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.UART": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/UART.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.UART.CommitTrapInv": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/UART/CommitTrapInv.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.UART.Decode": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/UART/Decode.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.UART.ReadMux": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/UART/ReadMux.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Verification.BitNetTimingLTL": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Verification/BitNetTimingLTL.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Verification.InductionScaffold": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Verification/InductionScaffold.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "IP.RV32.Verification.LinuxBootRegression": {
+      "path": "$ROOT/artifacts/sparkle/IP/RV32/Verification/LinuxBootRegression.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Backend.CSim": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Backend/CSim.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Backend.CudaIntra": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Backend/CudaIntra.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Backend.CudaSim": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Backend/CudaSim.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Backend.VCD": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Backend/VCD.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Backend.Verilog": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Backend/Verilog.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Compiler.DRC": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Compiler/DRC.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Compiler.Elab": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Compiler/Elab.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Compiler.InlineAttr": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Compiler/InlineAttr.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.CircuitDo": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/CircuitDo.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.CircuitMonad": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/CircuitMonad.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.Domain": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/Domain.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.JIT": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/JIT.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.JITLoop": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/JITLoop.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.MulOracle": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/MulOracle.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.MulOracleProof": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/MulOracleProof.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.OptimizedSim": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/OptimizedSim.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.Oracle": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/Oracle.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.OracleSpec": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/OracleSpec.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.Signal": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/Signal.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.SignalLeavesDerive": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/SignalLeavesDerive.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.Sim": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/Sim.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.SimParallel": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/SimParallel.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.SimPureLean": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/SimPureLean.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.SimVerilator": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/SimVerilator.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.StateMacro": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/StateMacro.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.Vector": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/Vector.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Core.Wireable": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Core/Wireable.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Data.BitPack": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Data/BitPack.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Display": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Display.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Display.Diagram": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Display/Diagram.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Display.Interactive": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Display/Interactive.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Display.Mime": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Display/Mime.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Display.Synthesise": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Display/Synthesise.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.IR.AST": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/IR/AST.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.IR.Builder": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/IR/Builder.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.IR.Optimize": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/IR/Optimize.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.IR.RegDedup": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/IR/RegDedup.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.IR.ReorderInvariance": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/IR/ReorderInvariance.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.IR.Semantics": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/IR/Semantics.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.IR.Specialize": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/IR/Specialize.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.IR.Type": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/IR/Type.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.IR.ZeroWidth": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/IR/ZeroWidth.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Sparkle.Utils.HexLoader": {
+      "path": "$ROOT/artifacts/sparkle/Sparkle/Utils/HexLoader.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.SVParser": {
+      "path": "$ROOT/artifacts/sparkle/Tools/SVParser.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.SVParser.AST": {
+      "path": "$ROOT/artifacts/sparkle/Tools/SVParser/AST.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.SVParser.Lexer": {
+      "path": "$ROOT/artifacts/sparkle/Tools/SVParser/Lexer.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.SVParser.Lower": {
+      "path": "$ROOT/artifacts/sparkle/Tools/SVParser/Lower.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.SVParser.Macro": {
+      "path": "$ROOT/artifacts/sparkle/Tools/SVParser/Macro.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.SVParser.Parser": {
+      "path": "$ROOT/artifacts/sparkle/Tools/SVParser/Parser.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.SVParser.Verify": {
+      "path": "$ROOT/artifacts/sparkle/Tools/SVParser/Verify.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedIRDecEq": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedIRDecEq.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedInvocationDom": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedInvocationDom.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedMem": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedMem.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedMemOrder": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedMemOrder.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedMemWidth": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedMemWidth.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedStrictAudit": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedStrictAudit.lean",
+      "bv_decide": true,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1Contract": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1Contract.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1Entry": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1Entry.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1Heavy": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1Heavy.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1Iir": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1Iir.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1Lemmas": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1Lemmas.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1LemmasExt1": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1LemmasExt1.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1Loop": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1Loop.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1LoopXor": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1LoopXor.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1MerkleWhnf": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1MerkleWhnf.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1MultiSeqLemmas": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1MultiSeqLemmas.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1OrderFast": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1OrderFast.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1Packed": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1Packed.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1RegChain": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1RegChain.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1ScriptSeq": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1ScriptSeq.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1ScriptSeqGen": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1ScriptSeqGen.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1SmallReg": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1SmallReg.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1StructSeq": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1StructSeq.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1StructSeqTac": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1StructSeqTac.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1StructSlice": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1StructSlice.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1StructWireEqs": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1StructWireEqs.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1StructWires": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1StructWires.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1Table": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1Table.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1TableGen": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1TableGen.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1Uns": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1Uns.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1Wire": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1Wire.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Tools.VedU1WireShare": {
+      "path": "$ROOT/artifacts/sparkle/Tools/VedU1WireShare.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    }
+  },
+  "observed_expanded": true,
+  "observed_unresolved": []
+}

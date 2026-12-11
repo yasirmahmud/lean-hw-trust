@@ -1,0 +1,35 @@
+name: Lean Trust Audit
+description: Audit a built Lake project and enforce a checking-class policy
+inputs:
+  project:
+    description: Built project directory
+    default: '.'
+  fail-on:
+    description: Reject this class and every weaker class
+    default: C0
+  require-replay:
+    description: Require kernel replay with Good/Bad self-test
+    default: 'false'
+  out:
+    description: Output directory
+    default: lean-trust-audit-out
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+    - shell: bash
+      env:
+        AUDIT_ACTION_PATH: ${{ github.action_path }}
+      run: python -m pip install "$AUDIT_ACTION_PATH"
+    - shell: bash
+      env:
+        AUDIT_PROJECT: ${{ inputs.project }}
+        AUDIT_FAIL_ON: ${{ inputs.fail-on }}
+        AUDIT_REPLAY: ${{ inputs.require-replay }}
+        AUDIT_OUT: ${{ inputs.out }}
+      run: |
+        flags=()
+        if [[ "$AUDIT_REPLAY" == true ]]; then flags+=(--require-replay --self-test); fi
+        lean-trust-audit ci "$AUDIT_PROJECT" --out "$AUDIT_OUT" --jobs 2 --fail-on "$AUDIT_FAIL_ON" "${flags[@]}"

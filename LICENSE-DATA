@@ -1,0 +1,44 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+SPDX-License-Identifier: CC-BY-4.0
+
+Unless otherwise noted, all datasets, benchmark manifests, audit tables,
+cost measurements, and registry entries in this repository (including files
+under `registry/`, `taxonomy/`, `audit/trust/`, `audit/kernel_replay/`,
+`audit/review2/`, `cost/results/`, `cost/**/*.jsonl`, and `benchmarks/`)
+are licensed under the Creative Commons Attribution 4.0 International License.
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format for any
+  purpose, even commercially.
+- Adapt — remix, transform, and build upon the material for any purpose, even
+  commercially.
+
+Under the following terms:
+- Attribution — You must give appropriate credit, provide a link to the
+  license, and indicate if changes were made. You may do so in any reasonable
+  manner, but not in any way that suggests the licensor endorses you or your
+  use.
+- No additional restrictions — You may not apply legal terms or technological
+  measures that legally restrict others from doing anything the license
+  permits.
+
+The complete, controlling license terms are incorporated by reference:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution:
+Yasir Mahmud, "How Much Can You Trust a Lean 4 Hardware Proof? Trust
+Boundaries, Ecosystem Audit, and Certificate-Checking Costs" (2026),
+https://github.com/yasirmahmud/lean-hw-trust.
+
+Third-party derived material:
+Some files contain material derived from third-party projects and remain
+subject to their respective upstream licenses:
+- `audit/trust/*.tsv`, `audit/trust/theorems_classified.tsv`, and generated
+  `*.lean` audit files contain declaration names from the twelve audited Lean
+  projects (each under its own license; see `audit/pins.csv`).
+- `cost/epfl/controls/{orig.hex,opt.hex}` encode an EPFL combinational
+  benchmark circuit (subject to the EPFL Combinational Benchmark Suite
+  license), and `proof.lrat` is derived from it.
+- `benchmarks/manifest.csv` and `benchmarks/README.md` describe AOKI and EPFL
+  benchmark files that are not redistributed in this repository.
+- `taxonomy/refs.bib` contains bibliographic metadata only.

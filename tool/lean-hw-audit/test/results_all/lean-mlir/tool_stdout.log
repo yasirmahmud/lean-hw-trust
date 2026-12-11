@@ -1,0 +1,2 @@
+Auditing 66 modules in $ROOT/artifacts/lean-mlir (one Lean process at a time)
+{"counts": {"kernel": 641, "bv_decide": 34, "native_decide": 1, "custom_axiom": 18, "kernel_skipped": 0, "sorry": 68}, "runtime_seconds": 463.267, "exit_code": 1}

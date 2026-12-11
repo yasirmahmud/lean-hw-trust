@@ -1,0 +1,39 @@
+{
+  "name": "lean-mlir-quoted",
+  "scope": "artifacts/lean-mlir",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.LLVMRiscV.Evaluation.\u00abLLVM-tests\u00bb.alu16"
+      ],
+      "exit": 1,
+      "wall_time_s": 554.908
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.LLVMRiscV.Evaluation.\u00abLLVM-bug-reports\u00bb.issue_59876"
+      ],
+      "exit": 0,
+      "wall_time_s": 39.498
+    },
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "+SSA.Projects.LLVMRiscV.Evaluation.\u00abLLVM-bug-reports\u00bb.thesis_ex"
+      ],
+      "exit": 1,
+      "wall_time_s": 38.594
+    }
+  ],
+  "wall_time_s": 633.02,
+  "complete": true,
+  "log_path": "audit/stage2/lean-mlir-quoted.log"
+}

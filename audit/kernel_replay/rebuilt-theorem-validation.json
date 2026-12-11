@@ -1,0 +1,30 @@
+[
+  {
+    "scope": "systolic-abft-checker",
+    "modules": [
+      "AbftChecker"
+    ],
+    "audit_theorems": 19,
+    "exit_code": 0,
+    "log": "rebuilt-theorem-validation/systolic-abft-checker.log"
+  },
+  {
+    "scope": "kaufmann_saccomani",
+    "modules": [
+      "examples.sp_ar_cl_4"
+    ],
+    "audit_theorems": 1,
+    "exit_code": 0,
+    "log": "rebuilt-theorem-validation/kaufmann_saccomani.log"
+  },
+  {
+    "scope": "sparkle-sidecar",
+    "modules": [
+      "SparkleProofs",
+      "SparkleProofs.Retype.HftTransport"
+    ],
+    "audit_theorems": 1,
+    "exit_code": 0,
+    "log": "rebuilt-theorem-validation/sparkle-sidecar.log"
+  }
+]

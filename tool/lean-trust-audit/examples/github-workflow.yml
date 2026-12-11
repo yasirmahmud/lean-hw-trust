@@ -1,0 +1,14 @@
+name: Lean trust
+on: [push, pull_request]
+jobs:
+  trust:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+      - run: echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: lake build
+      - run: pip install lean-trust-audit
+      - run: lean-trust-audit ci . --require-replay --self-test

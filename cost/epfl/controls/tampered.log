@@ -1,0 +1,5 @@
+$ 'lake' 'env' 'lean' '$ROOT/cost/epfl/controls/CEC_ctrl_tampered.lean'
+$ROOT/cost/epfl/controls/CEC_ctrl_tampered.lean:30:59: error: Tactic `native_decide` evaluated that the proposition
+  composedOk original optimized alignment compCert = true
+is false
+'CEC_ctrl_tampered.equivalent' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

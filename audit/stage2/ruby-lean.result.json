@@ -1,0 +1,18 @@
+{
+  "name": "ruby-lean",
+  "scope": "artifacts/ruby-lean",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build"
+      ],
+      "exit": 0,
+      "wall_time_s": 86.01
+    }
+  ],
+  "wall_time_s": 86.018,
+  "complete": true,
+  "log_path": "audit/stage2/ruby-lean.log"
+}

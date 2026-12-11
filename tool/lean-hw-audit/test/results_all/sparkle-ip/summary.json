@@ -1,0 +1,768 @@
+{
+  "batches": [
+    {
+      "crosschecks": 3,
+      "mismatches": 0,
+      "modules": [
+        "IP.Crypto.Proof.Ed25519FieldTheorems",
+        "Sparkle.Verification.Divider.Bridge",
+        "Sparkle.Verification.LoopProps"
+      ],
+      "stem": "closure-batch-0"
+    }
+  ],
+  "counts": {
+    "bv_decide": 0,
+    "custom_axiom": 0,
+    "kernel": 57,
+    "kernel_skipped": 0,
+    "native_decide": 0,
+    "sorry": 0
+  },
+  "counts_by_kind": {
+    "documented": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 57,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "supplemental": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "counts_by_module": {
+    "IP.Crypto.Proof.Ed25519FieldTheorems": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 24,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.Divider.Bridge": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.LoopProps": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 29,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "crosschecks": {
+    "count": 3,
+    "mismatches": 0
+  },
+  "custom_axioms": {},
+  "documented_modules": [
+    "IP.Crypto.Proof.Ed25519FieldTheorems",
+    "Sparkle.Verification.Divider.Bridge",
+    "Sparkle.Verification.LoopProps"
+  ],
+  "exit_code": 0,
+  "generated_excluded": 4,
+  "import_conflict_splits": [],
+  "kernel_skipped": [],
+  "missing_sources": [],
+  "modules": [
+    "IP.Crypto.Proof.Ed25519FieldTheorems",
+    "Sparkle.Verification.Divider.Bridge",
+    "Sparkle.Verification.LoopProps"
+  ],
+  "native_impl_findings": [],
+  "project": "$ROOT/artifacts/sparkle",
+  "runtime_seconds": 45.698,
+  "sorry_theorems": [],
+  "source_scan": {
+    "counts": {
+      "admit": 0,
+      "axiom_decl": 6,
+      "bv_decide": 265,
+      "debug_skipKernelTC": 0,
+      "decide_native": 0,
+      "extern_attr": 24,
+      "implemented_by": 21,
+      "maxHeartbeats_0": 10,
+      "native_decide": 495,
+      "ofReduceBool": 5,
+      "sorry": 24,
+      "unsafe_decl": 23
+    },
+    "files": [
+      {
+        "counts": {
+          "native_decide": 38,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Examples/FPU/Proofs.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 64,
+          "sorry": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/Examples/FPU/Spec.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Examples/Sparkle16/ISA.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/AttentionBitWidth.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 7
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/BitWidthTheorems.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 14
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/DotProductCorrectness.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/ElemMulCorrectness.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/ReLUSqCorrectness.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/ResidualCorrectness.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/ScaleCorrectness.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/SoftmaxCorrectness.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Spec/DotProduct.lean"
+      },
+      {
+        "counts": {
+          "sorry": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Spec/FixedPoint.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 18
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/ALU/Compute.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 14
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/AMO/Compute.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/AMO/Decode.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/AMO/SC.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Bus/Decoder.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Bus/LoadWidth.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 11
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CLINT/Decode.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CLINT/Timer.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/AddrDecoder.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 11
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/Funct3.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 10
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/MIP.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 18
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/MStatus.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/MStatusBits.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 7
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/MipSoft.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/NewValue.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/PMPRange.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 13
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/Sstatus.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 18
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/AluControl.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/Control.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/Fields.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/ImmGen.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/Opcode.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/System.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/MMIO/BitNet.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/MMU/PA.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/MMU/PTE.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 7
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/MMU/PTWAddr.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/MMU/State.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/AluResult.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/BranchComp.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/Hazard.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/PCNext.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/Regfile.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/StoreLoadFwd.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Trap/Delegation.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Trap/Entry.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/UART/Decode.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/UART/ReadMux.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/Video/H264/CAVLCProps.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/Video/H264/DCTProps.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/Video/H264/IntraPredProps.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/Video/H264/NALProps.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/Video/H264/QuantProps.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1,
+          "unsafe_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Compiler/Elab.lean"
+      },
+      {
+        "counts": {
+          "extern_attr": 22
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Core/JIT.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1,
+          "unsafe_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Core/JITLoop.lean"
+      },
+      {
+        "counts": {
+          "extern_attr": 2,
+          "implemented_by": 10,
+          "unsafe_decl": 12
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Core/Signal.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1,
+          "native_decide": 19
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/CSRProps.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 2,
+          "unsafe_decl": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/CostCmd.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/CounterProps.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/Equivalence.lean"
+      },
+      {
+        "counts": {
+          "sorry": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/ISAProps.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 9
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/PipelineProps.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 11,
+          "native_decide": 11
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/RV32Props.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/SignalDSLProps.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/Divider/BitProof.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/Divider/Correct.lean"
+      },
+      {
+        "counts": {
+          "sorry": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/TestTemporal.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/AttentionEquivalence.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 13
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/BitLinearEquivalence.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 9
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/EndToEndAttention.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/HesperDSLEquivalence.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/HesperEndToEnd.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/HesperSoftmaxWeightedV.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 14
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/Layer2GoldenVectors.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/MatmulSpec.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 7
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/SoftmaxWeightedV.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/Vendored/BitLinearSpecInt.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/Vendored/CircuitInterp.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 66
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/Vendored/WGSLInterp.lean"
+      },
+      {
+        "counts": {
+          "axiom_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/ProofCorpus/Cases/TamperAxiom.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 23
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/RV32/IsaTests.lean"
+      },
+      {
+        "counts": {
+          "maxHeartbeats_0": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/PilotB0Fixture.lean"
+      },
+      {
+        "counts": {
+          "axiom_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/SparkleProofFacadeCheck.lean"
+      },
+      {
+        "counts": {
+          "axiom_decl": 2,
+          "native_decide": 6,
+          "ofReduceBool": 3,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/StrictAuditCheck.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/U1DeepCheck.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/U1EntryCheck.lean"
+      },
+      {
+        "counts": {
+          "maxHeartbeats_0": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/VedBudgetCheck.lean"
+      },
+      {
+        "counts": {
+          "maxHeartbeats_0": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/VedMemCloseCheck.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/VedSupplementCheck.lean"
+      },
+      {
+        "counts": {
+          "axiom_decl": 2,
+          "native_decide": 1,
+          "ofReduceBool": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Verification/ValueParamInitRepro.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 6,
+          "native_decide": 36,
+          "ofReduceBool": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/DeepElab.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 3,
+          "unsafe_decl": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VedMemLoop.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1,
+          "unsafe_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VedU1Entry.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1,
+          "unsafe_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VedU1HierEntry.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1,
+          "unsafe_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VedU1Loop.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VedU1StructSeq.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1,
+          "unsafe_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VedWriteChecked.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3,
+          "native_decide": 49
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VerifyElab.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/SVParser/DslEmit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/SVParser/VerifyEmit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/docs/tutorial/Notebooks/Solutions/Ch06.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/tutorial-extended/TutorialExtended/Step5_LTL_Basics.lean"
+      }
+    ],
+    "lean_files": 1377
+  }
+}

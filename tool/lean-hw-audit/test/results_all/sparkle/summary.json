@@ -1,0 +1,3820 @@
+{
+  "batches": [
+    {
+      "crosschecks": 128,
+      "mismatches": 0,
+      "modules": [
+        "IP.BitNet",
+        "IP.BitNet.Attention.DotProduct",
+        "IP.BitNet.Attention.MultiHead",
+        "IP.BitNet.Attention.QKVProjection",
+        "IP.BitNet.Attention.Quantize",
+        "IP.BitNet.Attention.ScoreVMul",
+        "IP.BitNet.Attention.Softmax",
+        "IP.BitNet.Attention.Top",
+        "IP.BitNet.BitLinear.BitWidth",
+        "IP.BitNet.BitLinear.Core",
+        "IP.BitNet.BitLinear.Dynamic",
+        "IP.BitNet.BitLinear.Scale",
+        "IP.BitNet.BitLinear.Top",
+        "IP.BitNet.Config",
+        "IP.BitNet.Layers.ElemMul",
+        "IP.BitNet.Layers.FFN",
+        "IP.BitNet.Layers.RMSNorm",
+        "IP.BitNet.Layers.ReLUSq",
+        "IP.BitNet.Layers.ResidualAdd",
+        "IP.BitNet.MemoryMap",
+        "IP.BitNet.Primitives.Rom",
+        "IP.BitNet.Proof.AttentionBitWidth",
+        "IP.BitNet.Proof.BitWidthTheorems",
+        "IP.BitNet.Proof.DotProductCorrectness",
+        "IP.BitNet.Proof.ElemMulCorrectness",
+        "IP.BitNet.Proof.ReLUSqCorrectness",
+        "IP.BitNet.Proof.ResidualCorrectness",
+        "IP.BitNet.Proof.ScaleCorrectness",
+        "IP.BitNet.Proof.SoftmaxCorrectness",
+        "IP.BitNet.SignalHelpers",
+        "IP.BitNet.SoC.Top",
+        "IP.BitNet.Spec.DotProduct",
+        "IP.BitNet.Spec.FixedPoint",
+        "IP.BitNet.Types",
+        "IP.RV32",
+        "IP.RV32.ALU.Compute",
+        "IP.RV32.AMO.Compute",
+        "IP.RV32.AMO.Decode",
+        "IP.RV32.AMO.LRSCAcrossTrap",
+        "IP.RV32.AMO.PendingWrite",
+        "IP.RV32.AMO.Reservation",
+        "IP.RV32.AMO.SC",
+        "IP.RV32.BitNetPeripheral",
+        "IP.RV32.Bus",
+        "IP.RV32.Bus.DMEMWriteMux",
+        "IP.RV32.Bus.Decoder",
+        "IP.RV32.Bus.LoadWidth",
+        "IP.RV32.Bus.PeripheralWE",
+        "IP.RV32.Bus.RdataMux",
+        "IP.RV32.Bus.StoreData",
+        "IP.RV32.Bus.StoreWidth",
+        "IP.RV32.CLINT",
+        "IP.RV32.CLINT.CommitTrapInv",
+        "IP.RV32.CLINT.Decode",
+        "IP.RV32.CLINT.Timer",
+        "IP.RV32.CSR.AddrDecoder",
+        "IP.RV32.CSR.Commit",
+        "IP.RV32.CSR.CommitTrapInv",
+        "IP.RV32.CSR.File",
+        "IP.RV32.CSR.Funct3",
+        "IP.RV32.CSR.MIP",
+        "IP.RV32.CSR.MStatus",
+        "IP.RV32.CSR.MStatusBits",
+        "IP.RV32.CSR.MStatusNext",
+        "IP.RV32.CSR.MipSoft",
+        "IP.RV32.CSR.NewValue",
+        "IP.RV32.CSR.PMPRange",
+        "IP.RV32.CSR.ReadMux",
+        "IP.RV32.CSR.Sstatus",
+        "IP.RV32.CSR.Supervisor",
+        "IP.RV32.CSR.Types",
+        "IP.RV32.Core",
+        "IP.RV32.Decoder.AluControl",
+        "IP.RV32.Decoder.Control",
+        "IP.RV32.Decoder.Fields",
+        "IP.RV32.Decoder.ImmGen",
+        "IP.RV32.Decoder.Opcode",
+        "IP.RV32.Decoder.System",
+        "IP.RV32.Divider",
+        "IP.RV32.JITDebug",
+        "IP.RV32.MMIO.BitNet",
+        "IP.RV32.MMIO.CommitTrapInv",
+        "IP.RV32.MMU.DMiss",
+        "IP.RV32.MMU.FSM",
+        "IP.RV32.MMU.Fill",
+        "IP.RV32.MMU.IfetchFault",
+        "IP.RV32.MMU.NeedTranslate",
+        "IP.RV32.MMU.PA",
+        "IP.RV32.MMU.PTE",
+        "IP.RV32.MMU.PTWAddr",
+        "IP.RV32.MMU.PTWFSM",
+        "IP.RV32.MMU.PTWLatch",
+        "IP.RV32.MMU.PTWReq",
+        "IP.RV32.MMU.Satp",
+        "IP.RV32.MMU.State",
+        "IP.RV32.MMU.TLB",
+        "IP.RV32.MMU.Top",
+        "IP.RV32.Mext.Div",
+        "IP.RV32.Mext.DivPending",
+        "IP.RV32.Mext.Mul",
+        "IP.RV32.Pipeline",
+        "IP.RV32.Pipeline.AbortGuarantee",
+        "IP.RV32.Pipeline.AluResult",
+        "IP.RV32.Pipeline.AluSrc",
+        "IP.RV32.Pipeline.BranchComp",
+        "IP.RV32.Pipeline.DelayReg",
+        "IP.RV32.Pipeline.FlushSquash",
+        "IP.RV32.Pipeline.Forward",
+        "IP.RV32.Pipeline.Hazard",
+        "IP.RV32.Pipeline.IDEXRegInput",
+        "IP.RV32.Pipeline.IFID",
+        "IP.RV32.Pipeline.IFetchSrc",
+        "IP.RV32.Pipeline.IdexLive",
+        "IP.RV32.Pipeline.MMURedirectInv",
+        "IP.RV32.Pipeline.PCNext",
+        "IP.RV32.Pipeline.Regfile",
+        "IP.RV32.Pipeline.RegfileTrapInv",
+        "IP.RV32.Pipeline.SideEffectsTrapInv",
+        "IP.RV32.Pipeline.Stall",
+        "IP.RV32.Pipeline.StoreDuringTrap",
+        "IP.RV32.Pipeline.StoreLoadFwd",
+        "IP.RV32.Pipeline.SuppressEXWB",
+        "IP.RV32.Pipeline.Writeback",
+        "IP.RV32.Privilege.PrivMode",
+        "IP.RV32.SoC",
+        "IP.RV32.Trap",
+        "IP.RV32.Trap.Cause",
+        "IP.RV32.Trap.Delegation",
+        "IP.RV32.Trap.Entry",
+        "IP.RV32.Trap.IRQEnable",
+        "IP.RV32.Trap.TrapPC",
+        "IP.RV32.Trap.TrapTaken",
+        "IP.RV32.Types",
+        "IP.RV32.UART",
+        "IP.RV32.UART.CommitTrapInv",
+        "IP.RV32.UART.Decode",
+        "IP.RV32.UART.ReadMux",
+        "IP.RV32.Verification.BitNetTimingLTL",
+        "IP.RV32.Verification.InductionScaffold",
+        "IP.RV32.Verification.LinuxBootRegression",
+        "Sparkle",
+        "Sparkle.Backend.CSim",
+        "Sparkle.Backend.CudaIntra",
+        "Sparkle.Backend.CudaSim",
+        "Sparkle.Backend.VCD",
+        "Sparkle.Backend.Verilog",
+        "Sparkle.Compiler.DRC",
+        "Sparkle.Compiler.Elab",
+        "Sparkle.Compiler.InlineAttr",
+        "Sparkle.Core.CircuitDo",
+        "Sparkle.Core.CircuitMonad",
+        "Sparkle.Core.Domain",
+        "Sparkle.Core.JIT",
+        "Sparkle.Core.JITLoop",
+        "Sparkle.Core.MulOracle",
+        "Sparkle.Core.MulOracleProof",
+        "Sparkle.Core.OptimizedSim",
+        "Sparkle.Core.Oracle",
+        "Sparkle.Core.OracleSpec",
+        "Sparkle.Core.Signal",
+        "Sparkle.Core.SignalLeavesDerive",
+        "Sparkle.Core.Sim",
+        "Sparkle.Core.SimParallel",
+        "Sparkle.Core.SimPureLean",
+        "Sparkle.Core.SimVerilator",
+        "Sparkle.Core.StateMacro",
+        "Sparkle.Core.Vector",
+        "Sparkle.Core.Wireable",
+        "Sparkle.Data.BitPack",
+        "Sparkle.Display",
+        "Sparkle.Display.Diagram",
+        "Sparkle.Display.Interactive",
+        "Sparkle.Display.Mime",
+        "Sparkle.Display.Synthesise",
+        "Sparkle.IR.AST",
+        "Sparkle.IR.Builder",
+        "Sparkle.IR.Optimize",
+        "Sparkle.IR.RegDedup",
+        "Sparkle.IR.ReorderInvariance",
+        "Sparkle.IR.Semantics",
+        "Sparkle.IR.Specialize",
+        "Sparkle.IR.Type",
+        "Sparkle.IR.ZeroWidth",
+        "Sparkle.Utils.HexLoader",
+        "Sparkle.Verification.ArbiterProps",
+        "Sparkle.Verification.Basic",
+        "Sparkle.Verification.CDCProps",
+        "Sparkle.Verification.CoSim",
+        "Sparkle.Verification.Cost",
+        "Sparkle.Verification.CostCmd",
+        "Sparkle.Verification.CostTargets",
+        "Sparkle.Verification.CounterProps",
+        "Sparkle.Verification.Divider.BitProof",
+        "Sparkle.Verification.Divider.Bridge",
+        "Sparkle.Verification.Divider.Correct",
+        "Sparkle.Verification.Divider.Math",
+        "Sparkle.Verification.Equivalence",
+        "Sparkle.Verification.FixedPointProps",
+        "Sparkle.Verification.ISAProps",
+        "Sparkle.Verification.LoopProps",
+        "Sparkle.Verification.MulProps",
+        "Sparkle.Verification.PipelineProps",
+        "Sparkle.Verification.RV32Props",
+        "Sparkle.Verification.SignalDSLProps",
+        "Sparkle.Verification.Temporal",
+        "SparkleProof.Core",
+        "SparkleProof.Single",
+        "Tools.SVParser",
+        "Tools.SVParser.AST",
+        "Tools.SVParser.Lexer",
+        "Tools.SVParser.Lower",
+        "Tools.SVParser.Macro",
+        "Tools.SVParser.Parser",
+        "Tools.SVParser.Verify",
+        "Tools.VedIRDecEq",
+        "Tools.VedInvocationDom",
+        "Tools.VedMem",
+        "Tools.VedMemOrder",
+        "Tools.VedMemWidth",
+        "Tools.VedStrictAudit",
+        "Tools.VedU1Contract",
+        "Tools.VedU1Entry",
+        "Tools.VedU1Heavy",
+        "Tools.VedU1Iir",
+        "Tools.VedU1Lemmas",
+        "Tools.VedU1LemmasExt1",
+        "Tools.VedU1Loop",
+        "Tools.VedU1LoopXor",
+        "Tools.VedU1MerkleWhnf",
+        "Tools.VedU1MultiSeqLemmas",
+        "Tools.VedU1OrderFast",
+        "Tools.VedU1Packed",
+        "Tools.VedU1RegChain",
+        "Tools.VedU1ScriptSeq",
+        "Tools.VedU1ScriptSeqGen",
+        "Tools.VedU1SmallReg",
+        "Tools.VedU1StructSeq",
+        "Tools.VedU1StructSeqTac",
+        "Tools.VedU1StructSlice",
+        "Tools.VedU1StructWireEqs",
+        "Tools.VedU1StructWires",
+        "Tools.VedU1Table",
+        "Tools.VedU1TableGen",
+        "Tools.VedU1Uns",
+        "Tools.VedU1Wire",
+        "Tools.VedU1WireShare"
+      ],
+      "stem": "closure-batch-0"
+    }
+  ],
+  "counts": {
+    "bv_decide": 104,
+    "custom_axiom": 0,
+    "kernel": 1919,
+    "kernel_skipped": 0,
+    "native_decide": 92,
+    "sorry": 11
+  },
+  "counts_by_kind": {
+    "documented": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 31,
+      "kernel_skipped": 0,
+      "native_decide": 1,
+      "sorry": 7
+    },
+    "supplemental": {
+      "bv_decide": 104,
+      "custom_axiom": 0,
+      "kernel": 1888,
+      "kernel_skipped": 0,
+      "native_decide": 91,
+      "sorry": 4
+    }
+  },
+  "counts_by_module": {
+    "IP.BitNet": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Attention.DotProduct": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Attention.MultiHead": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Attention.QKVProjection": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Attention.Quantize": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Attention.ScoreVMul": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Attention.Softmax": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Attention.Top": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.BitLinear.BitWidth": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.BitLinear.Core": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.BitLinear.Dynamic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.BitLinear.Scale": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.BitLinear.Top": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Config": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Layers.ElemMul": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Layers.FFN": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Layers.RMSNorm": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Layers.ReLUSq": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Layers.ResidualAdd": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.MemoryMap": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Primitives.Rom": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Proof.AttentionBitWidth": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 6,
+      "sorry": 0
+    },
+    "IP.BitNet.Proof.BitWidthTheorems": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 7,
+      "sorry": 0
+    },
+    "IP.BitNet.Proof.DotProductCorrectness": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 14,
+      "sorry": 0
+    },
+    "IP.BitNet.Proof.ElemMulCorrectness": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 6,
+      "sorry": 0
+    },
+    "IP.BitNet.Proof.ReLUSqCorrectness": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 6,
+      "sorry": 0
+    },
+    "IP.BitNet.Proof.ResidualCorrectness": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 6,
+      "sorry": 0
+    },
+    "IP.BitNet.Proof.ScaleCorrectness": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 5,
+      "sorry": 0
+    },
+    "IP.BitNet.Proof.SoftmaxCorrectness": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 8,
+      "sorry": 0
+    },
+    "IP.BitNet.SignalHelpers": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.SoC.Top": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.BitNet.Spec.DotProduct": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 1,
+      "sorry": 0
+    },
+    "IP.BitNet.Spec.FixedPoint": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 4
+    },
+    "IP.BitNet.Types": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.ALU.Compute": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.AMO.Compute": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.AMO.Decode": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 14,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.AMO.LRSCAcrossTrap": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.AMO.PendingWrite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.AMO.Reservation": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 13,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.AMO.SC": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 19,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.BitNetPeripheral": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Bus": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Bus.DMEMWriteMux": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 19,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Bus.Decoder": {
+      "bv_decide": 3,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Bus.LoadWidth": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 22,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Bus.PeripheralWE": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Bus.RdataMux": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Bus.StoreData": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 11,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Bus.StoreWidth": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 23,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CLINT": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CLINT.CommitTrapInv": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CLINT.Decode": {
+      "bv_decide": 11,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CLINT.Timer": {
+      "bv_decide": 3,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.AddrDecoder": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.Commit": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 19,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.CommitTrapInv": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.File": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.Funct3": {
+      "bv_decide": 3,
+      "custom_axiom": 0,
+      "kernel": 13,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.MIP": {
+      "bv_decide": 10,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.MStatus": {
+      "bv_decide": 16,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.MStatusBits": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.MStatusNext": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 13,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.MipSoft": {
+      "bv_decide": 4,
+      "custom_axiom": 0,
+      "kernel": 11,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.NewValue": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.PMPRange": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.ReadMux": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.Sstatus": {
+      "bv_decide": 5,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.Supervisor": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.CSR.Types": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Core": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Decoder.AluControl": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Decoder.Control": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Decoder.Fields": {
+      "bv_decide": 4,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Decoder.ImmGen": {
+      "bv_decide": 6,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Decoder.Opcode": {
+      "bv_decide": 5,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Decoder.System": {
+      "bv_decide": 4,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Divider": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.JITDebug": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMIO.BitNet": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMIO.CommitTrapInv": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.DMiss": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.FSM": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 21,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.Fill": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 49,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.IfetchFault": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 22,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.NeedTranslate": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.PA": {
+      "bv_decide": 1,
+      "custom_axiom": 0,
+      "kernel": 17,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.PTE": {
+      "bv_decide": 4,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.PTWAddr": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 14,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.PTWFSM": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 29,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.PTWLatch": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.PTWReq": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.Satp": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.State": {
+      "bv_decide": 8,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.TLB": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.MMU.Top": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Mext.Div": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Mext.DivPending": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 22,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Mext.Mul": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.AbortGuarantee": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.AluResult": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 14,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.AluSrc": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.BranchComp": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.DelayReg": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.FlushSquash": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 60,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.Forward": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 14,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.Hazard": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.IDEXRegInput": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 35,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.IFID": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.IFetchSrc": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.IdexLive": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 16,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.MMURedirectInv": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.PCNext": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.Regfile": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 13,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.RegfileTrapInv": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.SideEffectsTrapInv": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 13,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.Stall": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 16,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.StoreDuringTrap": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.StoreLoadFwd": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.SuppressEXWB": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 17,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Pipeline.Writeback": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 13,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Privilege.PrivMode": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 28,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.SoC": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Trap": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Trap.Cause": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 32,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Trap.Delegation": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Trap.Entry": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Trap.IRQEnable": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 13,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Trap.TrapPC": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Trap.TrapTaken": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Types": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.UART": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.UART.CommitTrapInv": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 32,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.UART.Decode": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.UART.ReadMux": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 13,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Verification.BitNetTimingLTL": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Verification.InductionScaffold": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 14,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "IP.RV32.Verification.LinuxBootRegression": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 46,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Backend.CSim": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Backend.CudaIntra": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Backend.CudaSim": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Backend.VCD": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Backend.Verilog": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Compiler.DRC": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Compiler.Elab": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Compiler.InlineAttr": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.CircuitDo": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.CircuitMonad": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.Domain": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.JIT": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.JITLoop": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.MulOracle": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.MulOracleProof": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.OptimizedSim": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.Oracle": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.OracleSpec": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.Signal": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 13,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.SignalLeavesDerive": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.Sim": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.SimParallel": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.SimPureLean": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.SimVerilator": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.StateMacro": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.Vector": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Core.Wireable": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Data.BitPack": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Display": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Display.Diagram": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Display.Interactive": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Display.Mime": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Display.Synthesise": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.IR.AST": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.IR.Builder": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.IR.Optimize": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.IR.RegDedup": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.IR.ReorderInvariance": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 42,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.IR.Semantics": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.IR.Specialize": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.IR.Type": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.IR.ZeroWidth": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Utils.HexLoader": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.ArbiterProps": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 14,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.Basic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 17,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.CDCProps": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 14,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.CoSim": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.Cost": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.CostCmd": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.CostTargets": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.CounterProps": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 1,
+      "sorry": 1
+    },
+    "Sparkle.Verification.Divider.BitProof": {
+      "bv_decide": 8,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.Divider.Bridge": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.Divider.Correct": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 4,
+      "sorry": 0
+    },
+    "Sparkle.Verification.Divider.Math": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.Equivalence": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.FixedPointProps": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.ISAProps": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 6
+    },
+    "Sparkle.Verification.LoopProps": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 29,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.MulProps": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 22,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Sparkle.Verification.PipelineProps": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 17,
+      "kernel_skipped": 0,
+      "native_decide": 9,
+      "sorry": 0
+    },
+    "Sparkle.Verification.RV32Props": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 25,
+      "kernel_skipped": 0,
+      "native_decide": 11,
+      "sorry": 0
+    },
+    "Sparkle.Verification.SignalDSLProps": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 28,
+      "kernel_skipped": 0,
+      "native_decide": 8,
+      "sorry": 0
+    },
+    "Sparkle.Verification.Temporal": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "SparkleProof.Core": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "SparkleProof.Single": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.SVParser": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.SVParser.AST": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.SVParser.Lexer": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.SVParser.Lower": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.SVParser.Macro": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.SVParser.Parser": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.SVParser.Verify": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedIRDecEq": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedInvocationDom": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedMem": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 43,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedMemOrder": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 26,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedMemWidth": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedStrictAudit": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1Contract": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1Entry": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1Heavy": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1Iir": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1Lemmas": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 83,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1LemmasExt1": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1Loop": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1LoopXor": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1MerkleWhnf": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1MultiSeqLemmas": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 25,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1OrderFast": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1Packed": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 19,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1RegChain": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1ScriptSeq": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 14,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1ScriptSeqGen": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1SmallReg": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1StructSeq": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1StructSeqTac": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1StructSlice": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 17,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1StructWireEqs": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1StructWires": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1Table": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 17,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1TableGen": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 32,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1Uns": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1Wire": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 13,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Tools.VedU1WireShare": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "crosschecks": {
+    "count": 128,
+    "mismatches": 0
+  },
+  "custom_axioms": {},
+  "documented_modules": [
+    "Sparkle.Verification.CDCProps",
+    "Sparkle.Verification.CounterProps",
+    "Sparkle.Verification.ISAProps",
+    "SparkleProof.Core",
+    "SparkleProof.Single"
+  ],
+  "exit_code": 1,
+  "generated_excluded": 1070,
+  "import_conflict_splits": [],
+  "kernel_skipped": [],
+  "missing_sources": [],
+  "modules": [
+    "IP.BitNet",
+    "IP.BitNet.Attention.DotProduct",
+    "IP.BitNet.Attention.MultiHead",
+    "IP.BitNet.Attention.QKVProjection",
+    "IP.BitNet.Attention.Quantize",
+    "IP.BitNet.Attention.ScoreVMul",
+    "IP.BitNet.Attention.Softmax",
+    "IP.BitNet.Attention.Top",
+    "IP.BitNet.BitLinear.BitWidth",
+    "IP.BitNet.BitLinear.Core",
+    "IP.BitNet.BitLinear.Dynamic",
+    "IP.BitNet.BitLinear.Scale",
+    "IP.BitNet.BitLinear.Top",
+    "IP.BitNet.Config",
+    "IP.BitNet.Layers.ElemMul",
+    "IP.BitNet.Layers.FFN",
+    "IP.BitNet.Layers.RMSNorm",
+    "IP.BitNet.Layers.ReLUSq",
+    "IP.BitNet.Layers.ResidualAdd",
+    "IP.BitNet.MemoryMap",
+    "IP.BitNet.Primitives.Rom",
+    "IP.BitNet.Proof.AttentionBitWidth",
+    "IP.BitNet.Proof.BitWidthTheorems",
+    "IP.BitNet.Proof.DotProductCorrectness",
+    "IP.BitNet.Proof.ElemMulCorrectness",
+    "IP.BitNet.Proof.ReLUSqCorrectness",
+    "IP.BitNet.Proof.ResidualCorrectness",
+    "IP.BitNet.Proof.ScaleCorrectness",
+    "IP.BitNet.Proof.SoftmaxCorrectness",
+    "IP.BitNet.SignalHelpers",
+    "IP.BitNet.SoC.Top",
+    "IP.BitNet.Spec.DotProduct",
+    "IP.BitNet.Spec.FixedPoint",
+    "IP.BitNet.Types",
+    "IP.RV32",
+    "IP.RV32.ALU.Compute",
+    "IP.RV32.AMO.Compute",
+    "IP.RV32.AMO.Decode",
+    "IP.RV32.AMO.LRSCAcrossTrap",
+    "IP.RV32.AMO.PendingWrite",
+    "IP.RV32.AMO.Reservation",
+    "IP.RV32.AMO.SC",
+    "IP.RV32.BitNetPeripheral",
+    "IP.RV32.Bus",
+    "IP.RV32.Bus.DMEMWriteMux",
+    "IP.RV32.Bus.Decoder",
+    "IP.RV32.Bus.LoadWidth",
+    "IP.RV32.Bus.PeripheralWE",
+    "IP.RV32.Bus.RdataMux",
+    "IP.RV32.Bus.StoreData",
+    "IP.RV32.Bus.StoreWidth",
+    "IP.RV32.CLINT",
+    "IP.RV32.CLINT.CommitTrapInv",
+    "IP.RV32.CLINT.Decode",
+    "IP.RV32.CLINT.Timer",
+    "IP.RV32.CSR.AddrDecoder",
+    "IP.RV32.CSR.Commit",
+    "IP.RV32.CSR.CommitTrapInv",
+    "IP.RV32.CSR.File",
+    "IP.RV32.CSR.Funct3",
+    "IP.RV32.CSR.MIP",
+    "IP.RV32.CSR.MStatus",
+    "IP.RV32.CSR.MStatusBits",
+    "IP.RV32.CSR.MStatusNext",
+    "IP.RV32.CSR.MipSoft",
+    "IP.RV32.CSR.NewValue",
+    "IP.RV32.CSR.PMPRange",
+    "IP.RV32.CSR.ReadMux",
+    "IP.RV32.CSR.Sstatus",
+    "IP.RV32.CSR.Supervisor",
+    "IP.RV32.CSR.Types",
+    "IP.RV32.Core",
+    "IP.RV32.Decoder.AluControl",
+    "IP.RV32.Decoder.Control",
+    "IP.RV32.Decoder.Fields",
+    "IP.RV32.Decoder.ImmGen",
+    "IP.RV32.Decoder.Opcode",
+    "IP.RV32.Decoder.System",
+    "IP.RV32.Divider",
+    "IP.RV32.JITDebug",
+    "IP.RV32.MMIO.BitNet",
+    "IP.RV32.MMIO.CommitTrapInv",
+    "IP.RV32.MMU.DMiss",
+    "IP.RV32.MMU.FSM",
+    "IP.RV32.MMU.Fill",
+    "IP.RV32.MMU.IfetchFault",
+    "IP.RV32.MMU.NeedTranslate",
+    "IP.RV32.MMU.PA",
+    "IP.RV32.MMU.PTE",
+    "IP.RV32.MMU.PTWAddr",
+    "IP.RV32.MMU.PTWFSM",
+    "IP.RV32.MMU.PTWLatch",
+    "IP.RV32.MMU.PTWReq",
+    "IP.RV32.MMU.Satp",
+    "IP.RV32.MMU.State",
+    "IP.RV32.MMU.TLB",
+    "IP.RV32.MMU.Top",
+    "IP.RV32.Mext.Div",
+    "IP.RV32.Mext.DivPending",
+    "IP.RV32.Mext.Mul",
+    "IP.RV32.Pipeline",
+    "IP.RV32.Pipeline.AbortGuarantee",
+    "IP.RV32.Pipeline.AluResult",
+    "IP.RV32.Pipeline.AluSrc",
+    "IP.RV32.Pipeline.BranchComp",
+    "IP.RV32.Pipeline.DelayReg",
+    "IP.RV32.Pipeline.FlushSquash",
+    "IP.RV32.Pipeline.Forward",
+    "IP.RV32.Pipeline.Hazard",
+    "IP.RV32.Pipeline.IDEXRegInput",
+    "IP.RV32.Pipeline.IFID",
+    "IP.RV32.Pipeline.IFetchSrc",
+    "IP.RV32.Pipeline.IdexLive",
+    "IP.RV32.Pipeline.MMURedirectInv",
+    "IP.RV32.Pipeline.PCNext",
+    "IP.RV32.Pipeline.Regfile",
+    "IP.RV32.Pipeline.RegfileTrapInv",
+    "IP.RV32.Pipeline.SideEffectsTrapInv",
+    "IP.RV32.Pipeline.Stall",
+    "IP.RV32.Pipeline.StoreDuringTrap",
+    "IP.RV32.Pipeline.StoreLoadFwd",
+    "IP.RV32.Pipeline.SuppressEXWB",
+    "IP.RV32.Pipeline.Writeback",
+    "IP.RV32.Privilege.PrivMode",
+    "IP.RV32.SoC",
+    "IP.RV32.Trap",
+    "IP.RV32.Trap.Cause",
+    "IP.RV32.Trap.Delegation",
+    "IP.RV32.Trap.Entry",
+    "IP.RV32.Trap.IRQEnable",
+    "IP.RV32.Trap.TrapPC",
+    "IP.RV32.Trap.TrapTaken",
+    "IP.RV32.Types",
+    "IP.RV32.UART",
+    "IP.RV32.UART.CommitTrapInv",
+    "IP.RV32.UART.Decode",
+    "IP.RV32.UART.ReadMux",
+    "IP.RV32.Verification.BitNetTimingLTL",
+    "IP.RV32.Verification.InductionScaffold",
+    "IP.RV32.Verification.LinuxBootRegression",
+    "Sparkle",
+    "Sparkle.Backend.CSim",
+    "Sparkle.Backend.CudaIntra",
+    "Sparkle.Backend.CudaSim",
+    "Sparkle.Backend.VCD",
+    "Sparkle.Backend.Verilog",
+    "Sparkle.Compiler.DRC",
+    "Sparkle.Compiler.Elab",
+    "Sparkle.Compiler.InlineAttr",
+    "Sparkle.Core.CircuitDo",
+    "Sparkle.Core.CircuitMonad",
+    "Sparkle.Core.Domain",
+    "Sparkle.Core.JIT",
+    "Sparkle.Core.JITLoop",
+    "Sparkle.Core.MulOracle",
+    "Sparkle.Core.MulOracleProof",
+    "Sparkle.Core.OptimizedSim",
+    "Sparkle.Core.Oracle",
+    "Sparkle.Core.OracleSpec",
+    "Sparkle.Core.Signal",
+    "Sparkle.Core.SignalLeavesDerive",
+    "Sparkle.Core.Sim",
+    "Sparkle.Core.SimParallel",
+    "Sparkle.Core.SimPureLean",
+    "Sparkle.Core.SimVerilator",
+    "Sparkle.Core.StateMacro",
+    "Sparkle.Core.Vector",
+    "Sparkle.Core.Wireable",
+    "Sparkle.Data.BitPack",
+    "Sparkle.Display",
+    "Sparkle.Display.Diagram",
+    "Sparkle.Display.Interactive",
+    "Sparkle.Display.Mime",
+    "Sparkle.Display.Synthesise",
+    "Sparkle.IR.AST",
+    "Sparkle.IR.Builder",
+    "Sparkle.IR.Optimize",
+    "Sparkle.IR.RegDedup",
+    "Sparkle.IR.ReorderInvariance",
+    "Sparkle.IR.Semantics",
+    "Sparkle.IR.Specialize",
+    "Sparkle.IR.Type",
+    "Sparkle.IR.ZeroWidth",
+    "Sparkle.Utils.HexLoader",
+    "Sparkle.Verification.ArbiterProps",
+    "Sparkle.Verification.Basic",
+    "Sparkle.Verification.CDCProps",
+    "Sparkle.Verification.CoSim",
+    "Sparkle.Verification.Cost",
+    "Sparkle.Verification.CostCmd",
+    "Sparkle.Verification.CostTargets",
+    "Sparkle.Verification.CounterProps",
+    "Sparkle.Verification.Divider.BitProof",
+    "Sparkle.Verification.Divider.Bridge",
+    "Sparkle.Verification.Divider.Correct",
+    "Sparkle.Verification.Divider.Math",
+    "Sparkle.Verification.Equivalence",
+    "Sparkle.Verification.FixedPointProps",
+    "Sparkle.Verification.ISAProps",
+    "Sparkle.Verification.LoopProps",
+    "Sparkle.Verification.MulProps",
+    "Sparkle.Verification.PipelineProps",
+    "Sparkle.Verification.RV32Props",
+    "Sparkle.Verification.SignalDSLProps",
+    "Sparkle.Verification.Temporal",
+    "SparkleProof.Core",
+    "SparkleProof.Single",
+    "Tools.SVParser",
+    "Tools.SVParser.AST",
+    "Tools.SVParser.Lexer",
+    "Tools.SVParser.Lower",
+    "Tools.SVParser.Macro",
+    "Tools.SVParser.Parser",
+    "Tools.SVParser.Verify",
+    "Tools.VedIRDecEq",
+    "Tools.VedInvocationDom",
+    "Tools.VedMem",
+    "Tools.VedMemOrder",
+    "Tools.VedMemWidth",
+    "Tools.VedStrictAudit",
+    "Tools.VedU1Contract",
+    "Tools.VedU1Entry",
+    "Tools.VedU1Heavy",
+    "Tools.VedU1Iir",
+    "Tools.VedU1Lemmas",
+    "Tools.VedU1LemmasExt1",
+    "Tools.VedU1Loop",
+    "Tools.VedU1LoopXor",
+    "Tools.VedU1MerkleWhnf",
+    "Tools.VedU1MultiSeqLemmas",
+    "Tools.VedU1OrderFast",
+    "Tools.VedU1Packed",
+    "Tools.VedU1RegChain",
+    "Tools.VedU1ScriptSeq",
+    "Tools.VedU1ScriptSeqGen",
+    "Tools.VedU1SmallReg",
+    "Tools.VedU1StructSeq",
+    "Tools.VedU1StructSeqTac",
+    "Tools.VedU1StructSlice",
+    "Tools.VedU1StructWireEqs",
+    "Tools.VedU1StructWires",
+    "Tools.VedU1Table",
+    "Tools.VedU1TableGen",
+    "Tools.VedU1Uns",
+    "Tools.VedU1Wire",
+    "Tools.VedU1WireShare"
+  ],
+  "native_impl_findings": [
+    {
+      "axiom": "Sparkle.Verification.Divider.Correct.div_intmin_div_neg1._native.native_decide.ax_1_1",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.Divider.Correct",
+          "theorem": "Sparkle.Verification.Divider.Correct.div_intmin_div_neg1"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.Divider.Correct.divu_by_zero._native.native_decide.ax_1_1",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.Divider.Correct",
+          "theorem": "Sparkle.Verification.Divider.Correct.divu_by_zero"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.Divider.Correct.rem_intmin_rem_neg1._native.native_decide.ax_1_1",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.Divider.Correct",
+          "theorem": "Sparkle.Verification.Divider.Correct.rem_intmin_rem_neg1"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.Divider.Correct.remu_by_zero._native.native_decide.ax_1_1",
+      "constants": [],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.Divider.Correct",
+          "theorem": "Sparkle.Verification.Divider.Correct.remu_by_zero"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.PipelineProps.branch_no_regwrite._native.native_decide.ax_1_1",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.PipelineProps",
+          "theorem": "Sparkle.Verification.PipelineProps.branch_no_regwrite"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.PipelineProps.load_alu_is_add._native.native_decide.ax_1_1",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx",
+        "Sparkle.IP.RV32.ALUOp.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.PipelineProps",
+          "theorem": "Sparkle.Verification.PipelineProps.load_alu_is_add"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.PipelineProps.store_no_regwrite._native.native_decide.ax_1_1",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.PipelineProps",
+          "theorem": "Sparkle.Verification.PipelineProps.store_no_regwrite"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.alu_no_mem._native.native_decide.ax_1_1",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.alu_no_mem"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.alu_no_mem._native.native_decide.ax_1_2",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.alu_no_mem"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_1",
+      "constants": [
+        "Sparkle.IP.RV32.ALUOp.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.aluop_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_10",
+      "constants": [
+        "Sparkle.IP.RV32.ALUOp.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.aluop_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_11",
+      "constants": [
+        "Sparkle.IP.RV32.ALUOp.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.aluop_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_2",
+      "constants": [
+        "Sparkle.IP.RV32.ALUOp.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.aluop_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_3",
+      "constants": [
+        "Sparkle.IP.RV32.ALUOp.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.aluop_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_4",
+      "constants": [
+        "Sparkle.IP.RV32.ALUOp.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.aluop_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_5",
+      "constants": [
+        "Sparkle.IP.RV32.ALUOp.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.aluop_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_6",
+      "constants": [
+        "Sparkle.IP.RV32.ALUOp.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.aluop_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_7",
+      "constants": [
+        "Sparkle.IP.RV32.ALUOp.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.aluop_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_8",
+      "constants": [
+        "Sparkle.IP.RV32.ALUOp.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.aluop_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.aluop_roundtrip._native.native_decide.ax_1_9",
+      "constants": [
+        "Sparkle.IP.RV32.ALUOp.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.aluop_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.branch_sets_branch._native.native_decide.ax_1_1",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.branch_sets_branch"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.jal_sets_jump._native.native_decide.ax_1_1",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.jal_sets_jump"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.load_enables_memread._native.native_decide.ax_1_1",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.load_enables_memread"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.load_no_memwrite._native.native_decide.ax_1_1",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.load_no_memwrite"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.lui_uses_pass._native.native_decide.ax_1_1",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx",
+        "Sparkle.IP.RV32.ALUOp.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.lui_uses_pass"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_1",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.opcode_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_10",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.opcode_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_11",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.opcode_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_2",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.opcode_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_3",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.opcode_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_4",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.opcode_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_5",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.opcode_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_6",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.opcode_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_7",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.opcode_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_8",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.opcode_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.opcode_roundtrip._native.native_decide.ax_1_9",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.opcode_roundtrip"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.store_enables_memwrite._native.native_decide.ax_1_1",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.store_enables_memwrite"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "axiom": "Sparkle.Verification.RV32Props.store_no_regwrite._native.native_decide.ax_1_1",
+      "constants": [
+        "Sparkle.IP.RV32.Opcode.ctorIdx"
+      ],
+      "dependents": [
+        {
+          "module": "Sparkle.Verification.RV32Props",
+          "theorem": "Sparkle.Verification.RV32Props.store_no_regwrite"
+        }
+      ],
+      "status": "resolved"
+    }
+  ],
+  "project": "$ROOT/artifacts/sparkle",
+  "runtime_seconds": 159.901,
+  "sorry_theorems": [
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "supplemental",
+      "module": "IP.BitNet.Spec.FixedPoint",
+      "theorem": "Sparkle.IP.BitNet.Spec.asr_eq_div"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "supplemental",
+      "module": "IP.BitNet.Spec.FixedPoint",
+      "theorem": "Sparkle.IP.BitNet.Spec.mul_width_bound"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "supplemental",
+      "module": "IP.BitNet.Spec.FixedPoint",
+      "theorem": "Sparkle.IP.BitNet.Spec.sext_add_no_overflow"
+    },
+    {
+      "axioms": [
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "supplemental",
+      "module": "IP.BitNet.Spec.FixedPoint",
+      "theorem": "Sparkle.IP.BitNet.Spec.signExtend_preserves_toInt"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Sparkle.Verification.CounterProps",
+      "theorem": "counter8_en.Verify.auto_assert_0"
+    },
+    {
+      "axioms": [
+        "MARK.impl.Sparkle.Verification.ISAProps.Instruction.ctorIdx",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Sparkle.Verification.ISAProps",
+      "theorem": "Sparkle.Verification.ISAProps.branch_opcode"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Sparkle.Verification.ISAProps",
+      "theorem": "Sparkle.Verification.ISAProps.decode_valid"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Sparkle.Verification.ISAProps",
+      "theorem": "Sparkle.Verification.ISAProps.encode_decode_id"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Sparkle.Verification.ISAProps",
+      "theorem": "Sparkle.Verification.ISAProps.encode_preserves_dest"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Sparkle.Verification.ISAProps",
+      "theorem": "Sparkle.Verification.ISAProps.ldi_format"
+    },
+    {
+      "axioms": [
+        "sorryAx"
+      ],
+      "class": "sorry",
+      "custom": [],
+      "kind": "documented",
+      "module": "Sparkle.Verification.ISAProps",
+      "theorem": "Sparkle.Verification.ISAProps.opcode_decode_total"
+    }
+  ],
+  "source_scan": {
+    "counts": {
+      "admit": 0,
+      "axiom_decl": 6,
+      "bv_decide": 265,
+      "debug_skipKernelTC": 0,
+      "decide_native": 0,
+      "extern_attr": 24,
+      "implemented_by": 21,
+      "maxHeartbeats_0": 10,
+      "native_decide": 495,
+      "ofReduceBool": 5,
+      "sorry": 24,
+      "unsafe_decl": 23
+    },
+    "files": [
+      {
+        "counts": {
+          "native_decide": 38,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Examples/FPU/Proofs.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 64,
+          "sorry": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/Examples/FPU/Spec.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Examples/Sparkle16/ISA.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/AttentionBitWidth.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 7
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/BitWidthTheorems.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 14
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/DotProductCorrectness.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/ElemMulCorrectness.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/ReLUSqCorrectness.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/ResidualCorrectness.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/ScaleCorrectness.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Proof/SoftmaxCorrectness.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Spec/DotProduct.lean"
+      },
+      {
+        "counts": {
+          "sorry": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/BitNet/Spec/FixedPoint.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 18
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/ALU/Compute.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 14
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/AMO/Compute.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/AMO/Decode.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/AMO/SC.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Bus/Decoder.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Bus/LoadWidth.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 11
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CLINT/Decode.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CLINT/Timer.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/AddrDecoder.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 11
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/Funct3.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 10
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/MIP.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 18
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/MStatus.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/MStatusBits.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 7
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/MipSoft.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/NewValue.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/PMPRange.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 13
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/CSR/Sstatus.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 18
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/AluControl.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/Control.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/Fields.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/ImmGen.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/Opcode.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Decoder/System.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/MMIO/BitNet.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/MMU/PA.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/MMU/PTE.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 7
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/MMU/PTWAddr.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/MMU/State.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/AluResult.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/BranchComp.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/Hazard.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/PCNext.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/Regfile.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Pipeline/StoreLoadFwd.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Trap/Delegation.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/Trap/Entry.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/UART/Decode.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/RV32/UART/ReadMux.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/Video/H264/CAVLCProps.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/Video/H264/DCTProps.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/Video/H264/IntraPredProps.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/Video/H264/NALProps.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/IP/Video/H264/QuantProps.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1,
+          "unsafe_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Compiler/Elab.lean"
+      },
+      {
+        "counts": {
+          "extern_attr": 22
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Core/JIT.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1,
+          "unsafe_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Core/JITLoop.lean"
+      },
+      {
+        "counts": {
+          "extern_attr": 2,
+          "implemented_by": 10,
+          "unsafe_decl": 12
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Core/Signal.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1,
+          "native_decide": 19
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/CSRProps.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 2,
+          "unsafe_decl": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/CostCmd.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/CounterProps.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/Equivalence.lean"
+      },
+      {
+        "counts": {
+          "sorry": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/ISAProps.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 9
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/PipelineProps.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 11,
+          "native_decide": 11
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/RV32Props.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 8
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/SignalDSLProps.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/Divider/BitProof.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/Sparkle/Verification/Divider/Correct.lean"
+      },
+      {
+        "counts": {
+          "sorry": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/TestTemporal.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 4
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/AttentionEquivalence.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 13
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/BitLinearEquivalence.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 9
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/EndToEndAttention.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 5
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/HesperDSLEquivalence.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/HesperEndToEnd.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/HesperSoftmaxWeightedV.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 14
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/Layer2GoldenVectors.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/MatmulSpec.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 7
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/SoftmaxWeightedV.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/Vendored/BitLinearSpecInt.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/Vendored/CircuitInterp.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 66
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Hesper/Vendored/WGSLInterp.lean"
+      },
+      {
+        "counts": {
+          "axiom_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/ProofCorpus/Cases/TamperAxiom.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 23
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/RV32/IsaTests.lean"
+      },
+      {
+        "counts": {
+          "maxHeartbeats_0": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/PilotB0Fixture.lean"
+      },
+      {
+        "counts": {
+          "axiom_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/SparkleProofFacadeCheck.lean"
+      },
+      {
+        "counts": {
+          "axiom_decl": 2,
+          "native_decide": 6,
+          "ofReduceBool": 3,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/StrictAuditCheck.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/U1DeepCheck.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/U1EntryCheck.lean"
+      },
+      {
+        "counts": {
+          "maxHeartbeats_0": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/VedBudgetCheck.lean"
+      },
+      {
+        "counts": {
+          "maxHeartbeats_0": 6
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/VedMemCloseCheck.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1,
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Ved/VedSupplementCheck.lean"
+      },
+      {
+        "counts": {
+          "axiom_decl": 2,
+          "native_decide": 1,
+          "ofReduceBool": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tests/Verification/ValueParamInitRepro.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 6,
+          "native_decide": 36,
+          "ofReduceBool": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/DeepElab.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 3,
+          "unsafe_decl": 3
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VedMemLoop.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1,
+          "unsafe_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VedU1Entry.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1,
+          "unsafe_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VedU1HierEntry.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1,
+          "unsafe_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VedU1Loop.lean"
+      },
+      {
+        "counts": {
+          "sorry": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VedU1StructSeq.lean"
+      },
+      {
+        "counts": {
+          "implemented_by": 1,
+          "unsafe_decl": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VedWriteChecked.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 3,
+          "native_decide": 49
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/VerifyElab.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/SVParser/DslEmit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/Tools/SVParser/VerifyEmit.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/sparkle/docs/tutorial/Notebooks/Solutions/Ch06.lean"
+      },
+      {
+        "counts": {
+          "bv_decide": 2
+        },
+        "file": "$ROOT/artifacts/sparkle/tutorial-extended/TutorialExtended/Step5_LTL_Basics.lean"
+      }
+    ],
+    "lean_files": 1377
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "LNSym",
+  "scope": "artifacts/LNSym",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "Specs",
+        "Correctness",
+        "Proofs"
+      ],
+      "exit": 0,
+      "wall_time_s": 12.144
+    }
+  ],
+  "wall_time_s": 12.148,
+  "complete": true,
+  "log_path": "audit/stage2/LNSym.log"
+}

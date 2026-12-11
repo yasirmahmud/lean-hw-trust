@@ -1,0 +1,1 @@
+{"name": "LNSym", "exit": 0, "secs": 78.2, "modules": 150, "batches": [{"batch": 0, "exit": 0, "modules": 150, "tail": ["AUDITED 4042 theorems; crosschecked 162 vs collectAxioms; mismatches 0"]}], "moved_for_import_conflict": [], "skipped_no_olean": []}

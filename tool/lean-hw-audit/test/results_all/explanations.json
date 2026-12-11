@@ -1,0 +1,49 @@
+{
+  "HDLean": {
+    "documented": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+    "theorem_level": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. 14 of 117 modules supplemental, as in the original plan_modules."
+  },
+  "ruby-lean": {
+    "documented": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+    "theorem_level": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set."
+  },
+  "wavelet": {
+    "documented": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+    "supplemental": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+    "theorem_level": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. 54 queried Thm modules documented, 18 supplemental."
+  },
+  "sail-riscv-lean": {
+    "documented": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+    "theorem_level": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. 2378 of 2379 theorems are compiler-generated and excluded by the original regex, in both."
+  },
+  "sparkle-ip": {
+    "supplemental": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. lean-hw-audit cannot be given an empty --documented set (nargs=+), so it labelled all 3 modules documented; the comparison maps the tool's documented counts/rows to supplemental (the original plan has no documented module: target IP.RV32 query failed).",
+    "theorem_level": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. (after the documented->supplemental label mapping explained above)."
+  },
+  "sparkle": {
+    "documented": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+    "supplemental": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+    "theorem_level": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. Modules ALUProps, CSRProps, Divider.States33 have no olean and are omitted, as in the original (skipped_no_olean). Native check: 38 auxiliary-axiom records, 17 dependent theorems = original native_via_project_impl 17; evaluated-code closures reach only RV32 Opcode/ALUOp ctorIdx (4 records reach no project override), a refinement of the original type+value closure that also listed Signal.loop/fst/snd/bundle2."
+  },
+  "lean-mlir": {
+    "documented": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+    "supplemental": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+    "theorem_level": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. Needed --extra-path Blase/.lake/build/lib/lean TacBench/.lake/build/lib/lean: 10 selected modules live in in-repo Lake path packages, which trust_audit.olean_exists accepted (any non-package **/.lake/build/lib/lean) but lean-hw-audit only accepts via --extra-path. 5 modules without oleans omitted as in the original. Native check: 2 unresolved Lean.ofReduceBool records (no named aux axiom): ToyRegion.P2.rewriteDidSomething (documented native_decide, via Com.rec' = original native_via_project_impl 1) and TestsSingleWidth.check_axioms_presburger (supplemental custom_axiom, not counted by the original column, which only counts native/bv classes)."
+  },
+  "LeanHardware": {
+    "documented": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+    "supplemental": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+    "theorem_level": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. 66 case_cpu modules (compiled outside Lake) via --extra-path case_cpu/memory/lean case_cpu/bridge case_cpu/lean; one import-conflict split (MemDecodeFields vs AcceptCircuit) reproduces the original 2 batches; CaseCPU.Op.eq_iff_enumToBitVec_eq is counted once per module (AcceptCircuit, MemDecodeFields) in both."
+  },
+  "graphiti": {
+    "documented": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+    "theorem_level": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. Tool split imports into 4 batches (original 3: the tool inserts each moved set as its own next batch instead of appending to one later batch); theorem rows and the 3 gcompf_* names counted in both ComposedLiveness and ComposedLivenessDecreasing are identical."
+  },
+  "systolic-abft-checker": {
+    "documented": "Not exact: original row = 7 kernel theorems hand-added in trust_summary.py (the 7 names check.sh passes to #print axioms, axioms given as the 3 standard axioms); no Lake project or olean existed. The tool ran on an olean compiled with the pinned v4.35.0 lean -o into results_all/systolic-abft-checker-olean (artifact untouched) and audits all 19 non-generated theorems of AbftChecker.lean: the same 7 are kernel with exactly {propext, Classical.choice, Quot.sound} (also matching check.sh lean.log), plus 12 helper lemmas (all kernel) the original never counted. Restricted to the 7 headline theorems: exact agreement. 8 generated lemmas excluded (original: none, rows were manual).",
+    "theorem_level": "12 rows only_in_tool (helper lemmas add_mod_mod, col_identity, fin4_cases, hwSum4_mod, ne_of_delta, outCol_correct, outCol_one_delta, outRow_correct, outRow_one_delta, refCol_eq, refRow_eq, row_identity); 0 differences on the 7 original rows."
+  },
+  "sparkle-sidecar": {
+    "run": "Skipped: its oleans are stale; the main sparkle repo rebuild overwrote the shared build dir (as instructed; not run)."
+  }
+}

@@ -1,0 +1,3 @@
+warning: manifest out of date: git revision of dependency 'Cli' changed; use `lake update Cli` to update it
+no such file or directory (error code: 2)
+  file: audit/trust/_native_impl_lean-mlir.lean

@@ -1,0 +1,352 @@
+{
+  "queries": [
+    {
+      "target": "SSA",
+      "exit": 0,
+      "modules": [
+        "SSA.Projects.InstCombine.LLVM.SimpSet",
+        "SSA.Projects.InstCombine.ComWrappers",
+        "SSA.Projects.InstCombine.ForStd",
+        "SSA.Projects.InstCombine.ForLean",
+        "SSA.Projects.InstCombine.Tactic.ReduceModTwoPow",
+        "SSA.Projects.InstCombine.Tactic.SimpLLVM",
+        "SSA.Projects.InstCombine.TacticAuto",
+        "SSA.Projects.InstCombine.LLVM.Lemmas",
+        "SSA.Projects.InstCombine.Refinement",
+        "SSA.Projects.InstCombine.Tactic",
+        "SSA.Projects.InstCombine.Test",
+        "SSA.Projects.InstCombine.PaperExamples",
+        "SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan",
+        "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+        "SSA.Projects.InstCombine.Alive",
+        "SSA.Projects.FullyHomomorphicEncryption.Basic",
+        "SSA.Projects.FullyHomomorphicEncryption.Statements",
+        "SSA.Projects.FullyHomomorphicEncryption.Syntax",
+        "SSA.Projects.FullyHomomorphicEncryption.PrettySyntax",
+        "SSA.Projects.FullyHomomorphicEncryption.PaperExamples",
+        "SSA.Projects.FullyHomomorphicEncryption",
+        "SSA.Projects.Tensor1D.Tensor1D",
+        "SSA.Projects.Tensor2D.Tensor2D",
+        "SSA.Projects.Holor.Holor",
+        "SSA.Projects.PaperExamples.PaperExamples",
+        "SSA.Projects.Scf.ScfFunctor",
+        "SSA.Projects.LeanMlirCommon.UnTyped.Basic",
+        "SSA.Projects.LeanMlirCommon.SimplyTyped.Context",
+        "SSA.Projects.LeanMlirCommon.SimplyTyped.WellTyped",
+        "SSA.Projects.LeanMlirCommon.SimplyTyped.Basic",
+        "SSA.Projects.LeanMlirCommon.UnTyped.Substitution",
+        "SSA.Projects.LeanMlirCommon.SimplyTyped.Substitution",
+        "SSA.Projects.LeanMlirCommon.LeanMlirCommon",
+        "SSA.Projects.SLLVM.Tactic.SimpSet",
+        "SSA.Projects.SLLVM.Dialect.Semantics.HasUB",
+        "SSA.Projects.SLLVM.Dialect.Semantics.Memory",
+        "SSA.Projects.SLLVM.Dialect.Semantics.EffectM",
+        "SSA.Projects.SLLVM.Dialect.Semantics.ArithSemantics",
+        "SSA.Projects.SLLVM.Dialect.Semantics.MemorySemantics",
+        "SSA.Projects.SLLVM.Dialect.Semantics",
+        "SSA.Projects.SLLVM.Dialect.Basic",
+        "SSA.Projects.SLLVM.Dialect.Refinement",
+        "SSA.Projects.SLLVM.Dialect.Syntax.Parser",
+        "SSA.Projects.SLLVM.Dialect.Syntax",
+        "SSA.Projects.SLLVM.Dialect",
+        "SSA.Projects.SLLVM.Tactic",
+        "SSA.Projects.SLLVM.SLLVM",
+        "SSA"
+      ]
+    },
+    {
+      "target": "CIRCT",
+      "exit": 0,
+      "modules": [
+        "SSA.Projects.CIRCT.CIRCT"
+      ]
+    }
+  ],
+  "modules": {
+    "Blase.Fast.BitStream": {
+      "path": "$ROOT/artifacts/lean-mlir/Blase/Blase/Fast/BitStream.lean",
+      "bv_decide": true
+    },
+    "Blase.Fast.Circuit": {
+      "path": "$ROOT/artifacts/lean-mlir/Blase/Blase/Fast/Circuit.lean",
+      "bv_decide": true
+    },
+    "Blase.Fast.FiniteStateMachine": {
+      "path": "$ROOT/artifacts/lean-mlir/Blase/Blase/Fast/FiniteStateMachine.lean",
+      "bv_decide": true
+    },
+    "Blase.Fast.dataset2": {
+      "path": "$ROOT/artifacts/lean-mlir/Blase/Blase/Fast/dataset2.lean",
+      "bv_decide": true
+    },
+    "Blase.SingleWidth.Tactic": {
+      "path": "$ROOT/artifacts/lean-mlir/Blase/Blase/SingleWidth/Tactic.lean",
+      "bv_decide": true
+    },
+    "Blase.SingleWidth.Tests": {
+      "path": "$ROOT/artifacts/lean-mlir/Blase/Blase/SingleWidth/Tests.lean",
+      "bv_decide": true
+    },
+    "Blase.WidthGeneralize.Tactic": {
+      "path": "$ROOT/artifacts/lean-mlir/Blase/Blase/WidthGeneralize/Tactic.lean",
+      "bv_decide": true
+    },
+    "BlaseTest.QualitativeExamples": {
+      "path": "$ROOT/artifacts/lean-mlir/Blase/BlaseTest/QualitativeExamples.lean",
+      "bv_decide": true
+    },
+    "BlaseTest.Rover": {
+      "path": "$ROOT/artifacts/lean-mlir/Blase/BlaseTest/Rover.lean",
+      "bv_decide": true
+    },
+    "BlasewuzlaMain": {
+      "path": "$ROOT/artifacts/lean-mlir/Blase/BlasewuzlaMain.lean",
+      "bv_decide": true
+    },
+    "SSA": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.CIRCT.CIRCT": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/CIRCT/CIRCT.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.CIRCT.HandshakeToDC.Add": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/CIRCT/HandshakeToDC/Add.lean",
+      "bv_decide": true
+    },
+    "SSA.Projects.CIRCT.Stream.Test": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/CIRCT/Stream/Test.lean",
+      "bv_decide": true
+    },
+    "SSA.Projects.FullyHomomorphicEncryption": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/FullyHomomorphicEncryption.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.FullyHomomorphicEncryption.Basic": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/FullyHomomorphicEncryption/Basic.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.FullyHomomorphicEncryption.PaperExamples": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/FullyHomomorphicEncryption/PaperExamples.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.FullyHomomorphicEncryption.PrettySyntax": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/FullyHomomorphicEncryption/PrettySyntax.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.FullyHomomorphicEncryption.Statements": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/FullyHomomorphicEncryption/Statements.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.FullyHomomorphicEncryption.Syntax": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/FullyHomomorphicEncryption/Syntax.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.Holor.Holor": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/Holor/Holor.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.Alive": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/Alive.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.ComWrappers": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/ComWrappers.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.ForLean": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/ForLean.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.ForStd": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/ForStd.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/HackersDelight/ch2_1DeMorgan.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/HackersDelight/ch2_2AdditionAndLogicalOps.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.LLVM.Lemmas": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/LLVM/Lemmas.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.LLVM.SimpSet": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/LLVM/SimpSet.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.PaperExamples": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/PaperExamples.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.Refinement": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/Refinement.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.Tactic": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/Tactic.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.Tactic.ReduceModTwoPow": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/Tactic/ReduceModTwoPow.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.Tactic.SimpLLVM": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/Tactic/SimpLLVM.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.InstCombine.TacticAuto": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/TacticAuto.lean",
+      "bv_decide": true
+    },
+    "SSA.Projects.InstCombine.Test": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/InstCombine/Test.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.LLVMRiscV.Evaluation.LLVM-bug-reports.issue_59876": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LLVMRiscV/Evaluation/LLVM-bug-reports/issue_59876.lean",
+      "bv_decide": true
+    },
+    "SSA.Projects.LLVMRiscV.Evaluation.LLVM-bug-reports.thesis_ex": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LLVMRiscV/Evaluation/LLVM-bug-reports/thesis_ex.lean",
+      "bv_decide": true
+    },
+    "SSA.Projects.LLVMRiscV.Evaluation.LLVM-tests.alu16": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LLVMRiscV/Evaluation/LLVM-tests/alu16.lean",
+      "bv_decide": true
+    },
+    "SSA.Projects.LLVMRiscV.PeepholeRefine": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LLVMRiscV/PeepholeRefine.lean",
+      "bv_decide": true
+    },
+    "SSA.Projects.LLVMRiscV.Pipeline.icmp": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LLVMRiscV/Pipeline/icmp.lean",
+      "bv_decide": true
+    },
+    "SSA.Projects.LLVMRiscV.Pipeline.mul": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LLVMRiscV/Pipeline/mul.lean",
+      "bv_decide": true
+    },
+    "SSA.Projects.LLVMRiscV.Pipeline.tactics.SimpLowering": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LLVMRiscV/Pipeline/tactics/SimpLowering.lean",
+      "bv_decide": true
+    },
+    "SSA.Projects.LLVMRiscV.Pipeline.thesis_ex": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LLVMRiscV/Pipeline/thesis_ex.lean",
+      "bv_decide": true
+    },
+    "SSA.Projects.LLVMRiscV.Tests.Lowering": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LLVMRiscV/Tests/Lowering.lean",
+      "bv_decide": true
+    },
+    "SSA.Projects.LeanMlirCommon.LeanMlirCommon": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LeanMlirCommon/LeanMlirCommon.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.LeanMlirCommon.SimplyTyped.Basic": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LeanMlirCommon/SimplyTyped/Basic.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.LeanMlirCommon.SimplyTyped.Context": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LeanMlirCommon/SimplyTyped/Context.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.LeanMlirCommon.SimplyTyped.Substitution": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LeanMlirCommon/SimplyTyped/Substitution.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.LeanMlirCommon.SimplyTyped.WellTyped": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LeanMlirCommon/SimplyTyped/WellTyped.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.LeanMlirCommon.UnTyped.Basic": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LeanMlirCommon/UnTyped/Basic.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.LeanMlirCommon.UnTyped.Substitution": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/LeanMlirCommon/UnTyped/Substitution.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.PaperExamples.PaperExamples": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/PaperExamples/PaperExamples.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.SLLVM.Dialect": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/Dialect.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.SLLVM.Dialect.Basic": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/Dialect/Basic.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.SLLVM.Dialect.Refinement": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/Dialect/Refinement.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.SLLVM.Dialect.Semantics": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/Dialect/Semantics.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.SLLVM.Dialect.Semantics.ArithSemantics": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/Dialect/Semantics/ArithSemantics.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.SLLVM.Dialect.Semantics.EffectM": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/Dialect/Semantics/EffectM.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.SLLVM.Dialect.Semantics.HasUB": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/Dialect/Semantics/HasUB.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.SLLVM.Dialect.Semantics.Memory": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/Dialect/Semantics/Memory.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.SLLVM.Dialect.Semantics.MemorySemantics": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/Dialect/Semantics/MemorySemantics.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.SLLVM.Dialect.Syntax": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/Dialect/Syntax.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.SLLVM.Dialect.Syntax.Parser": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/Dialect/Syntax/Parser.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.SLLVM.SLLVM": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/SLLVM.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.SLLVM.Tactic": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/Tactic.lean",
+      "bv_decide": true
+    },
+    "SSA.Projects.SLLVM.Tactic.SimpSet": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/SLLVM/Tactic/SimpSet.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.Scf.ScfFunctor": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/Scf/ScfFunctor.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.Tensor1D.Tensor1D": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/Tensor1D/Tensor1D.lean",
+      "bv_decide": false
+    },
+    "SSA.Projects.Tensor2D.Tensor2D": {
+      "path": "$ROOT/artifacts/lean-mlir/SSA/Projects/Tensor2D/Tensor2D.lean",
+      "bv_decide": false
+    },
+    "TacBench": {
+      "path": "$ROOT/artifacts/lean-mlir/TacBench/TacBench.lean",
+      "bv_decide": true
+    }
+  },
+  "unresolved_module_targets": []
+}

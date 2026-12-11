@@ -1,0 +1,2 @@
+warning: manifest out of date: git revision of dependency 'Cli' changed; use `lake update Cli` to update it
+AUDITED 1476 theorems; crosschecked 60 vs collectAxioms; mismatches 0

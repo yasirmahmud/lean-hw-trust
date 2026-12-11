@@ -1,0 +1,6 @@
+item,width,kind,step,status,exit,cpu,lean_file_bytes,substitution_discarded
+10:probe-array,10,probe-array,amulet_verify,TO,-9,,,
+4:probe-noabc-lean,4,probe-noabc-lean,amulet_certify_lean,ok,1,0.0,24591,True
+6:probe-booth,6,probe-booth,amulet_verify,TO,-9,,,
+6:probe-noabc-lean,6,probe-noabc-lean,amulet_certify_lean,ok,1,0.65,3360942,True
+8:probe-noabc-lean,8,probe-noabc-lean,amulet_certify_lean,TO,-9,,22929408,True

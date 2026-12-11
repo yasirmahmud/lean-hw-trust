@@ -1,0 +1,13 @@
+project	toolchain	checker_used	modules_checked	modules_passed	failed	modules_total	theorems_covered	theorems_total	theorems_in_passed_modules	theorems_attempted	total_cpu_s
+HDLean	v4.35.0	leanchecker (CLI / replayFromImports API)	117	117	0	117	880	880	880	880	355.42
+LNSym	v4.35.0	leanchecker (CLI / replayFromImports API)	150	150	0	150	2907	2907	2907	2907	797.2
+LeanHardware	v4.29.0	leanchecker (CLI / replayFromImports API)	126	126	0	126	4632	4632	4632	4632	1081.17
+graphiti	v4.34.1	leanchecker (CLI / replayFromImports API)	125	125	0	125	1124	1124	1124	1124	918.52
+kaufmann_saccomani	v4.31.0	leanchecker (CLI / replayFromImports API)	23	23	0	23	228	228	228	228	135.32
+lambda-hdl	v4.32.1	leanchecker (CLI / replayFromImports API)	62	62	0	62	304	304	304	304	184.86
+lean-mlir	nightly-2025-12-01	core replay / pinned kernel API	66	66	0	66	762	762	762	762	997.54
+ruby-lean	v4.34.1	leanchecker (CLI / replayFromImports API)	31	31	0	31	585	585	585	585	174.97
+sail-riscv-lean	v4.29.0	leanchecker (CLI / replayFromImports API)	124	124	0	124	1	1	1	1	423.78
+sparkle	v4.32.1;v4.36.0	leanchecker (CLI / replayFromImports API)	261	261	0	261	2288	2288	2288	2288	933.74
+systolic-abft-checker	v4.35.0	leanchecker (CLI / replayFromImports API)	1	1	0	1	19	19	19	19	2.29
+wavelet	v4.24.0	core replay / pinned kernel API	72	72	0	72	564	564	564	564	573.18

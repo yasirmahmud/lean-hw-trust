@@ -1,0 +1,20 @@
+{
+  "name": "wavelet",
+  "scope": "artifacts/wavelet/wavelet-core/lean",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "--wfail",
+        "Thm"
+      ],
+      "exit": 0,
+      "wall_time_s": 13.247
+    }
+  ],
+  "wall_time_s": 13.252,
+  "complete": true,
+  "log_path": "audit/stage2/wavelet.log"
+}

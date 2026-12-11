@@ -1,0 +1,374 @@
+{
+  "queries": [
+    {
+      "target": "Thm",
+      "exit": 0,
+      "modules": [
+        "Wavelet.Thm.Data.Function",
+        "Wavelet.Thm.Semantics.Simulation",
+        "Wavelet.Thm.Data.List",
+        "Wavelet.Thm.Data.Vector",
+        "Wavelet.Thm.Dataflow.ChanMap",
+        "Wavelet.Thm.Semantics.Invariant",
+        "Wavelet.Thm.Dataflow.AffineChan",
+        "Wavelet.Thm.Compile.MapChans",
+        "Wavelet.Thm.Compile.AffineOp",
+        "Wavelet.Thm.Data",
+        "Wavelet.Thm.Seq.AffineVar",
+        "Wavelet.Thm.Compile.Fn.AffineVar",
+        "Wavelet.Thm.Dataflow.AltStep",
+        "Wavelet.Thm.Seq.VarMap",
+        "Wavelet.Thm.Compile.Fn.Lemmas",
+        "Wavelet.Thm.Compile.Fn.Simulation.Invariants",
+        "Wavelet.Thm.Compile.Fn.Simulation.Init",
+        "Wavelet.Thm.Compile.Fn.Simulation.BrMerges",
+        "Wavelet.Thm.Compile.Fn.Simulation.Ret",
+        "Wavelet.Thm.Compile.Fn.Simulation.Tail",
+        "Wavelet.Thm.Compile.Fn.Simulation.Op",
+        "Wavelet.Thm.Compile.Fn.Simulation.Br",
+        "Wavelet.Thm.Compile.Fn.Simulation",
+        "Wavelet.Thm.Compile.Fn",
+        "Wavelet.Thm.Semantics.Link",
+        "Wavelet.Thm.Compile.Prog.Simulation",
+        "Wavelet.Thm.Compile.Prog.AffineVar",
+        "Wavelet.Thm.Compile.Prog",
+        "Wavelet.Thm.Compile",
+        "Wavelet.Thm.Dataflow.EqMod",
+        "Wavelet.Thm.Semantics.Label",
+        "Wavelet.Thm.Dataflow.IndexedStep",
+        "Wavelet.Thm.Dataflow",
+        "Wavelet.Thm.Semantics.Guard",
+        "Wavelet.Thm.Semantics.Confluence",
+        "Wavelet.Thm.Determinacy.PCM",
+        "Wavelet.Thm.Semantics.OpInterp",
+        "Wavelet.Thm.Determinacy.OpSpec",
+        "Wavelet.Thm.Determinacy.Defs",
+        "Wavelet.Thm.Determinacy.Determinism",
+        "Wavelet.Thm.Determinacy.Convert",
+        "Wavelet.Thm.Determinacy.Congr",
+        "Wavelet.Thm.Determinacy.DisjointTokens",
+        "Wavelet.Thm.Determinacy.Confluence",
+        "Wavelet.Thm.Determinacy.HasNoTokenConst",
+        "Wavelet.Thm.Determinacy.Hetero",
+        "Wavelet.Thm.Determinacy.MapTokens",
+        "Wavelet.Thm.Determinacy",
+        "Wavelet.Thm.Seq.Prog",
+        "Wavelet.Thm.Seq.Invariants",
+        "Wavelet.Thm.Seq",
+        "Wavelet.Thm.HighLevel",
+        "Wavelet.Thm.Semantics",
+        "Wavelet.Thm"
+      ]
+    }
+  ],
+  "modules": {
+    "Wavelet.Thm": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.AffineOp": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/AffineOp.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Fn": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Fn.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Fn.AffineVar": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Fn/AffineVar.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Fn.Lemmas": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Fn/Lemmas.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Fn/Simulation.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.Br": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Fn/Simulation/Br.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.BrMerges": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Fn/Simulation/BrMerges.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.Init": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Fn/Simulation/Init.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.Invariants": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Fn/Simulation/Invariants.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.Op": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Fn/Simulation/Op.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.Ret": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Fn/Simulation/Ret.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Fn.Simulation.Tail": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Fn/Simulation/Tail.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.MapChans": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/MapChans.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Prog": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Prog.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Prog.AffineVar": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Prog/AffineVar.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Compile.Prog.Simulation": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Compile/Prog/Simulation.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Data": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Data.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Data.Function": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Data/Function.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Data.List": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Data/List.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Data.Vector": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Data/Vector.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Dataflow": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Dataflow.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Dataflow.AffineChan": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Dataflow/AffineChan.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Dataflow.AltStep": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Dataflow/AltStep.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Dataflow.ChanMap": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Dataflow/ChanMap.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Dataflow.EqMod": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Dataflow/EqMod.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Dataflow.IndexedStep": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Dataflow/IndexedStep.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Determinacy": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Determinacy.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Determinacy.Confluence": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Determinacy/Confluence.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Determinacy.Congr": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Determinacy/Congr.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Determinacy.Convert": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Determinacy/Convert.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Determinacy.Defs": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Determinacy/Defs.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Determinacy.Determinism": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Determinacy/Determinism.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Determinacy.DisjointTokens": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Determinacy/DisjointTokens.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Determinacy.HasNoTokenConst": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Determinacy/HasNoTokenConst.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Determinacy.Hetero": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Determinacy/Hetero.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Determinacy.MapTokens": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Determinacy/MapTokens.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Determinacy.OpSpec": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Determinacy/OpSpec.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Determinacy.PCM": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Determinacy/PCM.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.HighLevel": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/HighLevel.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Semantics": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Semantics.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Semantics.Confluence": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Semantics/Confluence.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Semantics.Guard": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Semantics/Guard.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Semantics.Invariant": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Semantics/Invariant.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Semantics.Label": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Semantics/Label.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Semantics.Link": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Semantics/Link.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Semantics.OpInterp": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Semantics/OpInterp.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Semantics.Simulation": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Semantics/Simulation.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Seq": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Seq.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Seq.AffineVar": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Seq/AffineVar.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Seq.Invariants": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Seq/Invariants.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Seq.Prog": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Seq/Prog.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Thm.Seq.VarMap": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Thm/Seq/VarMap.lean",
+      "bv_decide": false
+    },
+    "Wavelet.Compile.Fn": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Compile/Fn.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Compile.MapChans": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Compile/MapChans.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Compile.Prog": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Compile/Prog.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Data.Basic": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Data/Basic.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Dataflow.AffineChan": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Dataflow/AffineChan.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Dataflow.AsyncOp": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Dataflow/AsyncOp.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Dataflow.ChanMap": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Dataflow/ChanMap.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Dataflow.Proc": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Dataflow/Proc.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Determinacy.OpSpec": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Determinacy/OpSpec.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Determinacy.PCM": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Determinacy/PCM.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Semantics.Defs": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Semantics/Defs.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Semantics.Link": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Semantics/Link.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Semantics.Lts": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Semantics/Lts.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Semantics.OpInterp": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Semantics/OpInterp.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Seq.AffineVar": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Seq/AffineVar.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Seq.Fn": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Seq/Fn.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Seq.Prog": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Seq/Prog.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Wavelet.Seq.VarMap": {
+      "path": "$ROOT/artifacts/wavelet/wavelet-core/lean/Wavelet/Seq/VarMap.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    }
+  },
+  "observed_expanded": true,
+  "observed_unresolved": []
+}

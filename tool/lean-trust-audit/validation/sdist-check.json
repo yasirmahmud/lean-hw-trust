@@ -1,0 +1,7 @@
+{
+  "sdist_built": true,
+  "required_members_verified": true,
+  "unwanted_generated_members": false,
+  "archive_retained": false,
+  "wheel_build": "not-run successfully: wheel build dependency unavailable; no dependency downloaded"
+}

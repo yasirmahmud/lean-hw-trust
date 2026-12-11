@@ -1,0 +1,3 @@
+theorem	module	kind	class	axioms
+conflictATheorem	ConflictA	documented	custom_axiom	sharedFixtureAxiom
+conflictBTheorem	ConflictB	documented	custom_axiom	sharedFixtureAxiom

@@ -1,0 +1,21 @@
+{
+  "name": "HDLean",
+  "scope": "artifacts/HDLean",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "HDLean",
+        "Designs",
+        "Tests"
+      ],
+      "exit": 0,
+      "wall_time_s": 1.318
+    }
+  ],
+  "wall_time_s": 1.322,
+  "complete": true,
+  "log_path": "audit/stage2/HDLean.log"
+}

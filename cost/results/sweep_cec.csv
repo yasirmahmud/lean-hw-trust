@@ -1,0 +1,10 @@
+design,ands_a,ands_b,cnf_clauses,proof_mb,abc,abc_status,cadical,cadical_status,kissat,kissat_status,cadical_lrat,lrat_status,cake_lpr,cake_status,lrat_check,lean_check,lean_base,lean_check_net,lean_status,lean_rss_mb,cake_rss_mb,ext_total,lean_total,ext_over_raw,lean_over_raw,lean_over_ext,lean_over_abc,lean_axioms,width
+4:cec2,104,109,657,0.11,0.07,ok,0.01,ok,0.01,ok,0.01,ok,0.01,ok,0.02,7.66,7.29,0.37,ok,2166.8,12.7,0.02,7.67,,,,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",4
+6:cec2,276,293,1733,4.57,0.85,ok,0.46,ok,0.31,ok,0.55,ok,0.42,ok,0.2,7.22,7.29,0.0,ok,2201.9,182.8,0.97,7.77,,,,,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",6
+8:cec2,528,573,3337,99.85,22.06,ok,8.39,ok,7.21,ok,8.91,ok,8.69,ok,3.36,13.28,7.29,5.99,ok,2766.6,3237.7,17.6,22.19,2.1,2.64,1.26,1.01,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",8
+10:cec2,860,927,5403,2494.05,945.19,ok,249.83,ok,128.51,ok,263.43,ok,161.13,ok,54.47,207.36,7.29,200.07,ok,15664.4,4101.7,424.56,470.79,1.7,1.88,1.11,0.5,"propext, Classical.choice, Quot.sound, equivalent._native.native_decide.ax_1_1",10
+12:cec2,1272,1350,7916,,,TO,,TO,,TO,,-,,-,,,7.29,,-,,,,,,,,,,12
+14:cec2,1764,1917,,,,TO,,not attempted,,,,,,,,,,,not attempted,,,,,,,,,,14
+16:cec2,2336,2528,,,,TO,,not attempted,,,,,,,,,,,not attempted,,,,,,,,,,16
+20:cec2,3720,4019,,,,TO,,not attempted,,,,,,,,,,,not attempted,,,,,,,,,,20
+24:cec2,5424,5781,,,,TO,,not attempted,,,,,,,,,,,not attempted,,,,,,,,,,24

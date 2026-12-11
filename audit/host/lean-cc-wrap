@@ -1,0 +1,5 @@
+#!/bin/bash
+# Substitute C compiler for Lean toolchains whose bundled clang needs glibc >= 2.29 (host is RHEL 8, glibc 2.28).
+# Uses gcc-toolset-12 and adds the active toolchain's lib dirs (libc++, libc++abi, libuv). Used via LEAN_CC.
+P="${LEAN_TOOLCHAIN_PREFIX:-$("$HOME/.elan/bin/lean" --print-prefix 2>/dev/null)}"
+exec /opt/rh/gcc-toolset-12/root/usr/bin/gcc "$@" -L"$P/lib" -L"$P/lib/lean"

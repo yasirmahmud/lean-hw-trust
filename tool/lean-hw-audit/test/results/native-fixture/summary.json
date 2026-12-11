@@ -1,0 +1,116 @@
+{
+  "batches": [
+    {
+      "crosschecks": 1,
+      "mismatches": 0,
+      "modules": [
+        "NativeFixture"
+      ],
+      "stem": "closure-batch-0"
+    }
+  ],
+  "counts": {
+    "bv_decide": 0,
+    "custom_axiom": 0,
+    "kernel": 0,
+    "kernel_skipped": 0,
+    "native_decide": 1,
+    "sorry": 0
+  },
+  "counts_by_kind": {
+    "documented": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 1,
+      "sorry": 0
+    },
+    "supplemental": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "counts_by_module": {
+    "NativeFixture": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 1,
+      "sorry": 0
+    }
+  },
+  "crosschecks": {
+    "count": 1,
+    "mismatches": 0
+  },
+  "custom_axioms": {},
+  "documented_modules": [
+    "NativeFixture"
+  ],
+  "exit_code": 2,
+  "generated_excluded": 0,
+  "import_conflict_splits": [],
+  "kernel_skipped": [],
+  "missing_sources": [],
+  "modules": [
+    "NativeFixture"
+  ],
+  "native_impl_findings": [
+    {
+      "axiom": "nativeOverride._native.native_decide.ax_1_1",
+      "constants": [
+        "evaluated"
+      ],
+      "dependents": [
+        {
+          "module": "NativeFixture",
+          "theorem": "nativeOverride"
+        }
+      ],
+      "status": "resolved"
+    }
+  ],
+  "project": "$ROOT/tools/lean-hw-audit/test/fixture",
+  "runtime_seconds": 39.966,
+  "sorry_theorems": [],
+  "source_scan": {
+    "counts": {
+      "admit": 0,
+      "axiom_decl": 1,
+      "bv_decide": 0,
+      "debug_skipKernelTC": 1,
+      "decide_native": 0,
+      "extern_attr": 0,
+      "implemented_by": 1,
+      "maxHeartbeats_0": 0,
+      "native_decide": 1,
+      "ofReduceBool": 0,
+      "sorry": 1,
+      "unsafe_decl": 0
+    },
+    "files": [
+      {
+        "counts": {
+          "implemented_by": 1,
+          "native_decide": 1
+        },
+        "file": "$ROOT/tools/lean-hw-audit/test/fixture/NativeFixture.lean"
+      },
+      {
+        "counts": {
+          "axiom_decl": 1,
+          "debug_skipKernelTC": 1,
+          "sorry": 1
+        },
+        "file": "$ROOT/tools/lean-hw-audit/test/fixture/WeakFixture.lean"
+      }
+    ],
+    "lean_files": 2
+  }
+}

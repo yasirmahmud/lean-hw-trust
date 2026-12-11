@@ -1,0 +1,29 @@
+{
+  "name": "ruby-lean",
+  "result": "success",
+  "wall_time_s": 1015.266,
+  "commands": [
+    {
+      "command": "lean --version",
+      "exit": 0,
+      "wall_time_s": 0.076
+    },
+    {
+      "command": "lake --version",
+      "exit": 0,
+      "wall_time_s": 0.079
+    },
+    {
+      "command": "lake exe cache get",
+      "exit": 0,
+      "wall_time_s": 375.843
+    },
+    {
+      "command": "lake build",
+      "exit": 0,
+      "wall_time_s": 639.151
+    }
+  ],
+  "attempt": 2,
+  "env_workaround": "LEAN_CC=lean-cc-wrap;LEAN_AR=/usr/bin/ar;SSL_CERT_FILE=/etc/pki/tls/certs/ca-bundle.crt"
+}

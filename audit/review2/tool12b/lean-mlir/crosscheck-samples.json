@@ -1,0 +1,422 @@
+[
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.Fast.BitStream",
+    "ordinal": 1,
+    "theorem": "BitStream.falseIffNeq_eq_false_iff"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.Fast.BitStream",
+    "ordinal": 26,
+    "theorem": "BitStream.sub_eq_add_neg"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.Fast.BitStream",
+    "ordinal": 51,
+    "theorem": "BitStream.ofBitVec_neg"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.BitStream",
+    "ordinal": 76,
+    "theorem": "BitStream.subAux.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.BitStream",
+    "ordinal": 101,
+    "theorem": "BitStream.incrAux.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.Fast.BitStream",
+    "ordinal": 126,
+    "theorem": "BitStream.corec_eq_corec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.BitStream",
+    "ordinal": 151,
+    "theorem": "BitStream.addAux'.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.BitStream",
+    "ordinal": 176,
+    "theorem": "Int.add.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.Fast.BitStream",
+    "ordinal": 201,
+    "theorem": "BitStream.ofBitVec_or"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.Circuit",
+    "ordinal": 226,
+    "theorem": "Circuit.assignVars.eq_6"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.Circuit",
+    "ordinal": 251,
+    "theorem": "Circuit.evalv.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.Fast.Circuit",
+    "ordinal": 276,
+    "theorem": "Circuit.nonempty_eq_false_iff"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.Circuit",
+    "ordinal": 301,
+    "theorem": "Circuit.ToAIGAuxEntrypoint.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.Circuit",
+    "ordinal": 326,
+    "theorem": "Circuit.map.eq_4"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.Circuit",
+    "ordinal": 351,
+    "theorem": "Circuit.always_false.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.Fast.Circuit",
+    "ordinal": 376,
+    "theorem": "Circuit.ite_eq_of_eq_true"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.Circuit",
+    "ordinal": 401,
+    "theorem": "Circuit.assignVarsRight.eq_7"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.Fast.Circuit",
+    "ordinal": 426,
+    "theorem": "Circuit.eval_eq_false_of_verifyCircuit"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.Circuit",
+    "ordinal": 451,
+    "theorem": "Circuit.assignVarsRight.eq_4"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.FiniteStateMachine",
+    "ordinal": 476,
+    "theorem": "FSM.shiftLeft.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.FiniteStateMachine",
+    "ordinal": 501,
+    "theorem": "FSM.carry.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.Fast.FiniteStateMachine",
+    "ordinal": 526,
+    "theorem": "FSM.eval_scanAnd_zero"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.FiniteStateMachine",
+    "ordinal": 551,
+    "theorem": "fsmNeq.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.FiniteStateMachine",
+    "ordinal": 576,
+    "theorem": "FSM.ofInt.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.Fast.FiniteStateMachine",
+    "ordinal": 601,
+    "theorem": "FSM.eval_var"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Blase.Fast.FiniteStateMachine",
+    "ordinal": 626,
+    "theorem": "FSMTermSolution.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.Fast.FiniteStateMachine",
+    "ordinal": 651,
+    "theorem": "FSM.add_nextStateCirc_eval"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.Fast.FiniteStateMachine",
+    "ordinal": 676,
+    "theorem": "FSM.not_eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.SingleWidth.Tests",
+    "ordinal": 701,
+    "theorem": "TestsSingleWidth.add_eq_xor_add_mul_and"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Blase.WidthGeneralize.Tactic",
+    "ordinal": 726,
+    "theorem": "WidthGeneralize.Tactic.test_bv_generalize_simple"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "BlaseTest.Rover",
+    "ordinal": 751,
+    "theorem": "Test.Rover.UnaryGt.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "BlaseTest.Rover",
+    "ordinal": 776,
+    "theorem": "Test.Rover.subMax.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "BlaseTest.Rover",
+    "ordinal": 801,
+    "theorem": "Test.Rover.mul_one"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.FullyHomomorphicEncryption.Basic",
+    "ordinal": 826,
+    "theorem": "R.representative_fromPoly_eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.FullyHomomorphicEncryption.Basic",
+    "ordinal": 851,
+    "theorem": "R.fromPoly_rep'_eq_ideal"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.FullyHomomorphicEncryption.Basic",
+    "ordinal": 876,
+    "theorem": "R.fromTensorFinsupp_concat_monomial"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.FullyHomomorphicEncryption.Statements",
+    "ordinal": 901,
+    "theorem": "R.toTensor_getD"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.FullyHomomorphicEncryption.Statements",
+    "ordinal": 926,
+    "theorem": "Poly.eq_iff_rep_eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SSA.Projects.InstCombine.ComWrappers",
+    "ordinal": 951,
+    "theorem": "ComWrappers.mul.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.InstCombine.ForLean",
+    "ordinal": 976,
+    "theorem": "Option.some_bind''"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.InstCombine.ForLean",
+    "ordinal": 1001,
+    "theorem": "BitVec.allOnes_sshiftRight"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SSA.Projects.InstCombine.ForStd",
+    "ordinal": 1026,
+    "theorem": "Int.neg.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps",
+    "ordinal": 1051,
+    "theorem": "HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.and_not_eq_or_sub"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.InstCombine.Tactic.SimpLLVM",
+    "ordinal": 1076,
+    "theorem": "HideConstants.eq_hide"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SSA.Projects.LLVMRiscV.Pipeline.icmp",
+    "ordinal": 1101,
+    "theorem": "icmp_ule_llvm_32.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SSA.Projects.LLVMRiscV.Pipeline.icmp",
+    "ordinal": 1126,
+    "theorem": "icmp_sge_riscv_32.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SSA.Projects.LLVMRiscV.Pipeline.mul",
+    "ordinal": 1151,
+    "theorem": "mul_llvm_nsw_32.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SSA.Projects.LeanMlirCommon.SimplyTyped.WellTyped",
+    "ordinal": 1176,
+    "theorem": "MLIR.SimplyTyped.RegionList.WellTyped.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SSA.Projects.LeanMlirCommon.UnTyped.Basic",
+    "ordinal": 1201,
+    "theorem": "MLIR.UnTyped.Expr.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SSA.Projects.PaperExamples.PaperExamples",
+    "ordinal": 1226,
+    "theorem": "ToyRegion.Op.const.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.PaperExamples.PaperExamples",
+    "ordinal": 1251,
+    "theorem": "ToyRegion.P2.rewriteDidSomething"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SSA.Projects.SLLVM.Dialect.Basic",
+    "ordinal": 1276,
+    "theorem": "LeanMLIR.SLLVMOp.alloca.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.SLLVM.Dialect.Semantics.Memory",
+    "ordinal": 1301,
+    "theorem": "LeanMLIR.GlobalState.isRefinedBy_iff"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.SLLVM.Tactic",
+    "ordinal": 1326,
+    "theorem": "PoisonOr.if_then_if_then_poison_eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SSA.Projects.Scf.ScfFunctor",
+    "ordinal": 1351,
+    "theorem": "ScfFunctor.run.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SSA.Projects.Scf.ScfFunctor",
+    "ordinal": 1376,
+    "theorem": "ScfFunctor.neg.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "SSA.Projects.Tensor1D.Tensor1D",
+    "ordinal": 1401,
+    "theorem": "Tensor1D.Tensor2d.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.Tensor2D.Tensor2D",
+    "ordinal": 1426,
+    "theorem": "Tensor2D.Tensor2d'.transpose_transpose"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "SSA.Projects.Tensor2D.Tensor2D",
+    "ordinal": 1451,
+    "theorem": "Tensor2D.Tensor2d'.map_functorial"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "TacBench",
+    "ordinal": 1476,
+    "theorem": "TacBench.Config.mk.injEq"
+  }
+]

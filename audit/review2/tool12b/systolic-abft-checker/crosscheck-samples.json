@@ -1,0 +1,16 @@
+[
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "AbftChecker",
+    "ordinal": 1,
+    "theorem": "Abft.s4.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "AbftChecker",
+    "ordinal": 26,
+    "theorem": "Abft.single_error_located"
+  }
+]

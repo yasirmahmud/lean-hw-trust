@@ -1,0 +1,13 @@
+project,lean_files,axiom_decl,axiom_decl_files,extern_attr,extern_attr_files,implemented_by,implemented_by_files,unsafe_decl,unsafe_decl_files,sorry,sorry_files,admit,admit_files,native_decide,native_decide_files,decide_native,decide_native_files,bv_decide,bv_decide_files,ofReduceBool,ofReduceBool_files,maxHeartbeats_0,maxHeartbeats_0_files,debug_skipKernelTC,debug_skipKernelTC_files
+HDLean,123,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LNSym,214,1,1,0,0,1,1,0,0,38,23,0,0,194,19,0,0,83,25,0,0,2,2,5,5
+LeanHardware,165,0,0,0,0,0,0,0,0,0,0,0,0,6,5,0,0,92,28,0,0,0,0,0,0
+graphiti,150,1,1,0,0,2,1,1,1,155,27,0,0,0,0,0,0,0,0,0,0,3,2,0,0
+kaufmann_saccomani,31,0,0,0,0,0,0,0,0,0,0,0,0,7,3,0,0,0,0,0,0,5,5,0,0
+lambda-hdl,76,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+lean-mlir,9449,11,10,0,0,5,5,15,6,20057,8766,0,0,7,3,0,0,135,18,4,2,2,2,9076,732
+ruby-lean,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+sail-riscv-lean,161,75,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+sparkle,1377,6,4,24,2,21,9,23,9,24,9,0,0,495,42,0,0,265,48,5,3,10,3,0,0
+systolic-abft-checker,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+wavelet,92,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

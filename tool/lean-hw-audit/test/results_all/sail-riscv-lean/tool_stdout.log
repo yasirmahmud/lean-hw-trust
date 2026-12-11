@@ -1,0 +1,2 @@
+Auditing 124 modules in $ROOT/artifacts/sail-riscv-lean (one Lean process at a time)
+{"counts": {"kernel": 1, "bv_decide": 0, "native_decide": 0, "custom_axiom": 0, "kernel_skipped": 0, "sorry": 0}, "runtime_seconds": 151.677, "exit_code": 0}

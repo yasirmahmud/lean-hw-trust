@@ -1,0 +1,268 @@
+[
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Backend.SMT2",
+    "ordinal": 1,
+    "theorem": "LambdaHDL.Backend.SMT2.MemoryProbe.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.AutoPipeline",
+    "ordinal": 26,
+    "theorem": "LambdaHDL.AutoPipeline.substRefs.eq_20"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.AutoPipeline",
+    "ordinal": 51,
+    "theorem": "LambdaHDL.HExpr.freeRefs.eq_14"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LambdaHDL.Core.AutoSchedule",
+    "ordinal": 76,
+    "theorem": "LambdaHDL.AutoSchedule.foldl_perm_of_pairwise_commute"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Builder",
+    "ordinal": 101,
+    "theorem": "LambdaHDL.Builder.MemRef.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Builder",
+    "ordinal": 126,
+    "theorem": "LambdaHDL.Builder.BuildState.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LambdaHDL.Core.CheckSupport",
+    "ordinal": 151,
+    "theorem": "LambdaHDL.Check.peelWith_eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.CheckSupport",
+    "ordinal": 176,
+    "theorem": "LambdaHDL.Check.wireAcyclicFast.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.DAG",
+    "ordinal": 201,
+    "theorem": "LambdaHDL.DAG.cseOutList.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.DAG",
+    "ordinal": 226,
+    "theorem": "LambdaHDL.DAG.structEq.eq_20"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.DCE",
+    "ordinal": 251,
+    "theorem": "LambdaHDL.DCE.TopSorted.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LambdaHDL.Core.EHR",
+    "ordinal": 276,
+    "theorem": "LambdaHDL.EHR.ehr2_r1_oraat"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Expr",
+    "ordinal": 301,
+    "theorem": "LambdaHDL.HExpr.bvSlt.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Expr",
+    "ordinal": 326,
+    "theorem": "LambdaHDL.HExpr.mux.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Expr",
+    "ordinal": 351,
+    "theorem": "LambdaHDL.HExpr.bvAdd.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Expr",
+    "ordinal": 376,
+    "theorem": "LambdaHDL.HExpr.vecLit.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Expr",
+    "ordinal": 401,
+    "theorem": "LambdaHDL.HExpr.bvAnd.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Module",
+    "ordinal": 426,
+    "theorem": "LambdaHDL.SubModInst.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LambdaHDL.Core.Module",
+    "ordinal": 451,
+    "theorem": "LambdaHDL.Settle.stepTailF_eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Module",
+    "ordinal": 476,
+    "theorem": "LambdaHDL.HDesign.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Pipeline",
+    "ordinal": 501,
+    "theorem": "LambdaHDL.Pipeline.Pipe2Spec.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Schedule",
+    "ordinal": 526,
+    "theorem": "LambdaHDL.Schedule.ConflictRel.SB.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LambdaHDL.Core.Settle",
+    "ordinal": 551,
+    "theorem": "LambdaHDL.Settle.materialize_eq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Settle",
+    "ordinal": 576,
+    "theorem": "LambdaHDL.HExpr.evalF.eq_26"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Settle",
+    "ordinal": 601,
+    "theorem": "LambdaHDL.Settle.settleRoundsF.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Core.Struct",
+    "ordinal": 626,
+    "theorem": "LambdaHDL.Struct.FieldSpec.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Examples.Regressions",
+    "ordinal": 651,
+    "theorem": "LambdaHDL.Regress.SimReg.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Explore.Routing",
+    "ordinal": 676,
+    "theorem": "LambdaHDL.HExpr.priorityMux.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LambdaHDL.Proofs.DesignOpt",
+    "ordinal": 701,
+    "theorem": "LambdaHDL.DesignOpt.findModule_opt"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LambdaHDL.Proofs.Soundness",
+    "ordinal": 726,
+    "theorem": "LambdaHDL.Proofs.setBV_commute"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Proofs.Soundness",
+    "ordinal": 751,
+    "theorem": "LambdaHDL.HExpr.opt.eq_21"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Proofs.Soundness",
+    "ordinal": 776,
+    "theorem": "LambdaHDL.RegUpdate.opt.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LambdaHDL.Proofs.StepCongr",
+    "ordinal": 801,
+    "theorem": "LambdaHDL.StepCongr.combRound_congr"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Proofs.Support",
+    "ordinal": 826,
+    "theorem": "LambdaHDL.StepCongr.combRound.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LambdaHDL.Proofs.Support",
+    "ordinal": 851,
+    "theorem": "LambdaHDL.Support.stepModule_output_support"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LambdaHDL.Protocols.AXI4Mux4",
+    "ordinal": 876,
+    "theorem": "LambdaHDL.Protocols.AXI4Mux4.axi4IdTagSpec.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LambdaHDL.Protocols.Streaming",
+    "ordinal": 901,
+    "theorem": "LambdaHDL.Streaming.stepN_add"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "LambdaHDL.Tactics.BitBlast",
+    "ordinal": 926,
+    "theorem": "LambdaHDL.BitBlast.nat_lt_succ_cases"
+  }
+]

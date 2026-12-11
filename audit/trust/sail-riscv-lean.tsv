@@ -1,0 +1,2379 @@
+LeanRV64D.instruction.VWSLL_VX.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_LUI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RMVVTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vxsgfunct6.VX_VSLIDEDOWN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.float_class.float_class_positive_zero.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vstart_class.VSTART_LOAD_STORE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCPOP_V.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SSRDP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_op_x_S.FEQ_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.StoreConditional.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vfunary0.FV_CVT_RTZ_XU_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wmvxfunct6.WMVX_VWMACC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WXTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvbc.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x24.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHIFTIOP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_rm_op_S.FMUL_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SM3P0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wvxfunct6.WVX_VWMULU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_madd_op_D.FMADD_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Illegal_Instruction.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.AmocasOddRegisterReservedBehavior.AMOCAS_Fatal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr17.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zdinx.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64DS.inj	LeanRV64D.Defs	documented	
+LeanRV64D.AtomicSupport.AMONone.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f29.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.iop.ANDI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr7.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Sstvala.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x31.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zicfilp.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.cbop_zicbop.PREFETCH_R.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.barrier_kind.Barrier_RISCV_i.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_F_TYPE_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZIMOP_MOP_RR.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VFMV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.XPERM8.inj	LeanRV64D.Defs	documented	
+LeanRV64D.pmpAddrMatch.PMP_PartialMatch.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.stvec.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.LPAD.inj	LeanRV64D.Defs	documented	
+LeanRV64D.cbop_zicbop.PREFETCH_I.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ITYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VANDN_VV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_fx_op_H.FCVT_W_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.indexed_mop.INDEXED_UNORDERED.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_f_op_H.FSGNJX_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Reserved_16.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_ILLEGAL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VVCMPTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FENCE_TSO.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.AMO.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FLI_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_SAMO_GPage_Fault.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WMVXTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SHA512SIG1.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ILLEGAL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Privilege.User.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDIW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVVCOMPRESS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.hstateen1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VROR_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.biop_zbs.BINVI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZCMOP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.menvcfg.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZICBOZ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.DIVW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.SATPMode.Sv39.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.XPERM4.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vvfunct6.VV_VMINU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zic64b.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vfunary0.FV_CVT_X_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_x_op_D.FMV_X_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VABS_V.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWVVTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fvvmafunct6.FVV_VMADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vfunary1.FVV_VSQRT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA256SIG0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZVABDTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Splittability.CanSplit.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.read_kind.Read_RISCV_reserved_acquire.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ADDIW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FWVTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_SRLI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SLLIUW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_SAMO_GPage_Fault.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SHA512SUM0.inj	LeanRV64D.Defs	documented	
+LeanRV64D.FetchBytes_Result.FetchBytes_Success.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvksh.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Load_Page_Fault.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_BEQZ.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MOVETYPEX.inj	LeanRV64D.Defs	documented	
+LeanRV64D.float_class.float_class_negative_inf.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PMA.mk.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Smnpm.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVFMTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.F_UN_RM_FF_TYPE_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VVMCTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zimop.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.sstateen3.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLZW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vvmfunct6.VVM_VMSBC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zaamo.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Reserved_19.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Ext_ControlAddr_Check_Failure.inj	LeanRV64D.Defs	documented	
+LeanRV64D.FeatureEnabledResult.FEATURE_ENABLED.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fregno.Fregno.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLMULH.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.RORIW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FCVT_BF16_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.option.None.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vector_support.Integer.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MASKTYPEI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.DIV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.MemoryRegionType.MainMemory.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Ext_CSR_Check_Failure.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FVFTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.iop.ADDI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBA_RTYPEUW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CSRImm.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr24.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.hstateen0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x18.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.regidx.Regidx.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VLSSEGTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.RTYPEW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_un_rm_xf_op_H.FCVT_H_WU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.nifunct6.NI_VNCLIPU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBA_RTYPEUW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCTZ_V.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VVCMPTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zalrsc.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_RM_TYPE_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VSADDU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.RV32ZdinxOddRegisterReservedBehavior.Zdinx_Illegal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBKB_PACKW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fwvffunct6.FWVF_VSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBKB_PACKW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PMA_Region.mk.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESEF.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_MUL.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExecutionResult.Trap.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.MemoryAccessType.Store.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_EBREAK.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvmafunct6.FVV_VMSAC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zfbfmin.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Software_Check_Code.SWC_NO_INFO.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvmfunct6.FVVM_VMFLE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VIMCTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.brop_zbb.ANDN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SDSP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExecutionResult.Virtual_Instruction.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vector_support.Disabled.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxfunct6.MVX_VDIVU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_x_op_D.FCLASS_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvmafunct6.MVV_VMADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SUM1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Load_Addr_Align.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr30.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FcsrRmReservedBehavior.Fcsr_RM_Illegal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_B.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_fx_op_S.FCVT_L_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VID_V.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_NOP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Fetch_Page_Fault.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_XF_TYPE_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvfmafunct6.VF_VNMSAC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZVKSHA2TYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.wvvfunct6.WVV_VADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSM3ME_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.hstateen3.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.sync_exception.mk.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SM3P1.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SUM1R.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFMV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NXTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvmfunct6.FVVM_VMFEQ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_X_TYPE_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.sop.SLLI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x29.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RIVVTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fvvfunct6.FVV_VMUL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCTZ_V.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Architecture.RV128.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f27.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.cacheop.CB_zero.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWVVMATYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_TYPE_F_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvknha.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vextfunct6.VEXT8_ZVF8.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.senvcfg.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLEQ_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxcmpfunct6.VXCMP_VMSNE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_TYPE_X_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.Load.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VFWUNARY0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.LOAD_FP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zihpm.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WFI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FLWSP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PMAMisalignedExceptions.mk.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSM3C_VI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SIG0.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLTQ_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Step.Step_Ext_Fetch_Failure.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSM3C_VI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.fvffunct6.VF_VRDIV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.zvk_vsha2_funct6.ZVK_VSHA2CH_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.InterruptType.I_Reserved_0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.BITYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FSWSP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.zvk_vaesef_funct6.ZVK_VAESEF_VS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.HartState.HART_WAITING.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VSRL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Fetch_Page_Fault.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_x_op_H.FEQ_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZCMOP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.stateen_bit.STATEEN_FCSR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Step.Step_Waiting.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_bin_rm_op_S.FADD_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES32DSMI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.STORE_FP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_JALR.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.RORIW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.fvfmafunct6.VF_VMSAC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.TrapCause.Interrupt.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvfunct6.MVV_VDIV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSM4K_VI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FLDSP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Sscounterenw.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mhartid.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxcmpfunct6.VXCMP_VMSLTU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Svnapot.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHIFTIWOP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExtStatus.Dirty.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64KS2.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VLXSEGTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vfwunary0.FWV_CVT_F_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SUM0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMAXM_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.amoop.AMOXOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_f_op_H.FMV_H_X.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZIP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESKF1_VI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_NOT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFMVFS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_TYPE_F_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VROL_VV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_un_rm_ff_op_H.FSQRT_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.AES64IM.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.rop.SRA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vextfunct6.VEXT8_SVF8.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zhinxmin.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FSW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Svbare.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvmafunct6.MVV_VNMSAC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x23.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zawrs.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCLMULH_VX.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SUBW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.AtomicSupport.AMOArithmetic.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBB_RTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vifunct6.VI_VOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZIP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.BITYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.amoop.AMOCAS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Ext_DataAddr_Check.Ext_DataAddr_OK.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBA_RTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.DIVW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_SAMO_Page_Fault.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MUL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vifunct6.VI_VSRL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ADDIW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_JALR.inj	LeanRV64D.Defs	documented	
+LeanRV64D.wvvfunct6.WVV_VWMULU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.exception.Error_internal_error.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_JAL.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NITYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.satp.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VROR_VX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zacas.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvfunct6.FVV_VDIV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VMAX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zbkx.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr3.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.InterruptType.I_S_Software.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.exception.Error_not_implemented.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FF_TYPE_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Step.Step_Fetch_Failure.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NTL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fregidx.Fregidx.inj	LeanRV64D.Defs	documented	
+LeanRV64D.TrapCause.Interrupt.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_f_op_D.FMV_D_X.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvks.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_xf_op_H.FCVT_H_LU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_M.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.pte_check_failure.PTE_No_Access.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vicmpfunct6.VICMP_VMSEQ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.brop_zbb.ORN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXMTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vfnunary0.FNV_CVT_X_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.LOAD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_Ext_Error.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64ESM.inj	LeanRV64D.Defs	documented	
+LeanRV64D.rounding_mode.RM_RUP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_rm_op_D.FMUL_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_TYPE_X_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.ZCMOP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.UNZIP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.bropw_zbb.RORW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchResult.F_RVC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSSEGTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mcause.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLEQ_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NXSTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVFMTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchResult.F_Base.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.REM.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vlewidth.VLE32.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VAND.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxmcfunct6.VXMC_VMSBC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Ext_ControlAddr_Check_Failure.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.rivvfunct6.IVV_VWREDSUM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.sop.SRAI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RIVVTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VFNUNARY0.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VLRETYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SSPUSH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVVTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SFENCE_VMA.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VRSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FLWSP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.pma_regions.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_fx_op_S.FCVT_W_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.BTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXMTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.cacheop.CB_manage.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MMTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VXMCTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ECALL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchBytes_Result.FetchBytes_Success.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Reservability.RsrvNonEventual.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SUM0R.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_JR.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Za128rs.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.iop.SLTI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.EBREAK.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VMSBF_M.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_Ext_Error.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr29.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.csrop.CSRRC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.exception.Error_reserved_behavior.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vextfunct6.VEXT2_SVF2.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.sstateen1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vicmpfunct6.VICMP_VMSGT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFUNARY0.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_Reserved_14.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.BITYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_F_TYPE_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WVVTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.MemoryAccessType.Load.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_SAMO_Addr_Align.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.float_bits.mk.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WMVXTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ntl_type.NTL_ALL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.REMW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.XPERM4.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RMVVTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.biop_zbs.BSETI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ILLEGAL.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.TrapCause.Exception.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_NTL.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FLI_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.f19.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_OR.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_SWSP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VCLMUL_VV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FENCEI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rounding_mode.RM_RMM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SM4ED.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.AES32DSI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vvfunct6.VV_VAND.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rmvvfunct6.MVV_VREDMIN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Signedness.Unsigned.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.pte_check_failure.PTE_No_Access.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Ziccif.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.CSRCheckResult.CSR_Virtual.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VSHA2MS_VV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSETVL.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f9.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f11.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FX_TYPE_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExtStatus.Initial.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.brop_zbkb.PACKH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchResult.F_Ext_Error.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_SEXT_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FX_TYPE_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.F_UN_RM_XF_TYPE_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VFMV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VAESKF2_VI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.amoop.AMOOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvkt.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.misa.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.CSRCheckResult.CSR_Virtual.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.brop_zbb.ROL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fregidx.Fregidx.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.InterruptType.I_VS_External.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zcf.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_rm_op_H.FMUL_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSETIVLI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr26.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f6.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fregno.Fregno.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Step.Step_Ext_Fetch_Failure.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESEM.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SFENCE_VMA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_NOT.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mscratch.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extop_zbb.SEXTH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Breakpoint.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_ZEXT_W.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fvffunct6.VF_VSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vfunary0.FV_CVT_F_X.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SM3P1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_Invalid_Addr.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.mstatus.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VWSLL_VX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.stateen_bit.STATEEN_SE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Enter_Wait.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr25.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VMAXU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ropw.ADDW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zihintpause.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PMAMisalignedExceptions.mk.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vregno.Vregno.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.XPERM4.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vxmsfunct6.VXMS_VSBC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fwvfmafunct6.FWVF_VNMACC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VICMPTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.seed_opst.ES16.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBS_IOP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.f1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.BREV8.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.rvfi_pc_data.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mcounteren.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMAXM_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.MASKTYPEX.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FENCEI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_ff_op_H.FCVT_H_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VSSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.pte_check_failure.PTE_Ext_Failure.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_x_op_H.FLT_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES32ESMI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SHA512SIG1H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fvfmfunct6.VFM_VMFEQ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVXTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VIOTA_M.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUND_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FVVMTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_rm_op_S.FSUB_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_RM_TYPE_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_Extension.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VSM4K_VI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA256SUM1.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zkr.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LUI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.pte_check_failure.PTE_No_Permission.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvkng.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mmfunct6.MM_VMAND.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FF_TYPE_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_Load_Access_Fault.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.ORCB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESDM.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.x19.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Step.Step_Execute.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWFTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vxfunct6.VX_VMAX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rop.ADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFIRST_M.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMAXM_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Reserved_17.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VWSLL_VI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FF_TYPE_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f17.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLTQ_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MOVETYPEI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NXTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SHA512SIG1L.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VVMCTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FMAXM_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x26.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VABS_V.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.STORE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ntl_type.NTL_PALL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvmcfunct6.VVMC_VMADC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMVRTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_SAMO_Page_Fault.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VROL_VV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVVTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VROR_VX.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.barrier_kind.Barrier_RISCV_r_r.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvffunct6.VF_VMIN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WRS.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.vr31.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvfmafunct6.VF_VNMSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mtval.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wvvfunct6.WVV_VSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvcmpfunct6.VVCMP_VMSLTU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wxfunct6.WX_VSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ANDI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SIG1H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvkned.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f28.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_Misaligned.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Reservability.RsrvEventual.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_OR.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vfunary0.FV_CVT_RTZ_X_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxmafunct6.MVX_VMADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VSSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.TrapVectorMode.TV_Reserved.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMSIF_M.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vvfunct6.VV_VRGATHEREI16.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ntl_type.NTL_S1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.zvk_vsha2_funct6.ZVK_VSHA2CL_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.REMW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.write_kind.Write_RISCV_conditional_strong_release.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Trap.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.HartState.HART_WAITING.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Reserved_14.inj	LeanRV64D.Defs	documented	
+LeanRV64D.rfwvvfunct6.FVV_VFWREDUSUM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Fetch_Addr_Align.inj	LeanRV64D.Defs	documented	
+LeanRV64D.cbie.CBIE_EXEC_INVAL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CPOP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMVXS.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvl1024b.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_Invalid_PTE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_M_EnvCall.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvmafunct6.MVV_VNMSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SEXT_B.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXCMPTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWVTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXMCTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_J.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.htif_tohost_base.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SSRDP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vifunct6.VI_VSLL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mstateen0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMAXM_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Output.mk.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NISTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.mem_payload.PageTableEntry.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.InstructionFetch.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_madd_op_S.FMSUB_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.CSRAccessType.CSRRead.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.nisfunct6.NIS_VNSRL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VVMSTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_LWSP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_xf_op_D.FCVT_D_W.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDIW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VSRETYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_S_EnvCall.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESEF.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_TYPE_F_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvfmafunct6.VF_VNMACC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Step.Step_Fetch_Failure.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_un_op_f_S.FMV_W_X.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFMERGE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VFNUNARY0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.SATPMode.Sv48.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.RISCV_strong_access.mk.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.mvvfunct6.MVV_VMULHU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FENCE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.rop.XOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MASKTYPEI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FLEQ_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.medeleg.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mem_payload.Data.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zicboz.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zca.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUNDNX_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zifencei.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZIMOP_MOP_R.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VFUNARY0.inj	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_Invalid_PTE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fwvvmafunct6.FWVV_VMACC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFMVSF.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.read_kind.Read_plain.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zve64d.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LBU.inj	LeanRV64D.Defs	documented	
+LeanRV64D.float_class.float_class_negative_subnormal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.zvk_vaesem_funct6.ZVK_VAESEM_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x3.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.AmocasOddRegisterReservedBehavior.AMOCAS_Illegal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RORI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.RISCV_strong_access.mk.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.TrapVectorMode.TV_Vector.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.CSRCheckResult.CSR_Virtual.inj	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_Invalid_PTE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.barrier_kind.Barrier_RISCV_rw_rw.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.ofNat_ctorIdx	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESDM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Privilege.Supervisor.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.float_class.float_class_positive_inf.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUND_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SLLI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VAESKF2_VI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ITYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VISG.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvcmpfunct6.VVCMP_VMSLEU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZVKSHA2TYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESDF.inj	LeanRV64D.Defs	documented	
+LeanRV64D.InterruptType.I_Reserved_4.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVFMATYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CSRImm.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.HartState.HART_WAITING.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SHA256SUM0.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FMINM_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.brop_zbb.ROR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchBytes_Result.FetchBytes_Ext_Error.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_ff_op_H.FCVT_H_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.InterruptType.I_Reserved_8.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.option.Some.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FWVVMATYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_LW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ILLEGAL.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_madd_op_S.FNMADD_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.XenvcfgCbieReservedBehavior.Xenvcfg_Fatal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBB_EXTOP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zmmul.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_EBREAK.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VIMCTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x28.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.pmpcfg_n.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvfmafunct6.VF_VMADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MASKTYPEI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.DIV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.physaddr.Physaddr.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.zvk_vaesdf_funct6.ZVK_VAESDF_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vfunary0.FV_CVT_F_XU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_x_op_D.FEQ_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wxfunct6.WX_VADDU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_TYPE_X_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.breakpoint_cause.Brk_Software.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ntl_type.NTL_P1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_RM_TYPE_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.FetchResult.F_Error.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSETVLI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.cacheop.CB_zero.inj	LeanRV64D.Defs	documented	
+LeanRV64D.mem_payload.Vector.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Sspm.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LH.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_MADD_TYPE_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.f31.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvfunct6.FVV_VSGNJN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvfunct6.MVV_VASUBU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f25.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CPOPW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Illegal_Instruction.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VSSRA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Ext_DataAddr_Check.Ext_DataAddr_OK.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SLLI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMSOF_M.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVVMATYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.rmvvfunct6.MVV_VREDXOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr21.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.AtomicSupport.AMOCASQ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLI_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wvxfunct6.WVX_VWMUL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.landing_pad_expectation.NO_LP_EXPECTED.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zkt.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VWSLL_VI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvffunct6.VF_VSGNJX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFUNARY1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCLMUL_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchResult.F_RVC.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_Software_Check.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.Atomic.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXMTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VSLL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLTQ_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vfunary0.FV_CVT_XU_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FENCEI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VANDN_VX.inj	LeanRV64D.Defs	documented	
+LeanRV64D.zicondop.CZERO_EQZ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_f_op_D.FSGNJ_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_xf_op_S.FCVT_S_LU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvmcfunct6.VVMC_VMSBC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.maskfunct3.VI_VMERGE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.brop_zbs.BEXT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLMULH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_X_TYPE_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.barrier_kind.Barrier_RISCV_tso.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_JALR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_MADD_TYPE_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.InterruptType.I_SG_External.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_OR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.stval.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.read_kind.Read_ifetch.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WFI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.ZICBOP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WVXTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBA_RTYPEUW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_ZEXT_B.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_x_op_H.FMV_X_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ADDIW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.nvfunct6.NV_VNCLIP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExtContextPolicy.ExtContext_TwoState.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.option.Some.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vextfunct6.VEXT4_SVF4.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.checked_cbop.CBOP_ILLEGAL_VIRTUAL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLI_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VVMTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_VS_EnvCall.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_SAMO_Page_Fault.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.fvffunct6.VF_VSGNJN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLZ.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FROUND_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.F_MADD_TYPE_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.cacheop.CB_prefetch.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64ESM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.elp.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.LoadReserved.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.MMTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.exception.Error_internal_error.inj	LeanRV64D.Defs	documented	
+LeanRV64D.zvabd_vabd_func6.VV_VABDU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchResult.F_Error.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.TrapCause.Exception.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_TYPE_F_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MOVETYPEI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.REM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vlewidth.VLE64.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWVVTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.ZBB_RTYPEW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SEXT_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vicmpfunct6.VICMP_VMSLE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VBREV8_V.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.float_class.float_class_positive_subnormal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WMVVTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fvffunct6.VF_VDIV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZVKSM4RTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBS_RTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.landing_pad_expectation.LP_EXPECTED.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMINM_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SFENCE_VMA.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vfnunary0.FNV_CVT_F_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.InterruptType.I_COF.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MASKTYPEX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Architecture.RV64.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zbkc.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.option.None.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_XF_TYPE_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.LOADRES.inj	LeanRV64D.Defs	documented	
+LeanRV64D.iop.ORI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSXSEGTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBS_IOP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_Ext_Error.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.wxfunct6.WX_VADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wvfunct6.WV_VSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rounding_mode.RM_RTZ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES32DSMI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_U_EnvCall.inj	LeanRV64D.Defs	documented	
+LeanRV64D.rmvvfunct6.MVV_VREDMAX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WXTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.cacheop.CB_manage.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Software_Check_Code.SWC_LANDING_PAD_FAULT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.STORECON.inj	LeanRV64D.Defs	documented	
+LeanRV64D.brop_zbkb.PACK.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extop_zbb.SEXTB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Privilege.VirtualUser.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rivvfunct6.IVV_VWREDSUMU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f21.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SB.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mie.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMVP_D_X.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_SAMO_Access_Fault.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxcmpfunct6.VXCMP_VMSLEU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x30.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rop.OR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.checked_cbop.CBOP_INVAL_FLUSH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WFI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FLDSP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.sopw.SLLIW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVFTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchBytes_Result.FetchBytes_Exception.inj	LeanRV64D.Defs	documented	
+LeanRV64D.FetchResult.F_RVC.inj	LeanRV64D.Defs	documented	
+LeanRV64D.brop_zbs.BINV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vstart_class.VSTART_MANDATORY.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_NOP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Smstateen.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zksh.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zcd.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LBU.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.CSRCheckResult.CSR_Check_OK.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_SRLI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fregno.Fregno.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ILLEGAL.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VLSEGTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA256SUM1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvmafunct6.FVV_VNMSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FflagsDirtyPolicy.Fflags_Dirty_Precise.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.seed_opst.DEAD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mtimecmp.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr20.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.exception.Error_not_implemented.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.BTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_U_EnvCall.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vvfunct6.VV_VSRA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.stimecmp.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Ext_DataAddr_Check.Ext_DataAddr_Error.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mepc.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvksed.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.uop.LUI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mstateen3.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x9.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_F_TYPE_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.agtype.AGNOSTIC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Ssqosid.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Retire_Success.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExtStatus.Clean.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.exception.Error_reserved_behavior.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VXOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Reserved_19.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_op_x_S.FLT_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VWSLL_VX.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_X_TYPE_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zve32x.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Virtual_Instr.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.cregidx.Cregidx.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.regno.Regno.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.EBREAK.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMSBF_M.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.pte_check_failure.PTE_No_Permission.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FVFMATYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.wmvxfunct6.WMVX_VWMACCSU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VLXSEGTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.bop.BGEU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mstateen2.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f5.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES32ESMI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZVWABDATYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXSG.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.PointerMaskingMode.PMM_PMLEN_7.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_TYPE_X_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vector_support.Float_single.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VID_V.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.STORE_FP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wvxfunct6.WVX_VSUBU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.pte_check_failure.PTE_No_Permission.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_C.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCPOP_V.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXMSTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SSPUSH.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.JAL.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.amoop.AMOSWAP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.REV8.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.nvsfunct6.NVS_VNSRL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FF_TYPE_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64DSM.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVVMATYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZIMOP_MOP_RR.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VWSLL_VV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLEQ_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr19.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Step.Step_Waiting.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Sscofpmf.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SLLIUW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64ESM.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vxcmpfunct6.VXCMP_VMSEQ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CTZ.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.F_UN_RM_FF_TYPE_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMINM_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SUM0.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.visgfunct6.VI_VSLIDEDOWN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_S_EnvCall.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_NOT.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.CSRCheckResult.CSR_Check_OK.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_RM_TYPE_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_xf_op_S.FCVT_S_L.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvbb.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr22.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.minstretcfg.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFMVFS.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Smcntrpmf.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.page_based_mem_type.PBMT_IO.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLMUL.inj	LeanRV64D.Defs	documented	
+LeanRV64D.PmpAddrMatchType.OFF.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ANDI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SFENCE_INVAL_IR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.UTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_op_x_S.FCLASS_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_ff_op_S.FSQRT_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.read_kind.Read_RISCV_strong_acquire.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_NTL.inj	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.LoadReserved.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBS_RTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ECALL.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_ADDI4SPN.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_MADD_TYPE_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Reserved_17.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Virtual_Instr.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.barrier_kind.Barrier_RISCV_w_r.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA256SUM1.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VGMUL_VV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.bop.BNE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMAXM_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.biop_zbs.BEXTI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.IllegalVtypeReservedBehavior.IllegalVtype_SetVill.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SUM0R.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFMVFS.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.BREV8.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVVCOMPRESS.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.marchid.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ZEXT_W.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VCLMUL_VX.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.NVSTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA256SIG0.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zba.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.XPERM8.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VSHA2MS_VV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.CSRReg.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.srmcfg.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZIP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.ZICBOZ.inj	LeanRV64D.Defs	documented	
+LeanRV64D.amoop.AMOMIN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rmvvfunct6.MVV_VREDMAXU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.fp_rounding_global.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvfunct6.FVV_VADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFWMACCBF16_VF.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFWCVTBF16_F_F_V.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vcsr.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vregno.Vregno.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fvfmafunct6.VF_VNMADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_X_TYPE_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SM3P0.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.LPAD.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.wrsop.WRS_NTO.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WMVVTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VFMERGE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zve64x.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64ES.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLTQ_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VSSUBU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SIG0H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvknc.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Privileged_ISA_Version.Privileged_ISA_1_13.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fwvfmafunct6.FWVF_VMACC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSM3ME_VV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Breakpoint.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Ssccptr.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Fetch_GPage_Fault.inj	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.StoreConditional.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Reserved_14.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_X_TYPE_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWFTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PMA_Region.mk.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.RFWVVTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CPOPW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.pmpaddr_n.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBKB_RTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.float_class.float_class_snan.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.write_kind.Write_plain.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCLMULH_VV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.rounding_mode.RM_RNE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ITYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_BNEZ.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.CSRCheckResult.CSR_Check_OK.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWVVMATYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rop.SLTU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x14.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.maskfunct3.VX_VMERGE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CPOP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvfh.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_Misaligned.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x20.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDI4SPN.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FWVTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZVWABDATYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FCVTMOD_W_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Retire_Success.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.DIV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_F_TYPE_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vfwunary0.FWV_CVT_F_XU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUND_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Illegal_Instruction.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FLTQ_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.InterruptType.I_S_External.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHIFTIWOP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExtContextPolicy.ExtContext_FourState.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.WaitReason.WAIT_WRS_NTO.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFNCVTBF16_F_F_W.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SHA512SUM0R.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vvfunct6.VV_VMAXU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.AtomicSupport.AMOCASW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSSEGTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.amoop.AMOMINU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCPOP_M.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.OOBVstartReservedBehavior.Vstart_Ignore.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FX_TYPE_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.zvk_vaesem_funct6.ZVK_VAESEM_VS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_fx_op_S.FCVT_LU_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVVTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_LWSP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.barrier_kind.Barrier_RISCV_r_rw.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zicsr.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXSG.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VVMSTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.pma_check_opts.mk.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f22.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mmfunct6.MM_VMNOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_ff_op_H.FCVT_D_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Load_Addr_Align.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_F_TYPE_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.ZBA_RTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WMVXTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_J.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VIMTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.tselect.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mmfunct6.MM_VMORN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCLMULH_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.xRET_type.mRET.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vicmpfunct6.VICMP_VMSNE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CTZW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_V.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvksg.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_Misaligned.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VGHSH_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.nxsfunct6.NXS_VNSRA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_madd_op_S.FMADD_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_F_TYPE_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Step.Step_Execute.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fwvvmafunct6.FWVV_VNMSAC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wvxfunct6.WVX_VADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WRS.inj	LeanRV64D.Defs	documented	
+LeanRV64D.InterruptType.I_M_Software.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVVMTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.fvvmafunct6.FVV_VNMADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.read_kind.Read_RISCV_acquire.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLI_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.biop.BNEI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.XenvcfgCbieReservedBehavior.Xenvcfg_ClearPermissions.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr8.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CTZW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zvkg.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mmfunct6.MM_VMXNOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.CSRCheckResult.CSR_Illegal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVFMTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FLW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.CLZ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvfunct6.MVV_VAADDU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rfvvfunct6.FVV_VFREDUSUM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FF_TYPE_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VROR_VI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.nextPC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTE_Check.PTE_Check_Failure.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mcountinhibit.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VREV8_V.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_M_EnvCall.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.mconfigptr.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_op_x_S.FMV_X_W.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ISA_Format.DeviceTree_ISA_Extensions.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxcmpfunct6.VXCMP_VMSLE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RFWVVTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.AES32ESMI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vifunct6.VI_VSADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Sv48.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZVWABDATYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.cur_privilege.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.VectorHalf.Low.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rmvvfunct6.MVV_VREDMINU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VWSLL_VI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FROUNDNX_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_f_op_D.FMAX_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_NTL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SRET.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvknhb.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.PAUSE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.LOAD.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Ext_CSR_Check_Failure.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFWMACCBF16_VV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SFENCE_W_INVAL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvmfunct6.VVM_VMADC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FeatureEnabledResult.FEATURE_ILLEGAL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUNDNX_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_Fetch_GPage_Fault.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZIMOP_MOP_RR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLTQ_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.f8.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LD.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_rm_op_H.FADD_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.htif_exit_code.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mem_payload.ShadowStack.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_RM_TYPE_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.vtype.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SH.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.wvvfunct6.WVV_VWMUL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLEQ_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NISTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.rfvvfunct6.FVV_VFREDMIN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MASKTYPEV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.PointerMaskingMode.PMM_Disabled.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.PAUSE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_FLW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f18.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvfmafunct6.VF_VMSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_x_op_D.FLT_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFIRST_M.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VCPOP_M.inj	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Output.mk.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUND_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VIOTA_M.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FSD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_madd_op_H.FMSUB_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCLZ_V.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PM_Ext.PM_SMMPM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zhinx.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FflagsDirtyPolicy.Fflags_Dirty_Instruction.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMVH_X_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.xRET_type.sRET.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.GlobalMisalignedExceptions.mk.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SM4KS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.stateen_bit.STATEEN_SRMCFG.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvmsfunct6.VVMS_VADC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rop.SLT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.brop_zbs.BSET.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.Store.inj	LeanRV64D.Defs	documented	
+LeanRV64D.cregidx.Cregidx.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PmpWriteOnlyReservedBehavior.PMP_ClearPermissions.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvffunct6.VF_VSGNJ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rop.SLL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x15.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Fetch_GPage_Fault.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_bin_op_f_S.FMAX_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mhpmevent.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FF_TYPE_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.WMVVTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDI16SP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.TLB_Entry.mk.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFWMACCBF16_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Software_Check_Code.SWC_SHADOW_STACK_FAULT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fwvvfunct6.FWVV_VMUL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_MV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.SATPMode.Bare.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zcmop.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ORCB.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXMCTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vvfunct6.VV_VXOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Trap.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUND_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f13.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxcmpfunct6.VXCMP_VMSLT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PmpAddrMatchType.NA4.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.nifunct6.NI_VNCLIP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NITYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.x22.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mmfunct6.MM_VMNAND.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PmpAddrMatchType.TOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Load_Page_Fault.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SINVAL_VMA.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SLLIUW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.NVTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_LHU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr12.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VVTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SSPUSH.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.x13.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.cbop_zicbom.CBO_CLEAN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.IllegalVtypeReservedBehavior.IllegalVtype_Illegal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SUB.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.fwvvmafunct6.FWVV_VMSAC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fwvfmafunct6.FWVF_VNMSAC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.DIVW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES32ESI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESEF.inj	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.Store.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_MADD_TYPE_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_SSPOPCHK.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.JALR.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SIG0L.inj	LeanRV64D.Defs	documented	
+LeanRV64D.HartState.HART_ACTIVE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.sepc.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zknd.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vregno.Vregno.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.htif_tohost.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxfunct6.MVX_VMULHU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NVSTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.nxsfunct6.NXS_VNSRL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Architecture.RV32.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.pma_check_opts.mk.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rfwvvfunct6.FVV_VFWREDOSUM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.write_kind.Write_RISCV_conditional.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.EBREAK.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.exception.Error_reserved_behavior.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SSPUSH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CPOPW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxmafunct6.MVX_VMACC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvmafunct6.MVV_VMACC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.rmvvfunct6.MVV_VREDSUM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extop_zbb.ZEXTH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.UNZIP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES32ESI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Ext_ControlAddr_Check_Failure.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vxmfunct6.VXM_VMADC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.ExecuteAs.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.cfregidx.Cfregidx.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zve64f.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_MV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zfhmin.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMVSX.inj	LeanRV64D.Defs	documented	
+LeanRV64D.brop_zbb.MINU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFWUNARY0.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mseccfg.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVFTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vfnunary0.FNV_CVT_F_X.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VWSLL_VV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Svade.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Privileged_ISA_Version.Privileged_ISA_1_11.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FLD.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.fvffunct6.VF_VSLIDE1UP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvcmpfunct6.VVCMP_VMSLT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SRAI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PM_Ext.PM_SMNPM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VIMSTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSETVLI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.nvfunct6.NV_VNCLIPU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.TrapCause.Interrupt.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FMINM_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.cfregidx.Cfregidx.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_madd_op_H.FNMADD_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHIFTIOP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mstateen1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LH.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.vl.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SFENCE_W_INVAL.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.rmvvfunct6.MVV_VREDOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWVFMATYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Step.Step_Pending_Interrupt.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zvfhmin.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CTZW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VROL_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SIG1L.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vmlsop.VLM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvcmpfunct6.VVCMP_VMSEQ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_Invalid_Addr.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxfunct6.MVX_VSLIDE1UP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVXMATYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_SEXT_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Step.Step_Pending_Interrupt.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFWCVTBF16_F_F_V.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.physaddr.Physaddr.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.rvfi_inst_data.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExtStatus.Off.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vlewidth.VLE16.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.amoop.AMOMAXU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fwvvmafunct6.FWVV_VNMACC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_X_TYPE_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.bop.BEQ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_EBREAK.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Sv39.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLI_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.wvfunct6.WV_VSUBU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESDF.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FENCE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.PmpAddrMatchType.NAPOT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVXMATYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.PmpWriteOnlyReservedBehavior.PMP_Fatal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RMVVTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Svrsw60t59b.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_Invalid_Addr.inj	LeanRV64D.Defs	documented	
+LeanRV64D.mul_op.mk.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.seed_opst.BIST.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LDSP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fwvvfunct6.FWVV_VSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CPOP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VVMTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_JAL.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vimcfunct6.VIMC_VMADC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxfunct6.MVX_VSLIDE1DOWN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWVFTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vifunct6.VI_VSRA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PMA_Region.mk.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESDF.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.nvsfunct6.NVS_VNSRA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCTZ_V.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.exception.Error_internal_error.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VSRA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvl32b.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFNCVTBF16_F_F_W.inj	LeanRV64D.Defs	documented	
+LeanRV64D.regno.Regno.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_SAMO_Access_Fault.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.fvvmfunct6.FVVM_VMFNE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Fetch_Access_Fault.inj	LeanRV64D.Defs	documented	
+LeanRV64D.uop.AUIPC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_xf_op_H.FCVT_H_L.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CSRImm.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.rop.AND.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBB_EXTOP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.vr28.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA256SIG1.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.zicondop.CZERO_NEZ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_X_TYPE_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.UNZIP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vmlsop.VSM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr18.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.cbop_zicbom.CBO_INVAL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDI16SP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.JALR.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FMVH_X_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vxfunct6.VX_VSADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.amoop.AMOADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxfunct6.MVX_VREMU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FF_TYPE_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vimfunct6.VIM_VMADC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VANDN_VX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLZ.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VSLL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFMERGE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvfunct6.MVV_VASUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMINM_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.fvvmfunct6.FVVM_VMFLT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VLSSEGTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.pte_check_failure.PTE_Ext_Failure.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FROUND_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WVVTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchBytes_Result.FetchBytes_Ext_Error.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFWCVTBF16_F_F_V.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Phys_Mem_Access_Info.mk.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vfwunary0.FWV_CVT_XU_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvkn.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMVP_D_X.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zbb.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64KS1I.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.InstructionFetch.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_madd_op_D.FNMADD_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLMUL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_No_Permission.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VVTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.vr14.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_f_op_D.FMIN_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.RV32ZdinxOddRegisterReservedBehavior.Zdinx_Fatal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA256SIG1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vfunary1.FVV_VREC7.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_f_op_H.FSGNJN_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSHA2MS_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXSG.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_No_Access.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.JAL.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr15.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVVMATYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zicbop.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VVCMPTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VREV8_V.inj	LeanRV64D.Defs	documented	
+LeanRV64D.bropw_zbb.ROLW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxfunct6.MVX_VASUBU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxfunct6.MVX_VDIV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ORCB.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zvl512b.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_AND.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.bop.BLTU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f30.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FSDSP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDI16SP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.sig_seip.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Retire_Success.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHIFTIWOP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LHU.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_madd_op_D.FNMSUB_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCLZ_V.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zfh.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VBREV_V.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.AMO.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WVXTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VBREV8_V.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_Fetch_Page_Fault.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VSSSEGTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMVRTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mimpid.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_JAL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLZW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_un_rm_xf_op_D.FCVT_D_LU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vfnunary0.FNV_CVT_RTZ_X_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WRS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WVTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_FSDSP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VGMUL_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXMSTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMINM_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FCVT_S_BF16.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.cacheop.CB_zero.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VGHSH_VV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vxfunct6.VX_VSRL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.brop_zbs.BCLR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvfunct6.MVV_VREMU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wmvvfunct6.WMVV_VWMACCSU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VITYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.rfvvfunct6.FVV_VFREDOSUM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_S_EnvCall.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.nxfunct6.NX_VNCLIPU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvfunct6.MVV_VAADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fwvffunct6.FWVF_VMUL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VID_V.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VBREV_V.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMSIF_M.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.minstret.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTE_Check.PTE_Check_Failure.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vfwunary0.FWV_CVT_RTZ_X_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVVTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZICOND_RTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.pc_reset_address.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMVH_X_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLI_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SRET.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.CSRAccessType.CSRWrite.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mhpmcounter.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSETVL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_BNEZ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_ff_op_D.FSQRT_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vextfunct6.VEXT4_ZVF4.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VISG.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExecutionResult.Virtual_Instruction.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_rm_op_S.FDIV_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vicmpfunct6.VICMP_VMSLEU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_BEQZ.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.write_kind.Write_RISCV_release.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExtContextPolicy.ExtContext_Off.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MRET.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_RM_TYPE_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vvcmpfunct6.VVCMP_VMSNE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMINM_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvfmfunct6.VFM_VMFGT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VICMPTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SDSP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Reserved_16.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.exception.Error_not_implemented.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.stateen_bit.STATEEN_ENVCFG.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wvfunct6.WV_VADDU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLMULR.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_un_rm_xf_op_D.FCVT_D_L.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvmafunct6.FVV_VMACC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.pma_check_opts.mk.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VIMSTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.CSRReg.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Load_Access_Fault.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.regno.Regno.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Ssu64xl.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCLMUL_VX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wvfunct6.WV_VADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FX_TYPE_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VROL_VX.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.MemoryAccessType.InstructionFetch.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA256SIG0.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fvvfunct6.FVV_VMIN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MOVETYPEX.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExecutionResult.Ext_DataAddr_Check_Failure.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NXSTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VLSEGFFTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLTQ_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Supm.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Reservability.RsrvNone.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvffunct6.VF_VMUL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWVFTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_SAMO_Access_Fault.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VSSRL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.sync_exception.mk.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Svadu.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FSD.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fwvfmafunct6.FWVF_VMSAC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.InterruptType.I_M_External.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Extension.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VSSRL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ISA_Format.Canonical_Lowercase.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Software_Check.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.sscratch.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxmsfunct6.VXMS_VADC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_rm_op_D.FADD_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.amoop.AMOAND.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_JR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zihintntl.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_BNEZ.inj	LeanRV64D.Defs	documented	
+LeanRV64D.TLB_Entry.mk.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Ssnpm.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FCVT_S_BF16.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_fx_op_H.FCVT_WU_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxfunct6.MVX_VMULH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VIOTA_M.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VMSOF_M.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SHA512SIG0H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VLRETYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.MRET.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Reserved_17.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vifunct6.VI_VSSRL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SSPOPCHK.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Fetch_Addr_Align.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WVTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_F_TYPE_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.misaligned_exception.AlignmentException.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_MUL.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vxmfunct6.VXM_VMSBC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.seed_opst.WAIT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x7.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VABS_V.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.f14.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.amoop.AMOMAX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SIG1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x2.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wvvfunct6.WVV_VSUBU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SFENCE_W_INVAL.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VROL_VX.inj	LeanRV64D.Defs	documented	
+LeanRV64D.breakpoint_cause.Brk_Hardware.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zbkb.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.nxfunct6.NX_VNCLIP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VLSEGFFTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.CacheAccess.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.XtvecModeReservedBehavior.Xtvec_Ignore.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADD.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.mvendorid.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.rvfi_mem_data.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.Atomic.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.write_kind.Write_RISCV_strong_release.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr5.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFWMACCBF16_VF.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_VS_EnvCall.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SSRDP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SHA256SUM0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESEM.inj	LeanRV64D.Defs	documented	
+LeanRV64D.mmfunct6.MM_VMANDN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLTQ_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.F_MADD_TYPE_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_f_op_H.FMAX_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.rvfi_mem_data_present.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_F_TYPE_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FMAXM_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_SAMO_GPage_Fault.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSETVLI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTE_Check.PTE_Check_Failure.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VAESZ_VS.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RORIW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.UTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vifunct6.VI_VSADDU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvfmfunct6.VFM_VMFGE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SSPOPCHK.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.biop_zbs.BCLRI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RTYPEW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zibi.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.rvfi_instruction.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.write_kind.Write_RISCV_conditional_release.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWFTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VICMPTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_Reserved_16.inj	LeanRV64D.Defs	documented	
+LeanRV64D.wmvxfunct6.WMVX_VWMACCU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDIW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_F_TYPE_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.page_based_mem_type.PBMT_PMA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.visgfunct6.VI_VRGATHER.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFNUNARY0.inj	LeanRV64D.Defs	documented	
+LeanRV64D.InterruptType.I_M_Timer.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchBytes_Result.FetchBytes_Exception.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.wrsop.WRS_STO.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_op_f_S.FSGNJ_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Ext_DataAddr_Check_Failure.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLEQ_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SIG0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Ext_XRET_Priv_Failure.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVVMATYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.cbop_zicbom.CBO_FLUSH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f7.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLEQ_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_SD.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SM4KS.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_XOR.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExecutionResult.ExecuteAs.inj	LeanRV64D.Defs	documented	
+LeanRV64D.barrier_kind.Barrier_RISCV_r_w.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_NOP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fwffunct6.FWF_VSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESZ_VS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_fx_op_D.FCVT_W_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.barrier_kind.Barrier_RISCV_rw_w.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.LoadReserved.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ZEXT_W.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.CacheAccess.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZICBOM.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.mcyclecfg.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Illegal_Instr.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFWUNARY0.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.FetchBytes_Result.FetchBytes_Exception.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vfwunary0.FWV_CVT_X_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_op_f_S.FSGNJX_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.maskfunct3.VV_VMERGE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.zvk_vsm4r_funct6.ZVK_VSM4R_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_J.inj	LeanRV64D.Defs	documented	
+LeanRV64D.CSRCheckResult.CSR_Illegal.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.WVTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VBREV_V.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Sv32.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.zvk_vaesdm_funct6.ZVK_VAESDM_VS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x21.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SM3P0.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.ZBKB_PACKW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zvkb.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.cregidx.Cregidx.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.InterruptType.I_S_Timer.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchResult.F_Ext_Error.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vifunct6.VI_VADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUNDNX_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.JAL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zicbom.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SIG0.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.wmvxfunct6.WMVX_VWMACCUS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64KS2.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zicond.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.barrier_kind.Barrier_RISCV_rw_r.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VROR_VI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NXTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SEXT_B.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.MVVTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x10.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_XF_TYPE_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Ext_DataAddr_Check.Ext_DataAddr_Error.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FLTQ_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.biop.BEQI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SFENCE_INVAL_IR.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Privilege.Machine.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.sopw.SRLIW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchBytes_Result.FetchBytes_Success.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_un_rm_fx_op_H.FCVT_L_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_XF_TYPE_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvksc.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBA_RTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_fx_op_S.FCVT_WU_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VMIN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FcsrRmReservedBehavior.Fcsr_RM_Fatal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wmvvfunct6.WMVV_VWMACCU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FLD.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x5.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_f_op_H.FMIN_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUNDNX_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LDSP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.mvvfunct6.MVV_VREM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Ziccamoa.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RFVVTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSXSEGTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.wvxfunct6.WVX_VSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FCVTMOD_W_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_FSW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBB_RTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FLW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NVSTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.hart_state.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.rvfi_int_data.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.STORE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_PTE_Needs_Update.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.checked_cbop.CBOP_INVAL_INVAL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvcmpfunct6.VVCMP_VMSLE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VIMTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.rounding_mode.RM_RDN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vlewidth.VLE8.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RTYPEW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLMULR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FMAXM_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Extension.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f10.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTE_Check.PTE_Check_Success.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LBU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.hstateen2.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMAXM_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FLEQ_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.mvxfunct6.MVX_VMUL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CSRReg.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vifunct6.VI_VXOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Enter_Wait.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.tlb.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SIG1H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.STORE_FP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vxfunct6.VX_VSMUL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_op_f_S.FMIN_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWVVTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_op_f_S.FSGNJN_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.REMW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AMO.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLZW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x25.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.LPAD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vimsfunct6.VIMS_VADC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBKB_RTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.vr13.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.ExecuteAs.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x4.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.option.None.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.zvk_vaesdm_funct6.ZVK_VAESDM_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vifunct6.VI_VRSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMINM_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FSWSP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Virtual_Instr.inj	LeanRV64D.Defs	documented	
+LeanRV64D.AtomicSupport.AMOLogical.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.sstateen2.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Svpbmt.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SB.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.vr4.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVXMATYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vfwunary0.FWV_CVT_F_X.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ropw.SUBW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxfunct6.MVX_VAADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MRET.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VVMSTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLMUL.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VGHSH_VV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SUBW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_ff_op_H.FCVT_S_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZICBOZ.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_SSPUSH.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SRET.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.RORI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.CSRCheckResult.CSR_Illegal.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VSMUL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSRETYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvfunct6.MVV_VMULH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FENCE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LD.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.ZBB_RTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vregidx.Vregidx.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VSSRA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64KS1I.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_F_TYPE_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.fwvvfunct6.FWVV_VADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VLXSEGTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.fregidx.Fregidx.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VMVSX.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_AND.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VROR_VX.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.UTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.MOVETYPEV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Fetch_Access_Fault.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.fvffunct6.VF_VADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_MADD_TYPE_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FSDSP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Splittability.CannotSplit.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_F_TYPE_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr6.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SUM1.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.FetchResult.F_Error.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RFWVVTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvfbfmin.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zicntr.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f24.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SSPOPCHK.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFUNARY1.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Phys_Mem_Access_Info.mk.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.agtype.UNDISTURBED.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA256SIG1.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_X_TYPE_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.mul_op.mk.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fvfmfunct6.VFM_VMFLT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvfunct6.FVV_VSGNJX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.nisfunct6.NIS_VNSRA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64DS.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zvabd.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.cacheop.CB_prefetch.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_Illegal_Instr.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_ZEXT_B.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zvl128b.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr23.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RFVVTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.FetchResult.F_Ext_Error.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_AND.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZVKSM4RTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCPOP_M.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSSEGTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVXTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.float_class.float_class_qnan.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vifunct6.VI_VSSRA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.csrop.CSRRW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ropw.SRAW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCLMULH_VX.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.brop_zbb.MIN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxmafunct6.MVX_VNMSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvfunct6.MVV_VMUL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.GlobalMisalignedExceptions.mk.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VLSEGTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.cbop_zicbop.PREFETCH_W.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.zvk_vsm4r_funct6.ZVK_VSM4R_VS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES32DSI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.sig_meip.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Ext_CSR_Check_Failure.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MASKTYPEV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.indexed_mop.INDEXED_ORDERED.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_SAMO_Addr_Align.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMSOF_M.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFUNARY1.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.F_UN_RM_FX_TYPE_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VIMTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_X_TYPE_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LDSP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.F_BIN_F_TYPE_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.bop.BGE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.CacheAccess.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VIMCTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64ES.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.brop_zbb.XNOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Output.mk.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VFMVSF.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADDI4SPN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VGMUL_VV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZICBOP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.PTW_Error.PTW_PTE_Needs_Update.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SIG0H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Software_Check.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_JR.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RFVVTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.checked_cbop.CBOP_ILLEGAL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Enter_Wait.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_MUL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x16.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.WaitReason.WAIT_WFI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Virtual_Instruction.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SUBW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_LUI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Ext_DataAddr_Check.Ext_DataAddr_OK.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VSRETYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FWVFMATYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUNDNX_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.HartState.HART_ACTIVE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.F_UN_X_TYPE_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VWSLL_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.regidx.Regidx.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.MUL.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_RM_TYPE_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MOVETYPEV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SUM1R.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fwffunct6.FWF_VADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VLRETYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr2.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VSSUBU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.LOAD_FP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.x6.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_SAMO_Addr_Align.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.SWCheckCodes.LANDING_PAD_FAULT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr9.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MOVETYPEV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VFIRST_M.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VVMCTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.TLB_Entry.mk.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.wvvfunct6.WVV_VADDU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvffunct6.VF_VMAX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VBREV8_V.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SIG1.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VMVRTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Sstvecd.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchResult.F_Base.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCLMUL_VX.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.PAUSE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Reserved_19.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.NVTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.Atomic.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VMINU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x17.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VRGATHER.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WVXTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f2.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUND_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_bin_x_op_H.FLE_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.LOADRES.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.PMA.mk.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.sopw.SRAIW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VEXTTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SRAI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_X_TYPE_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVXTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.InterruptType.I_VS_Software.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VVMTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.misaligned_exception.AccessFault.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxsgfunct6.VX_VSLIDEUP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SM4ED.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FCVT_S_BF16.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUNDNX_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_A.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCPOP_V.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SHA512SIG0L.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.MULW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.AES32DSMI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.pte_check_failure.PTE_No_Access.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_MADD_TYPE_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.zvabd_vwabda_func6.VV_VWABDA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWVFTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxcmpfunct6.VXCMP_VMSGTU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.rvfi_int_data_present.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.XipReadType.IncludePlatformInterrupts.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_rm_op_H.FDIV_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.JALR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wxfunct6.WX_VSUBU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZIMOP_MOP_R.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSETVL.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.mvxfunct6.MVX_VMULHSU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SSPOPCHK.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.FetchResult.F_Base.inj	LeanRV64D.Defs	documented	
+LeanRV64D.PTE_Check.PTE_Check_Success.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.AES64IM.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fwvfunct6.FWV_VADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LWSP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vfnunary0.FNV_CVT_ROD_F_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vextfunct6.VEXT2_ZVF2.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.htif_payload_writes.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Ext_XRET_Priv_Failure.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ILLEGAL.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ZEXT_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_TYPE_F_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64ES.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VMIN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxmcfunct6.VXMC_VMADC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FWVFMATYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA256SUM0.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Phys_Mem_Access_Info.mk.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.OOBVstartReservedBehavior.Vstart_Illegal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.float_class.float_class_negative_normal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_madd_op_S.FNMSUB_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvfunct6.FVV_VMAX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CTZ.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.ssp.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f4.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.regidx.Regidx.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESKF1_VI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXCMPTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_MADD_TYPE_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.STORECON.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.scounteren.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Signedness.Signed.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZVABDTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.XtvecModeReservedBehavior.Xtvec_Fatal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFWMACCBF16_VV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fvffunct6.VF_VSLIDE1DOWN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vfnunary0.FNV_CVT_XU_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FLWSP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.pte_check_failure.PTE_Ext_Failure.inj	LeanRV64D.Defs	documented	
+LeanRV64D.rfvvfunct6.FVV_VFREDMAX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxfunct6.MVX_VASUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mmfunct6.MM_VMXOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SSAMOSWAP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_SD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.FetchBytes_Result.FetchBytes_Ext_Error.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vifunct6.VI_VAND.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mip.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBB_RTYPEW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.rmvvfunct6.MVV_VREDAND.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Load_GPage_Fault.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FLEQ_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_madd_op_D.FMSUB_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MOVETYPEI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBB_EXTOP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mcycle.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZICBOP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ECALL.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.STORE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VITYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Step.Step_Pending_Interrupt.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSM3ME_VV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FENCE_TSO.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.AtomicSupport.AMOCASD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vstart_class.VSTART_SCALAR_MOVE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_No_Permission.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMSBF_M.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLMULH.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VISG.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_fx_op_D.FCVT_L_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_TYPE_X_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_xf_op_D.FCVT_D_WU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zcb.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_xf_op_S.FCVT_S_W.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.wvxfunct6.WVX_VWMULSU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.SATPMode.Sv57.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.Load.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryRegionType.IOMemory.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_fx_op_D.FCVT_LU_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Sstc.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.cbie.CBIE_ILLEGAL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ANDI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.x27.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FMVP_D_X.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RORI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_op_x_S.FLE_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Fetch_Addr_Align.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.vr27.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.page_based_mem_type.PBMT_NC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_fx_op_H.FCVT_LU_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.REM.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fwvffunct6.FWVF_VADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NITYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvmafunct6.FVV_VNMACC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SRAI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.vr10.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Fetch_Access_Fault.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.LOADRES.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES32ESI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.virtaddr.Virtaddr.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvfbfwma.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64KS2.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.cacheop.CB_manage.inj	LeanRV64D.Defs	documented	
+LeanRV64D.read_kind.Read_RISCV_reserved_strong_acquire.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Load_Access_Fault.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vstart_class.VSTART_ARITH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zicclsm.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VROR_VV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.vstart.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FLDSP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_VS_EnvCall.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VLSEGFFTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VCLMULH_VV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.PointerMaskingMode.PMM_Reserved.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZICOND_RTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_No_Access.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSETIVLI.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Breakpoint.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64DS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_TYPE_F_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.cacheop.CB_prefetch.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_x_op_D.FLE_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FSWSP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ropw.SRLW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VVTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_rm_op_D.FDIV_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZIMOP_MOP_R.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zbs.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zabha.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zksed.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.htif_cmd_write.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Ext_DataAddr_Check_Failure.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.rop.SUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.iop.SLTIU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_XF_TYPE_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMVSX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUNDNX_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.iop.XORI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.float_class.float_class_positive_normal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vfnunary0.FNV_CVT_RTZ_XU_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SUM1.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_BEQZ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VANDN_VX.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_un_x_op_H.FCLASS_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_M_EnvCall.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zve32f.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.zvk_vaesdf_funct6.ZVK_VAESDF_VS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.float_class.float_class_negative_zero.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.sop.SRLI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Step.Step_Waiting.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f12.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Ziccamoc.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvmafunct6.FVV_VNMSAC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VANDN_VV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.vr16.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ZEXT_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBS_IOP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.wmvvfunct6.WMVV_VWMACC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MULW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.cbie.CBIE_EXEC_FLUSH.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.visgfunct6.VI_VSLIDEUP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SSPUSH.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Za64rs.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SM3P1.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.f_bin_rm_op_H.FSUB_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.XPERM8.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvl256b.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_XF_TYPE_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.FeatureEnabledResult.FEATURE_VIRTUAL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SSPOPCHK.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vfnunary0.FNV_CVT_F_XU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FENCE_TSO.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBS_RTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VFWMACCBF16_VF.inj	LeanRV64D.Defs	documented	
+LeanRV64D.IllegalVtypeReservedBehavior.IllegalVtype_Fatal.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ropw.SLLW.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.cur_inst.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64DSM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VROR_VI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.mvxmafunct6.MVX_VNMSAC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_No_Permission.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NISTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zfa.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SIG0L.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vregidx.Vregidx.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.F_BIN_RM_TYPE_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FX_TYPE_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.PM_Ext.PM_SSNPM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBKB_RTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x8.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64DSM.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.FflagsDirtyPolicy.Fflags_Dirty_Flag.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SDSP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVVCOMPRESS.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SM4ED.inj	LeanRV64D.Defs	documented	
+LeanRV64D.MemoryAccessType.StoreConditional.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SEXT_B.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SSAMOSWAP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f3.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_rm_op_D.FSUB_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_fx_op_D.FCVT_WU_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MASKTYPEX.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Step.Step_Fetch_Failure.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_XF_TYPE_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vfwunary0.FWV_CVT_RTZ_XU_F.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSXSEGTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f20.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SUB.inj	LeanRV64D.Defs	documented	
+LeanRV64D.wvvfunct6.WVV_VWMULSU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vicmpfunct6.VICMP_VMSGTU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_ff_op_D.FCVT_D_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PMA.mk.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.NVTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxsgfunct6.VX_VRGATHER.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxcmpfunct6.VXCMP_VMSGT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESKF1_VI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SINVAL_VMA.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_XOR.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NXSTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.AtomicSupport.AMOSwap.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VLSSEGTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.HartState.HART_ACTIVE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.REV8.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fvfmfunct6.VFM_VMFNE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_XF_TYPE_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NTL.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.fvfmfunct6.VFM_VMFLE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FCVTMOD_W_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.option.Some.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vfunary1.FVV_VCLASS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Illegal_Instr.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUND_H.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMSIF_M.inj	LeanRV64D.Defs	documented	
+LeanRV64D.TrapCause.Exception.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_SRLI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.mtvec.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FLI_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VEXTTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FLI_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Privilege.VirtualSupervisor.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Step.Step_Execute.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.AES64IM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.virtaddr.Virtaddr.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.htif_done.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Load_Addr_Align.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.GlobalMisalignedExceptions.mk.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SM4KS.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SD.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.virtaddr.Virtaddr.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExecutionResult.Ext_XRET_Priv_Failure.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.ExceptionType.E_U_EnvCall.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.CSRAccessType.CSRReadWrite.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VREV8_V.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.scause.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVVMATYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Svinval.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SINVAL_VMA.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVVTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VFNCVTBF16_F_F_W.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCLMUL_VV.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VAESZ_VS.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Register.x1.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvfunct6.MVV_VMULHSU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FSW.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.F_UN_RM_FX_TYPE_D.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SFENCE_INVAL_IR.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.wvxfunct6.WVX_VADDU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.brop_zbb.MAXU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SLLI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.cfregidx.Cfregidx.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fvffunct6.VF_VRSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.sync_exception.mk.inj	LeanRV64D.Defs	documented	
+LeanRV64D.fvvfunct6.FVV_VSGNJ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RIVVTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.LOAD.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VSM4K_VI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.csrop.CSRRS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SWSP.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSSSEGTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.PointerMaskingMode.PMM_PMLEN_16.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.zvabd_vabd_func6.VV_VABD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVVMTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.STORECON.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.barrier_kind.Barrier_RISCV_w_rw.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VEXTTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.LOAD_FP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MUL.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.ZVABDTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.mvxfunct6.MVX_VAADDU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VLSEGTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSSSEGTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.BTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Step.Step_Ext_Fetch_Failure.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zama16b.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.XipReadType.ExcludePlatformInterrupts.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESEM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x11.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WVVTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_LHU.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Ext_DataAddr_Check.Ext_DataAddr_Error.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MASKTYPEV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_No_Access.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mtime.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MOVETYPEX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvfmafunct6.VF_VMACC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vregidx.Vregidx.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZICBOM.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_xf_op_S.FCVT_S_WU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Svvptc.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zfinx.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.VectorHalf.High.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FX_TYPE_S.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.float_bits.mk.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SSAMOSWAP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESKF2_VI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.CTZ.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.read_kind.Read_RISCV_reserved.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vvfunct6.VV_VSADD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_ff_op_D.FCVT_S_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.x12.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VITYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_U.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMVXS.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.fcsr.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_TYPE_X_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.zvk_vaesef_funct6.ZVK_VAESEF_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvxfunct6.MVX_VREM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.vr11.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvmafunct6.FVV_VMSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ZEXT_H.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.F_BIN_X_TYPE_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.physaddr.Physaddr.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fvvfunct6.FVV_VSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Ziccrse.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_XOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES32DSI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FSD.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.C_MV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.RTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_f_op_D.FSGNJN_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Load_GPage_Fault.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_un_rm_xf_op_H.FCVT_H_W.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXCMPTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VSETIVLI.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.WaitReason.WAIT_WRS_STO.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZICOND_RTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VSM3C_VI.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f15.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZVKSM4RTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.VMTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.SHIFTIOP.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Zicfiss.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FROUNDNX_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.PC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VXMSTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_madd_op_H.FNMSUB_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FCVT_BF16_S.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SIG1L.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.brop_zbb.MAX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.WXTYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.vector_support.Full.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VROL_VX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.bop.BLT.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.PTW_Error.PTW_PTE_Needs_Update.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.extension.Ext_Smmpm.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.pmpAddrMatch.PMP_NoMatch.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.minstret_increment.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MULW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f23.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mmfunct6.MM_VMOR.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VAESDM.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCLMULH_VX.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.float_bits.mk.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.rounding_mode.RM_DYN.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.REV8.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.PMAMisalignedExceptions.mk.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.sstateen0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VROR_VV.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SH.inj	LeanRV64D.Defs	documented	
+LeanRV64D.vvmsfunct6.VVMS_VSBC.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ZEXT_B.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFMVSF.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.TrapVectorMode.TV_Direct.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VCLZ_V.inj	LeanRV64D.Defs	documented	
+LeanRV64D.rop.SRL.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.fwvfunct6.FWV_VSUB.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FVFMATYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.PTE_Check.PTE_Check_Success.inj	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_f_op_H.FSGNJ_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZVKSHA2TYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_SWSP.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VFUNARY0.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_ADD.inj	LeanRV64D.Defs	documented	
+LeanRV64D.barrier_kind.Barrier_RISCV_w_w.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vector_support.Float_double.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zkne.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zvl64b.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VIMSTYPE.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f16.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.NTL.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.BREV8.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.Register.mideleg.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vxfunct6.VX_VSADDU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mul_op.mk.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.zvabd_vwabda_func6.VV_VWABDAU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Ssstateen.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_UN_RM_FX_TYPE_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Load_GPage_Fault.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZBB_RTYPEW.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VANDN_VV.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.InterruptType.I_VS_Timer.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.ZICBOM.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_madd_op_H.FMADD_H.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.pmpAddrMatch.PMP_Match.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.C_FLD.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.F_BIN_RM_TYPE_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.FCVT_BF16_S.inj	LeanRV64D.Defs	documented	
+LeanRV64D.Register.f26.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.VMVXS.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Privileged_ISA_Version.Privileged_ISA_1_12.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.vfunary1.FVV_VRSQRT7.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.mvvfunct6.MVV_VDIVU.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Sv57.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.CLMULR.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MMTYPE.inj	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.MVVMATYPE.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.instruction.FMINM_D.inj	LeanRV64D.Defs	documented	
+LeanRV64D.ExceptionType.E_Load_Page_Fault.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.SATPMode.Sv32.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zknh.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.f_bin_f_op_D.FSGNJX_D.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.SHA512SUM1R.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.RISCV_strong_access.mk.inj	LeanRV64D.Defs	documented	
+LeanRV64D.extension.Ext_Zbc.sizeOf_spec	LeanRV64D.Defs	documented	
+LeanRV64D.instruction.AES64KS1I.injEq	LeanRV64D.Defs	documented	propext
+LeanRV64D.Functions.is_hstateen_accessible.eq_def	LeanRV64D.PlatformConfig	documented	propext,Quot.sound,Classical.choice,sys_enable_experimental_extensions
+LeanRV64D.Functions.virtual_memory_supported.eq_def	LeanRV64D.PlatformConfig	documented	propext,Quot.sound,Classical.choice,sys_enable_experimental_extensions
+LeanRV64D.Functions.currentlyEnabled.eq_def	LeanRV64D.PlatformConfig	documented	propext,Quot.sound,Classical.choice,sys_enable_experimental_extensions
+LeanRV64D.Functions.get_xLPE.eq_def	LeanRV64D.PlatformConfig	documented	propext,Quot.sound,Classical.choice,sys_enable_experimental_extensions
+LeanRV64D.Functions.is_sstateen_accessible.eq_def	LeanRV64D.PlatformConfig	documented	propext,Quot.sound,Classical.choice,sys_enable_experimental_extensions
+LeanRV64D.Functions.is_zfinx_enabled_by_stateen.eq_def	LeanRV64D.PlatformConfig	documented	propext,Quot.sound,Classical.choice,sys_enable_experimental_extensions
+LeanRV64D.Functions.check_stateen_bit.eq_def	LeanRV64D.PlatformConfig	documented	propext,Quot.sound,Classical.choice,sys_enable_experimental_extensions
+LeanRV64D.Functions.get_sstateen.eq_def	LeanRV64D.PlatformConfig	documented	propext,Quot.sound,Classical.choice,sys_enable_experimental_extensions
+LeanRV64D.Functions.get_hstateen.eq_def	LeanRV64D.PlatformConfig	documented	propext,Quot.sound,Classical.choice,sys_enable_experimental_extensions
+LeanRV64D.Functions.hartSupports.eq_def	LeanRV64D.PlatformConfig	documented	propext,Classical.choice,Quot.sound,sys_enable_experimental_extensions
+LeanRV64D.sailTryCatch.eq_1	LeanRV64D.SpecializationV1	documented	propext,Quot.sound
+LeanRV64D.sailThrow.eq_1	LeanRV64D.SpecializationV1	documented	propext,Quot.sound
+LeanRV64D.Functions.pt_walk.eq_def	LeanRV64D.Vmem	documented	propext,Quot.sound,Classical.choice,sys_enable_experimental_extensions

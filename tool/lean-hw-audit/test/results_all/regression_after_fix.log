@@ -1,0 +1,14 @@
+Auditing 62 modules in $ROOT/artifacts/lambda-hdl (one Lean process at a time)
+{"counts": {"kernel": 304, "bv_decide": 0, "native_decide": 0, "custom_axiom": 0, "kernel_skipped": 0, "sorry": 0}, "runtime_seconds": 74.4, "exit_code": 0}
+lambda-hdl documented: EXACT AGREEMENT (74.455s)
+  theorem-level comparison: 0 differences; 38 cross-checks, 0 mismatches
+Auditing 22 modules in $ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean (one Lean process at a time)
+{"counts": {"kernel": 227, "bv_decide": 0, "native_decide": 0, "custom_axiom": 0, "kernel_skipped": 0, "sorry": 0}, "runtime_seconds": 86.815, "exit_code": 0}
+kaufmann_saccomani documented: EXACT AGREEMENT (86.881s)
+  theorem-level comparison: 0 differences; 18 cross-checks, 0 mismatches
+Auditing 150 modules in $ROOT/artifacts/LNSym (one Lean process at a time)
+{"counts": {"kernel": 2696, "bv_decide": 196, "native_decide": 1, "custom_axiom": 0, "kernel_skipped": 0, "sorry": 14}, "runtime_seconds": 112.63, "exit_code": 1}
+LNSym documented: EXACT AGREEMENT (112.723s)
+LNSym supplemental: EXACT AGREEMENT (112.723s)
+  theorem-level comparison: 0 differences; 162 cross-checks, 0 mismatches
+exit 0

@@ -1,0 +1,68 @@
+{
+  "classification_and_scanner": "passed",
+  "error_exits": [
+    {
+      "args": [],
+      "exit_code": 3
+    },
+    {
+      "args": [
+        "artifacts/lambda-hdl",
+        "--jobs",
+        "3"
+      ],
+      "exit_code": 3
+    },
+    {
+      "args": [
+        "artifacts/lambda-hdl",
+        "--modules",
+        "Missing",
+        "--out",
+        "tools/lean-hw-audit/test/error-output"
+      ],
+      "exit_code": 3
+    }
+  ],
+  "fixture_results": {
+    "conflict": {
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 2,
+        "kernel": 0,
+        "kernel_skipped": 0,
+        "native_decide": 0,
+        "sorry": 0
+      },
+      "exit_code": 1,
+      "runtime_seconds": 58.903
+    },
+    "native": {
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 0,
+        "kernel": 0,
+        "kernel_skipped": 0,
+        "native_decide": 1,
+        "sorry": 0
+      },
+      "exit_code": 2,
+      "runtime_seconds": 39.966
+    },
+    "weak": {
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 1,
+        "kernel": 0,
+        "kernel_skipped": 1,
+        "native_decide": 1,
+        "sorry": 1
+      },
+      "exit_code": 1,
+      "runtime_seconds": 36.273
+    }
+  },
+  "passed": true,
+  "python": "3.6.8 (default, Oct 15 2026, 01:28:52) \n[GCC 8.5.0 20210514 (Red Hat 8.5.0-29)]",
+  "recorded_fixture_verification": "passed"
+}

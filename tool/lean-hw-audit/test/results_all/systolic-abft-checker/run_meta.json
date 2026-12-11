@@ -1,0 +1,26 @@
+{
+  "olean_compile": {
+    "exit": 0,
+    "seconds": 22.251,
+    "command": "lean -j2 -o <results_all>/systolic-abft-checker-olean/AbftChecker.olean AbftChecker.lean"
+  },
+  "project": "systolic-abft-checker",
+  "exit_code": 0,
+  "wall_seconds": 25.195,
+  "modules": 1,
+  "documented_modules": 1,
+  "command": [
+    "/usr/bin/python3",
+    "-B",
+    "$ROOT/tools/lean-hw-audit/lean_hw_audit.py",
+    "$ROOT/artifacts/systolic-abft-checker/lean",
+    "--modules",
+    "AbftChecker",
+    "--extra-path",
+    "$ROOT/tools/lean-hw-audit/test/results_all/systolic-abft-checker-olean",
+    "--out",
+    "$ROOT/tools/lean-hw-audit/test/results_all/systolic-abft-checker",
+    "--jobs",
+    "2"
+  ]
+}

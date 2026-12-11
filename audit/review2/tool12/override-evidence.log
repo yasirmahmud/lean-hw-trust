@@ -1,0 +1,16 @@
+theorem Com.recAux'_eq.{u} : ∀ {d : Dialect} [inst : DialectSignature d] {eff : EffectKind} {t : List d.Ty}
+  {motive : {Γ : Ctxt d.Ty} → Com d Γ eff t → Sort u}, Com.recAux' = Com.rec' :=
+fun {d} [DialectSignature d] {eff} {t} {motive} =>
+  funext fun rets =>
+    funext fun var =>
+      funext fun Γ =>
+        funext fun com =>
+          Com.rec' (fun {Γ} v => of_eq_true (eq_self (rets v)))
+            (fun {Γ} {u} e body a =>
+              of_eq_true
+                (Eq.trans
+                  (congrArg (fun x => var e body x = var e body (Com.rec' (fun {Γ} => rets) (fun {Γ} {u} => var) body))
+                    a)
+                  (eq_self (var e body (Com.rec' rets var body)))))
+            com
+'Com.recAux'_eq' depends on axioms: [propext, Quot.sound]

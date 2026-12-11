@@ -1,0 +1,11 @@
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{4.4cm}>{\raggedright\arraybackslash}p{4.4cm}@{}}
+\toprule
+Layer & Kernel-only ($\approx$ C3/M--T) & Verified checker ($\approx$ C2) & Unverified front end (/T on import)\\
+\midrule
+Gate \& arithmetic & FloatLib~\citep{george2026floatlib}, FloatSpec~\citep{beneficialaifoundation2026floatspec}, systolic-abft-checker$^\dagger$~\citep{amarelyy2026systolic} & PacSat$^\dagger$~\citep{kaufmann2026composing}, Width-independent bitvectors~\citep{bhat2025width}, bv\_decide/LeanSAT~\citep{boving2025bitvector} & ARCH HDL floating point~\citep{zhao2026floating}\\
+RTL \& HDLs & CktFormalizer/CktLean$^\ast$~\citep{xiong2026cktformalizer}, HDLean$^\dagger$~\citep{nathsou2026hdlean}, LambdaHDL$^\dagger$$^\ast$~\citep{lambdaclass2026lambda}, Sparkle$^\dagger$~\citep{hashimoto2026sparkle}, ruby-lean$^\dagger$~\citep{satnam2026ruby} & -- & CircuitProver$^\ast$~\citep{yang2026circuitprover}, LeanHardware/LeanRTL$^\dagger$$^\ast$~\citep{fang2026leanhardware}, QiMeng-TheoremV$^\ast$~\citep{cao2026qimeng}, Rtl2lean$^\ast$~\citep{lyu2026rtl}\\
+Compilers \& IRs & Graphiti$^\dagger$~\citep{herklotz2026graphiti}, Lean-MLIR$^\dagger$~\citep{bhat2024peephole}, Verified RISC-V instruction selection~\citep{salinhkuhn2026selection}, Wavelet$^\dagger$~\citep{lin2026flow} & -- & --\\
+ISA \& memory & Composable MSI coherence~\citep{camaioni2026composable}, Formalizing PTX$^\ast$~\citep{koska2026ptx}, Heterogeneous coherence~\citep{zhang2026coherence}, Salt application-to-silicon$^\ast$~\citep{hickey2026authority} & LNSym$^\dagger$~\citep{leanprover2026lnsym} & sail-riscv-lean$^\dagger$~\citep{opencompl2026riscv}\\
+Security \& ZK & Barrett one-bit barrier~\citep{iskander2026barrett}, Fresh masking composition~\citep{iskander2026fresh}, PQC ring foundations~\citep{iskander2026ring}, Prime-Field PINI~\citep{iskander2026prime} & -- & Jolt-QED~\citep{biswas2026jolt}, SP1/Clean~\citep{succinctlabs2026spone}\\
+\bottomrule
+\end{tabular}

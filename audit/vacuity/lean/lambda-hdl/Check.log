@@ -1,0 +1,6 @@
+DesignOpt.runDesign_opt_eq : ∀ (d : HDesign) (inputs : List HEnv), runDesign d.opt inputs = runDesign d inputs
+DesignOpt.traceDesign_opt_eq : ∀ (d : HDesign) (inputs : List HEnv), traceDesign d.opt inputs = traceDesign d inputs
+DCE.stepModule_dce_eq : ∀ (fuel : Nat) (lookupMod : String → Option HModule) (m : HModule) (st : ModState)
+  (inEnv : HEnv),
+  DCE.TopSorted m.wires → stepModule fuel lookupMod (DCE.dceModule m) st inEnv = stepModule fuel lookupMod m st inEnv
+DesignOpt.runDesign_opt_eq witnessDesign [] : runDesign witnessDesign.opt [] = runDesign witnessDesign []

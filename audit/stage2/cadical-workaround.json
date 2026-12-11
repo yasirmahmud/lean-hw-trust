@@ -1,0 +1,20 @@
+[
+  {
+    "toolchain": "leanprover--lean4---v4.24.0",
+    "original_sha256": "48bbd538966156dedba887201e656549152a9eaf6ac5a72e00d47f26fcf3c846",
+    "version_exit": 0,
+    "bv_decide_exit": 0
+  },
+  {
+    "toolchain": "leanprover--lean4---v4.29.0",
+    "original_sha256": "48bbd538966156dedba887201e656549152a9eaf6ac5a72e00d47f26fcf3c846",
+    "version_exit": 0,
+    "bv_decide_exit": 0
+  },
+  {
+    "toolchain": "leanprover--lean4-nightly---nightly-2025-12-01",
+    "original_sha256": "169e1a2faec62fe7acb02528928cab64f16cdde15a81f4bba18dce3192a833e9",
+    "version_exit": 0,
+    "bv_decide_exit": 0
+  }
+]

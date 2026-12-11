@@ -1,0 +1,2 @@
+Auditing 246 modules in $ROOT/artifacts/sparkle (one Lean process at a time)
+{"counts": {"kernel": 1919, "bv_decide": 104, "native_decide": 92, "custom_axiom": 0, "kernel_skipped": 0, "sorry": 11}, "runtime_seconds": 159.901, "exit_code": 1}

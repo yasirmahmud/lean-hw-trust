@@ -1,0 +1,38 @@
+[
+  {
+    "toolchain": "v4.24.0",
+    "source": "replay/ReplayKernelV424.lean",
+    "source_sha256": "5660c34d8d2f422555086cf81ff8f1653bc921b7b91f5f1031444be33c8226b5",
+    "module": "Good",
+    "check_exit": 0,
+    "valid": true,
+    "log": "debug/kernel-adapter-Good.log"
+  },
+  {
+    "toolchain": "v4.24.0",
+    "source": "replay/ReplayKernelV424.lean",
+    "source_sha256": "5660c34d8d2f422555086cf81ff8f1653bc921b7b91f5f1031444be33c8226b5",
+    "module": "Bad",
+    "check_exit": 1,
+    "valid": true,
+    "log": "debug/kernel-adapter-Bad.log"
+  },
+  {
+    "toolchain": "nightly-2025-12-01",
+    "source": "replay/ReplayIRNightly.lean",
+    "source_sha256": "eba8387e0d26b52e40caafc2ee90ff178b113d66d9098e99dec4ba9caaf7d943",
+    "module": "Good",
+    "check_exit": 0,
+    "valid": true,
+    "log": "debug/ir-nightly-Good.retry.log"
+  },
+  {
+    "toolchain": "nightly-2025-12-01",
+    "source": "replay/ReplayIRNightly.lean",
+    "source_sha256": "eba8387e0d26b52e40caafc2ee90ff178b113d66d9098e99dec4ba9caaf7d943",
+    "module": "Bad",
+    "check_exit": 1,
+    "valid": true,
+    "log": "debug/ir-nightly-Bad.retry.log"
+  }
+]

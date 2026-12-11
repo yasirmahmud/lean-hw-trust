@@ -1,0 +1,5 @@
+theorem	module	kind	class	axioms
+nativeOverride	NativeFixture	documented	native_decide	MARK.impl.evaluated,nativeOverride._native.native_decide.ax_1_1
+customDependent	WeakFixture	documented	custom_axiom	fixtureAssumption
+skipped	WeakFixture	documented	kernel_skipped	
+unfinished	WeakFixture	documented	sorry	sorryAx

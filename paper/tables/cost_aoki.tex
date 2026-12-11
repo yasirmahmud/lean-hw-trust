@@ -1,0 +1,23 @@
+\begin{longtable}{@{}l r r r r r r r r r@{}}
+\caption{The 64-bit AOKI multipliers of the PacSat selection, CPU seconds, host A. \emph{ext.}: AMulet2 adder substitution with its LRAT checked by \lean{cake\_lpr}, plus PAC proof generation and Pacheck2; \emph{ext.\ chk.}: the checking part of it (Pacheck2 + \lean{cake\_lpr}). \emph{gen.}: AMulet2 writing the Lean file. \emph{Lean}: checking that file (gross, including the library load of about 3.5\,s). \emph{L/ext}: (gen.\ + Lean)/ext., omitted when the denominator is below 1\,s.}\label{tab:aoki}\\
+\toprule Design & ANDs & AMulet2 & ext. & ext. & PAC & gen. & Lean file & Lean & L/ext\\
+ & & verify & total & chk. & (MiB) & & (MiB) & & \\ \midrule\endfirsthead
+\toprule Design & ANDs & AMulet2 & ext. & ext. chk. & PAC & gen. & Lean file & Lean & L/ext\\ \midrule\endhead
+\bottomrule\endfoot
+bp-ar-cs & 39{,}127 & 0.61 & 1.24 & 0.50 & 6.9 & 0.88 & 9.8 & 15.0 & 12.8\\
+bp-ba-csf & 38{,}024 & 1.50 & 2.21 & 0.54 & 6.0 & 1.93 & 11.1 & 15.0 & 7.7\\
+bp-bd-hc & 38{,}018 & 1.18 & 1.70 & 0.66 & 5.8 & 1.07 & 13.7 & 14.8 & 9.4\\
+bp-cn-lf & 36{,}252 & 7.50 & 15.73 & 8.15 & 55.2 & 8.34 & 60.5 & 247.4 & 16.3\\
+bp-ct-rc & 32{,}951 & 0.37 & 0.91 & 0.41 & 5.5 & 0.63 & 8.0 & 13.1 & --\\
+bp-dt-cn & 38{,}362 & 0.57 & 1.27 & 0.53 & 7.9 & 0.85 & 10.7 & 16.6 & 13.8\\
+bp-os-cl & 58{,}759 & 8.30 & 12.98 & 4.86 & 5.8 & 7.38 & 90.8 & 22.2 & 2.3\\
+bp-wt-rb & 37{,}768 & 0.68 & 1.30 & 0.52 & 5.8 & 0.94 & 11.5 & 14.9 & 12.2\\
+sp-ar-bk & 48{,}045 & 0.31 & 0.94 & 0.48 & 7.0 & 0.71 & 11.5 & 16.7 & --\\
+sp-ba-cl & 74{,}263 & 10.83 & 18.15 & 6.21 & 9.2 & 7.23 & 81.1 & 25.4 & 1.8\\
+sp-bd-csv & 49{,}017 & 1.44 & 2.22 & 0.65 & 7.7 & 1.78 & 13.3 & 17.4 & 8.6\\
+sp-cn-ks & 48{,}876 & 6.40 & 10.98 & 4.54 & 47.3 & 6.41 & 66.6 & 133.5 & 12.7\\
+sp-ct-rb & 41{,}712 & 0.48 & 1.22 & 0.51 & 5.2 & 0.83 & 11.4 & 14.0 & 12.2\\
+sp-dt-bc & 48{,}189 & 0.64 & 1.94 & 0.97 & 12.4 & 1.18 & 19.2 & 23.3 & 12.6\\
+sp-os-rc & 49{,}392 & 0.43 & 1.15 & 0.55 & 8.0 & 0.74 & 11.4 & 16.8 & 15.3\\
+sp-wt-lf & 49{,}889 & 0.90 & 1.73 & 0.81 & 9.4 & 1.19 & 16.8 & 20.3 & 12.4\\
+\end{longtable}

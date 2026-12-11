@@ -1,0 +1,17 @@
+{
+  "name": "systolic-abft-checker",
+  "scope": "artifacts/systolic-abft-checker/lean",
+  "commands": [
+    {
+      "command": [
+        "lean",
+        "AbftChecker.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 5.824
+    }
+  ],
+  "wall_time_s": 5.829,
+  "complete": true,
+  "log_path": "audit/stage2/systolic-abft-checker.log"
+}

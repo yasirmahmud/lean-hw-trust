@@ -1,0 +1,878 @@
+{
+  "input_sha256": {
+    "audit/trust/HDLean.tsv": "f09c775704a416f89167cd8f780ef9d891802810e4376a27ea8a642c7f197321",
+    "audit/trust/LNSym.tsv": "a719a48a8417d7765b5c4506f9c1878ee4ee695050dc6326a90935afb58d68cb",
+    "audit/trust/LeanHardware.b1.tsv": "077be11055d4742afb9ec638a8613ab9ea01fcb5548723d438194467160f894b",
+    "audit/trust/LeanHardware.tsv": "93eafe3dd451d844e1458011dc85c1906ac62c3797adabc6f214a6f7ed5188eb",
+    "audit/trust/graphiti.b1.tsv": "d6d12f5fd0724d20b7e4ce8e03049f58f2f225d3e2af8755db3dabb824e87260",
+    "audit/trust/graphiti.b2.tsv": "ecd210dca5d43bc8b9696cb17ef2438d9fd4b759bd3313bd407a54c1cd6c9953",
+    "audit/trust/graphiti.tsv": "f754bc42df2ff4065f5374c1b645bbd46ba0c95b24b2f296695ff8d0da7974db",
+    "audit/trust/kaufmann_saccomani.tsv": "c32a6e9f66fd87ac02c766bed3c18e64e6522863d624efa96df146789981dffc",
+    "audit/trust/lambda-hdl.tsv": "d4a1874743a8c209d7a84a81809cd16991575b8c4bd8050ea06f10fdfd4d5bed",
+    "audit/trust/lean-mlir.tsv": "f069adbe429b35aa136b66921c5507f60a7b3d51bbed36a04136960e6bea64da",
+    "audit/trust/project_levels.csv": "4ed8587176ed822cd783c58fcd7d219353ff8829a7f9327c5b634cc42e7933cc",
+    "audit/trust/ruby-lean.tsv": "22eaa4e74a168052a6d8c8bbafbed6677922f2ce26730f15669c7fba12bf4923",
+    "audit/trust/sail-riscv-lean.tsv": "e0354dd3e5bafde10170295a9eef8f2bd920aedd0a16856bcb9fab46956db342",
+    "audit/trust/sparkle-ip.tsv": "6b71e10cd70d6edce64a1af7e079fdd6db6d177f3d7b50df6d94a00034f5767e",
+    "audit/trust/sparkle-sidecar.tsv": "c71450cfa102a54bb1ad4746030c2e12bdfb741d4e5ea950157243e61eaef550",
+    "audit/trust/sparkle.tsv": "fc4a07c59da560057ab5b9de8340129942ed3b0018428f1a98697bc3504048bb",
+    "audit/trust/summary.csv": "a2d42f97d8edc5254615554b4bfbaf8e57782d1ae1aec9f194fc766b3f867718",
+    "audit/trust/systolic-abft-checker.tsv": "0c5ddbd2e1d53aa1e8eadc095e7fc04d8c8594788c68dae20cb2d41a8e7c86ba",
+    "audit/trust/theorems_classified.tsv": "8c8cd453602b63a2749b332bd211d10dfeaebe6789e11dd4b046e41f850a605e",
+    "audit/trust/wavelet.tsv": "6bd94bf72eac9142865dda5bbe27eefb899e3f452f4fe701f0a36e1d49551450",
+    "paper/tables/audit_summary.tex": "f83f3cdedf8ba42574b4454f60af3a63df8142382093d64a89af04da0be7721c"
+  },
+  "passed": false,
+  "projects": [
+    {
+      "actual_checking_range": "C3",
+      "counts": {
+        "kernel": 880
+      },
+      "crosschecks": {
+        "count": 92,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C3": 880
+      },
+      "project": "HDLean",
+      "project_range_agrees": true,
+      "recorded_project_profile": "C3/T",
+      "table3_actual": [
+        880,
+        880,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table3_expected": [
+        880,
+        880,
+        0,
+        0,
+        0,
+        0
+      ],
+      "theorems": 880
+    },
+    {
+      "actual_checking_range": "C0-C3",
+      "counts": {
+        "bv_decide": 196,
+        "kernel": 2696,
+        "native_decide": 1,
+        "sorry": 14
+      },
+      "crosschecks": {
+        "count": 162,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C0": 14,
+        "C2": 197,
+        "C3": 2696
+      },
+      "project": "LNSym",
+      "project_range_agrees": true,
+      "recorded_project_profile": "C0-C3/M",
+      "table3_actual": [
+        2907,
+        2696,
+        196,
+        1,
+        0,
+        14
+      ],
+      "table3_expected": [
+        2907,
+        2696,
+        196,
+        1,
+        0,
+        14
+      ],
+      "theorems": 2907
+    },
+    {
+      "actual_checking_range": "C2-C3",
+      "counts": {
+        "bv_decide": 85,
+        "kernel": 3339,
+        "native_decide": 1208
+      },
+      "crosschecks": {
+        "count": 357,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C2": 1293,
+        "C3": 3339
+      },
+      "project": "LeanHardware",
+      "project_range_agrees": true,
+      "recorded_project_profile": "C2-C3/T",
+      "table3_actual": [
+        4632,
+        3339,
+        85,
+        1208,
+        0,
+        0
+      ],
+      "table3_expected": [
+        4632,
+        3339,
+        85,
+        1208,
+        0,
+        0
+      ],
+      "theorems": 4632
+    },
+    {
+      "actual_checking_range": "C0-C3",
+      "counts": {
+        "custom_axiom": 2,
+        "kernel": 1041,
+        "sorry": 81
+      },
+      "crosschecks": {
+        "count": 92,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C0": 83,
+        "C3": 1041
+      },
+      "project": "graphiti",
+      "project_range_agrees": true,
+      "recorded_project_profile": "C0-C3/T",
+      "table3_actual": [
+        1124,
+        1041,
+        0,
+        0,
+        2,
+        81
+      ],
+      "table3_expected": [
+        1124,
+        1041,
+        0,
+        0,
+        2,
+        81
+      ],
+      "theorems": 1124
+    },
+    {
+      "actual_checking_range": "C2-C3",
+      "counts": {
+        "kernel": 227,
+        "native_decide": 1
+      },
+      "crosschecks": {
+        "count": 18,
+        "mismatches": 0
+      },
+      "passed": false,
+      "profiles": {
+        "C2": 1,
+        "C3": 227
+      },
+      "project": "kaufmann_saccomani",
+      "project_range_agrees": true,
+      "recorded_project_profile": "C2-C3/A",
+      "table3_actual": [
+        228,
+        227,
+        0,
+        1,
+        0,
+        0
+      ],
+      "table3_expected": [
+        228,
+        227,
+        0,
+        1,
+        0,
+        0
+      ],
+      "theorems": 228
+    },
+    {
+      "actual_checking_range": "C3",
+      "counts": {
+        "kernel": 304
+      },
+      "crosschecks": {
+        "count": 38,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C3": 304
+      },
+      "project": "lambda-hdl",
+      "project_range_agrees": true,
+      "recorded_project_profile": "C3/T",
+      "table3_actual": [
+        304,
+        304,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table3_expected": [
+        304,
+        304,
+        0,
+        0,
+        0,
+        0
+      ],
+      "theorems": 304
+    },
+    {
+      "actual_checking_range": "C0-C3",
+      "counts": {
+        "bv_decide": 34,
+        "custom_axiom": 18,
+        "kernel": 641,
+        "native_decide": 1,
+        "sorry": 68
+      },
+      "crosschecks": {
+        "count": 60,
+        "mismatches": 0
+      },
+      "passed": false,
+      "profiles": {
+        "C0": 86,
+        "C1": 1,
+        "C2": 34,
+        "C3": 641
+      },
+      "project": "lean-mlir",
+      "project_range_agrees": true,
+      "recorded_project_profile": "C0-C3/T",
+      "table3_actual": [
+        762,
+        641,
+        34,
+        1,
+        18,
+        68
+      ],
+      "table3_expected": [
+        762,
+        641,
+        34,
+        1,
+        18,
+        68
+      ],
+      "theorems": 762
+    },
+    {
+      "actual_checking_range": "C2-C3",
+      "counts": {
+        "bv_decide": 2,
+        "kernel": 583
+      },
+      "crosschecks": {
+        "count": 39,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C2": 2,
+        "C3": 583
+      },
+      "project": "ruby-lean",
+      "project_range_agrees": true,
+      "recorded_project_profile": "C2-C3/M",
+      "table3_actual": [
+        585,
+        583,
+        2,
+        0,
+        0,
+        0
+      ],
+      "table3_expected": [
+        585,
+        583,
+        2,
+        0,
+        0,
+        0
+      ],
+      "theorems": 585
+    },
+    {
+      "actual_checking_range": "C3",
+      "counts": {
+        "kernel": 1
+      },
+      "crosschecks": {
+        "count": 96,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C3": 1
+      },
+      "project": "sail-riscv-lean",
+      "project_range_agrees": true,
+      "recorded_project_profile": "C3/T",
+      "table3_actual": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table3_expected": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "theorems": 1
+    },
+    {
+      "actual_checking_range": "C0-C3",
+      "counts": {
+        "bv_decide": 104,
+        "kernel": 2081,
+        "native_decide": 92,
+        "sorry": 11
+      },
+      "crosschecks": {
+        "count": 137,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C0": 11,
+        "C2": 196,
+        "C3": 2081
+      },
+      "project": "sparkle",
+      "project_range_agrees": true,
+      "recorded_project_profile": "C0-C3/T",
+      "table3_actual": [
+        2288,
+        2081,
+        104,
+        92,
+        0,
+        11
+      ],
+      "table3_expected": [
+        2288,
+        2081,
+        104,
+        92,
+        0,
+        11
+      ],
+      "theorems": 2288
+    },
+    {
+      "actual_checking_range": "C3",
+      "counts": {
+        "kernel": 19
+      },
+      "crosschecks": {
+        "count": 2,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C3": 19
+      },
+      "project": "systolic-abft-checker",
+      "project_range_agrees": true,
+      "recorded_project_profile": "C3/M",
+      "table3_actual": [
+        19,
+        19,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table3_expected": [
+        19,
+        19,
+        0,
+        0,
+        0,
+        0
+      ],
+      "theorems": 19
+    },
+    {
+      "actual_checking_range": "C3",
+      "counts": {
+        "kernel": 564
+      },
+      "crosschecks": {
+        "count": 36,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C3": 564
+      },
+      "project": "wavelet",
+      "project_range_agrees": true,
+      "recorded_project_profile": "C3/T",
+      "table3_actual": [
+        564,
+        564,
+        0,
+        0,
+        0,
+        0
+      ],
+      "table3_expected": [
+        564,
+        564,
+        0,
+        0,
+        0,
+        0
+      ],
+      "theorems": 564
+    }
+  ],
+  "scopes": [
+    {
+      "classified_only_records": [],
+      "counts": {
+        "bv_decide": 104,
+        "custom_axiom": 0,
+        "kernel": 1919,
+        "kernel_skipped": 0,
+        "native_decide": 92,
+        "sorry": 11
+      },
+      "crosschecks": {
+        "count": 128,
+        "mismatches": 0
+      },
+      "differences": [],
+      "passed": true,
+      "profile_differences": [],
+      "profiles": {
+        "C0": 11,
+        "C2": 196,
+        "C3": 1919
+      },
+      "project": "sparkle",
+      "raw_differences": [],
+      "scope": "sparkle",
+      "summary_differences": [],
+      "theorems": 2126
+    },
+    {
+      "classified_only_records": [],
+      "counts": {
+        "bv_decide": 85,
+        "custom_axiom": 0,
+        "kernel": 3339,
+        "kernel_skipped": 0,
+        "native_decide": 1208,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 357,
+        "mismatches": 0
+      },
+      "differences": [],
+      "passed": true,
+      "profile_differences": [],
+      "profiles": {
+        "C2": 1293,
+        "C3": 3339
+      },
+      "project": "LeanHardware",
+      "raw_differences": [],
+      "scope": "LeanHardware",
+      "summary_differences": [],
+      "theorems": 4632
+    },
+    {
+      "classified_only_records": [],
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 2,
+        "kernel": 1041,
+        "kernel_skipped": 0,
+        "native_decide": 0,
+        "sorry": 81
+      },
+      "crosschecks": {
+        "count": 92,
+        "mismatches": 0
+      },
+      "differences": [],
+      "passed": true,
+      "profile_differences": [],
+      "profiles": {
+        "C0": 83,
+        "C3": 1041
+      },
+      "project": "graphiti",
+      "raw_differences": [],
+      "scope": "graphiti",
+      "summary_differences": [],
+      "theorems": 1124
+    },
+    {
+      "classified_only_records": [],
+      "counts": {
+        "bv_decide": 196,
+        "custom_axiom": 0,
+        "kernel": 2696,
+        "kernel_skipped": 0,
+        "native_decide": 1,
+        "sorry": 14
+      },
+      "crosschecks": {
+        "count": 162,
+        "mismatches": 0
+      },
+      "differences": [],
+      "passed": true,
+      "profile_differences": [],
+      "profiles": {
+        "C0": 14,
+        "C2": 197,
+        "C3": 2696
+      },
+      "project": "LNSym",
+      "raw_differences": [],
+      "scope": "LNSym",
+      "summary_differences": [],
+      "theorems": 2907
+    },
+    {
+      "classified_only_records": [],
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 0,
+        "kernel": 564,
+        "kernel_skipped": 0,
+        "native_decide": 0,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 36,
+        "mismatches": 0
+      },
+      "differences": [],
+      "passed": true,
+      "profile_differences": [],
+      "profiles": {
+        "C3": 564
+      },
+      "project": "wavelet",
+      "raw_differences": [],
+      "scope": "wavelet",
+      "summary_differences": [],
+      "theorems": 564
+    },
+    {
+      "classified_only_records": [],
+      "counts": {
+        "bv_decide": 2,
+        "custom_axiom": 0,
+        "kernel": 583,
+        "kernel_skipped": 0,
+        "native_decide": 0,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 39,
+        "mismatches": 0
+      },
+      "differences": [],
+      "passed": true,
+      "profile_differences": [],
+      "profiles": {
+        "C2": 2,
+        "C3": 583
+      },
+      "project": "ruby-lean",
+      "raw_differences": [],
+      "scope": "ruby-lean",
+      "summary_differences": [],
+      "theorems": 585
+    },
+    {
+      "classified_only_records": [],
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 0,
+        "kernel": 304,
+        "kernel_skipped": 0,
+        "native_decide": 0,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 38,
+        "mismatches": 0
+      },
+      "differences": [],
+      "passed": true,
+      "profile_differences": [],
+      "profiles": {
+        "C3": 304
+      },
+      "project": "lambda-hdl",
+      "raw_differences": [],
+      "scope": "lambda-hdl",
+      "summary_differences": [],
+      "theorems": 304
+    },
+    {
+      "classified_only_records": [],
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 0,
+        "kernel": 880,
+        "kernel_skipped": 0,
+        "native_decide": 0,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 92,
+        "mismatches": 0
+      },
+      "differences": [],
+      "passed": true,
+      "profile_differences": [],
+      "profiles": {
+        "C3": 880
+      },
+      "project": "HDLean",
+      "raw_differences": [],
+      "scope": "HDLean",
+      "summary_differences": [],
+      "theorems": 880
+    },
+    {
+      "classified_only_records": [],
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 0,
+        "kernel": 1,
+        "kernel_skipped": 0,
+        "native_decide": 0,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 96,
+        "mismatches": 0
+      },
+      "differences": [],
+      "passed": true,
+      "profile_differences": [],
+      "profiles": {
+        "C3": 1
+      },
+      "project": "sail-riscv-lean",
+      "raw_differences": [],
+      "scope": "sail-riscv-lean",
+      "summary_differences": [],
+      "theorems": 1
+    },
+    {
+      "classified_only_records": [],
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 0,
+        "kernel": 19,
+        "kernel_skipped": 0,
+        "native_decide": 0,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 2,
+        "mismatches": 0
+      },
+      "differences": [],
+      "passed": true,
+      "profile_differences": [],
+      "profiles": {
+        "C3": 19
+      },
+      "project": "systolic-abft-checker",
+      "raw_differences": [],
+      "scope": "systolic-abft-checker",
+      "summary_differences": [],
+      "theorems": 19
+    },
+    {
+      "classified_only_records": [
+        [
+          "examples.sp_ar_cl_4",
+          "Amulet.is_multiplier"
+        ]
+      ],
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 0,
+        "kernel": 227,
+        "kernel_skipped": 0,
+        "native_decide": 1,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 18,
+        "mismatches": 0
+      },
+      "differences": [
+        {
+          "actual": [
+            "documented",
+            "native_decide",
+            [
+              "Amulet.is_multiplier._native.native_decide.ax_1_1",
+              "Classical.choice",
+              "MARK.bv_decide",
+              "Quot.sound",
+              "propext"
+            ]
+          ],
+          "expected": [
+            "documented",
+            "native_decide",
+            [
+              "Classical.choice",
+              "Quot.sound",
+              "is_multiplier._native.native_decide.ax_1_1",
+              "propext"
+            ]
+          ],
+          "module": "examples.sp_ar_cl_4",
+          "theorem": "Amulet.is_multiplier"
+        }
+      ],
+      "passed": false,
+      "profile_differences": [],
+      "profiles": {
+        "C2": 1,
+        "C3": 227
+      },
+      "project": "kaufmann_saccomani",
+      "raw_differences": [],
+      "scope": "kaufmann_saccomani",
+      "summary_differences": [],
+      "theorems": 228
+    },
+    {
+      "classified_only_records": [],
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 0,
+        "kernel": 105,
+        "kernel_skipped": 0,
+        "native_decide": 0,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 6,
+        "mismatches": 0
+      },
+      "differences": [],
+      "passed": true,
+      "profile_differences": [],
+      "profiles": {
+        "C3": 105
+      },
+      "project": "sparkle",
+      "raw_differences": [],
+      "scope": "sparkle-sidecar",
+      "summary_differences": [],
+      "theorems": 105
+    },
+    {
+      "classified_only_records": [],
+      "counts": {
+        "bv_decide": 34,
+        "custom_axiom": 18,
+        "kernel": 641,
+        "kernel_skipped": 0,
+        "native_decide": 1,
+        "sorry": 68
+      },
+      "crosschecks": {
+        "count": 60,
+        "mismatches": 0
+      },
+      "differences": [],
+      "passed": false,
+      "profile_differences": [
+        {
+          "actual": "C1",
+          "expected": "C2",
+          "module": "SSA.Projects.PaperExamples.PaperExamples",
+          "theorem": "ToyRegion.P2.rewriteDidSomething"
+        }
+      ],
+      "profiles": {
+        "C0": 86,
+        "C1": 1,
+        "C2": 34,
+        "C3": 641
+      },
+      "project": "lean-mlir",
+      "raw_differences": [],
+      "scope": "lean-mlir",
+      "summary_differences": [],
+      "theorems": 762
+    },
+    {
+      "classified_only_records": [],
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 0,
+        "kernel": 57,
+        "kernel_skipped": 0,
+        "native_decide": 0,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 3,
+        "mismatches": 0
+      },
+      "differences": [],
+      "passed": true,
+      "profile_differences": [],
+      "profiles": {
+        "C3": 57
+      },
+      "project": "sparkle",
+      "raw_differences": [],
+      "scope": "sparkle-ip",
+      "summary_differences": [],
+      "theorems": 57
+    }
+  ]
+}

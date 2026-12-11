@@ -1,0 +1,13 @@
+design,width,kind,ands,amulet_verify,verify_status,certify_lean,lean_file_mb,lean_check,lean_base,host,lean_check_net,lean_status,lean_rss_mb,substituted,sub_lrat,sub_cake,pac_certify,pacheck2,pacheck_status,pac_mb,ext_total,lean_total,ext_over_raw,lean_over_raw,lean_over_ext,lean_axioms
+4:alg,4,alg,104,0.0,ok,0.0,0.02,3.83,3.52,host-a,0.31,ok,2538.0,True,0.0,0.0,0.0,0.0,ok,0.01,0.0,3.83,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"
+6:alg,6,alg,276,0.0,ok,0.0,0.05,3.93,3.52,host-a,0.41,ok,2558.6,True,0.0,0.0,0.0,0.0,ok,0.03,0.0,3.93,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"
+8:alg,8,alg,528,0.0,ok,0.0,0.1,4.06,3.52,host-a,0.54,ok,2559.9,True,0.0,0.0,0.0,0.0,ok,0.05,0.0,4.06,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"
+10:alg,10,alg,860,0.0,ok,0.01,0.16,4.22,3.52,host-a,0.7,ok,2544.3,True,0.0,0.0,0.0,0.0,ok,0.09,0.0,4.23,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"
+12:alg,12,alg,1272,0.0,ok,0.01,0.24,3.99,3.52,host-a,0.47,ok,2545.4,True,0.0,0.0,0.01,0.01,ok,0.14,0.02,4.0,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"
+14:alg,14,alg,1764,0.0,ok,0.02,0.34,3.91,3.52,host-a,0.39,ok,2541.8,True,0.0,0.0,0.01,0.01,ok,0.19,0.02,3.93,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"
+16:alg,16,alg,2336,0.01,ok,0.02,0.45,4.16,3.52,host-a,0.64,ok,2545.7,True,0.0,0.0,0.01,0.01,ok,0.26,0.02,4.18,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"
+20:alg,20,alg,3720,0.01,ok,0.04,0.73,4.47,3.52,host-a,0.95,ok,2556.2,True,0.0,0.0,0.02,0.02,ok,0.43,0.04,4.51,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"
+24:alg,24,alg,5424,0.02,ok,0.06,1.07,4.82,3.52,host-a,1.3,ok,2578.2,True,0.0,0.0,0.04,0.04,ok,0.64,0.08,4.88,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"
+32:alg,32,alg,9792,0.05,ok,0.11,2.05,6.02,3.52,host-a,2.5,ok,2611.0,True,0.0,0.0,0.07,0.07,ok,1.24,0.14,6.13,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"
+48:alg,48,alg,22368,0.13,ok,0.28,4.97,9.46,3.52,host-a,5.94,ok,2722.0,True,0.0,0.0,0.19,0.19,ok,3.05,0.39,9.74,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"
+64:alg,64,alg,40064,0.28,ok,0.56,9.22,14.36,3.52,host-a,10.84,ok,2897.3,True,0.0,0.0,0.38,0.39,ok,5.73,0.79,14.92,,,,"propext, Classical.choice, Quot.sound, is_multiplier._native.native_decide.ax_1_1"

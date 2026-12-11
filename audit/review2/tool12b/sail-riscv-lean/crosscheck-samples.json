@@ -1,0 +1,674 @@
+[
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1,
+    "theorem": "LeanRV64D.instruction.VWSLL_VX.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 26,
+    "theorem": "LeanRV64D.AtomicSupport.AMONone.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 51,
+    "theorem": "LeanRV64D.instruction.FENCE_TSO.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 76,
+    "theorem": "LeanRV64D.fvvmafunct6.FVV_VMADD.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 101,
+    "theorem": "LeanRV64D.instruction.CLZW.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 126,
+    "theorem": "LeanRV64D.instruction.VLSSEGTYPE.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 151,
+    "theorem": "LeanRV64D.brop_zbb.ANDN.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 176,
+    "theorem": "LeanRV64D.sync_exception.mk.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 201,
+    "theorem": "LeanRV64D.instruction.LOAD_FP.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 226,
+    "theorem": "LeanRV64D.instruction.AES32DSMI.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 251,
+    "theorem": "LeanRV64D.instruction.VFMVFS.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 276,
+    "theorem": "LeanRV64D.ExceptionType.E_SAMO_Page_Fault.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 301,
+    "theorem": "LeanRV64D.f_un_rm_xf_op_H.FCVT_H_LU.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 326,
+    "theorem": "LeanRV64D.vxfunct6.VX_VAND.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 351,
+    "theorem": "LeanRV64D.extension.Ext_Za128rs.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 376,
+    "theorem": "LeanRV64D.instruction.ILLEGAL.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 401,
+    "theorem": "LeanRV64D.brop_zbkb.PACKH.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 426,
+    "theorem": "LeanRV64D.extop_zbb.SEXTH.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 451,
+    "theorem": "LeanRV64D.instruction.BREV8.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 476,
+    "theorem": "LeanRV64D.pte_check_failure.PTE_No_Permission.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 501,
+    "theorem": "LeanRV64D.instruction.VABS_V.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 526,
+    "theorem": "LeanRV64D.vfunary0.FV_CVT_RTZ_X_F.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 551,
+    "theorem": "LeanRV64D.instruction.FWVTYPE.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 576,
+    "theorem": "LeanRV64D.f_un_op_f_S.FMV_W_X.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 601,
+    "theorem": "LeanRV64D.zvk_vaesem_funct6.ZVK_VAESEM_VV.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 626,
+    "theorem": "LeanRV64D.instruction.SHA256SUM0.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 651,
+    "theorem": "LeanRV64D.wxfunct6.WX_VADDU.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 676,
+    "theorem": "LeanRV64D.AtomicSupport.AMOCASQ.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 701,
+    "theorem": "LeanRV64D.instruction.F_BIN_X_TYPE_H.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 726,
+    "theorem": "LeanRV64D.fvffunct6.VF_VSGNJN.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 751,
+    "theorem": "LeanRV64D.instruction.ZVKSM4RTYPE.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 776,
+    "theorem": "LeanRV64D.Software_Check_Code.SWC_LANDING_PAD_FAULT.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 801,
+    "theorem": "LeanRV64D.extension.Ext_Zksh.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 826,
+    "theorem": "LeanRV64D.instruction.F_UN_F_TYPE_D.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 851,
+    "theorem": "LeanRV64D.instruction.ZVWABDATYPE.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 876,
+    "theorem": "LeanRV64D.extension.Ext_Sscofpmf.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 901,
+    "theorem": "LeanRV64D.instruction.UTYPE.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 926,
+    "theorem": "LeanRV64D.instruction.VCLMUL_VX.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 951,
+    "theorem": "LeanRV64D.extension.Ext_Zve64x.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 976,
+    "theorem": "LeanRV64D.instruction.ITYPE.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1001,
+    "theorem": "LeanRV64D.WaitReason.WAIT_WRS_NTO.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1026,
+    "theorem": "LeanRV64D.instruction.ZBA_RTYPE.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1051,
+    "theorem": "LeanRV64D.read_kind.Read_RISCV_acquire.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1076,
+    "theorem": "LeanRV64D.instruction.RFWVVTYPE.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1101,
+    "theorem": "LeanRV64D.instruction.ZIMOP_MOP_RR.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1126,
+    "theorem": "LeanRV64D.instruction.FROUND_S.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1151,
+    "theorem": "LeanRV64D.Register.mhpmevent.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1176,
+    "theorem": "LeanRV64D.ExceptionType.E_Load_Page_Fault.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1201,
+    "theorem": "LeanRV64D.vregno.Vregno.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1226,
+    "theorem": "LeanRV64D.instruction.C_MV.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1251,
+    "theorem": "LeanRV64D.instruction.C_LH.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1276,
+    "theorem": "LeanRV64D.instruction.F_UN_X_TYPE_H.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1301,
+    "theorem": "LeanRV64D.PMA_Region.mk.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1326,
+    "theorem": "LeanRV64D.instruction.C_ADDI16SP.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1351,
+    "theorem": "LeanRV64D.instruction.FMVP_D_X.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1376,
+    "theorem": "LeanRV64D.mvxfunct6.MVX_VDIV.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1401,
+    "theorem": "LeanRV64D.f_un_rm_xf_op_D.FCVT_D_LU.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1426,
+    "theorem": "LeanRV64D.PTE_Check.PTE_Check_Failure.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1451,
+    "theorem": "LeanRV64D.fvfmfunct6.VFM_VMFGT.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1476,
+    "theorem": "LeanRV64D.ExecutionResult.Ext_DataAddr_Check_Failure.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1501,
+    "theorem": "LeanRV64D.extension.Ext_Zihintntl.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1526,
+    "theorem": "LeanRV64D.Register.f14.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1551,
+    "theorem": "LeanRV64D.instruction.FLTQ_S.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1576,
+    "theorem": "LeanRV64D.instruction.F_BIN_F_TYPE_D.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1601,
+    "theorem": "LeanRV64D.barrier_kind.Barrier_RISCV_rw_w.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1626,
+    "theorem": "LeanRV64D.InterruptType.I_S_Timer.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1651,
+    "theorem": "LeanRV64D.instruction.F_UN_RM_XF_TYPE_H.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1676,
+    "theorem": "LeanRV64D.instruction.STORE.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1701,
+    "theorem": "LeanRV64D.instruction.STORE_FP.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1726,
+    "theorem": "LeanRV64D.Register.vr4.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1751,
+    "theorem": "LeanRV64D.instruction.ZBB_RTYPE.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1776,
+    "theorem": "LeanRV64D.Register.f24.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1801,
+    "theorem": "LeanRV64D.float_class.float_class_qnan.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1826,
+    "theorem": "LeanRV64D.bop.BGE.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1851,
+    "theorem": "LeanRV64D.instruction.VSRETYPE.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1876,
+    "theorem": "LeanRV64D.fvffunct6.VF_VMAX.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1901,
+    "theorem": "LeanRV64D.InterruptType.I_VS_Software.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1926,
+    "theorem": "LeanRV64D.mvxfunct6.MVX_VMULHSU.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1951,
+    "theorem": "LeanRV64D.vvfunct6.VV_VOR.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 1976,
+    "theorem": "LeanRV64D.instruction.ZBB_RTYPEW.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2001,
+    "theorem": "LeanRV64D.extension.Ext_Zcb.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2026,
+    "theorem": "LeanRV64D.ExceptionType.E_Fetch_Access_Fault.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2051,
+    "theorem": "LeanRV64D.cacheop.CB_prefetch.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2076,
+    "theorem": "LeanRV64D.extension.Ext_Zve32f.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2101,
+    "theorem": "LeanRV64D.instruction.C_SSPOPCHK.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2126,
+    "theorem": "LeanRV64D.instruction.SM4ED.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2151,
+    "theorem": "LeanRV64D.AtomicSupport.AMOSwap.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2176,
+    "theorem": "LeanRV64D.ExceptionType.E_Load_Addr_Align.injEq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2201,
+    "theorem": "LeanRV64D.cfregidx.Cfregidx.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2226,
+    "theorem": "LeanRV64D.XipReadType.ExcludePlatformInterrupts.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2251,
+    "theorem": "LeanRV64D.Register.x12.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2276,
+    "theorem": "LeanRV64D.WaitReason.WAIT_WRS_STO.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2301,
+    "theorem": "LeanRV64D.mmfunct6.MM_VMOR.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2326,
+    "theorem": "LeanRV64D.vector_support.Float_double.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.Defs",
+    "ordinal": 2351,
+    "theorem": "LeanRV64D.Privileged_ISA_Version.Privileged_ISA_1_12.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "LeanRV64D.PlatformConfig",
+    "ordinal": 2376,
+    "theorem": "LeanRV64D.Functions.hartSupports.eq_def"
+  }
+]

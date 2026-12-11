@@ -1,0 +1,888 @@
+Wavelet.Compile.ChanName.tail_cond_steer_tail_args.sizeOf_spec	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.final_tail_arg.sizeOf_spec	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.var.injEq	Wavelet.Compile.Fn	supplemental	propext
+Wavelet.Compile.ChanName.tail_cond.inj	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.tail_arg.sizeOf_spec	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.tail_arg.injEq	Wavelet.Compile.Fn	supplemental	propext
+Wavelet.Compile.ChanName.input.sizeOf_spec	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.merge_cond.sizeOf_spec	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.final_dest.inj	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.final_dest.sizeOf_spec	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.tail_arg.inj	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.tail_cond.injEq	Wavelet.Compile.Fn	supplemental	propext
+Wavelet.Compile.ChanName.final_tail_arg.inj	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.merge_cond.injEq	Wavelet.Compile.Fn	supplemental	propext
+Wavelet.Compile.ChanName.var.inj	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.tail_cond.sizeOf_spec	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.dest.sizeOf_spec	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.dest.injEq	Wavelet.Compile.Fn	supplemental	propext
+Wavelet.Compile.ChanName.dest.inj	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.input.inj	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.final_dest.injEq	Wavelet.Compile.Fn	supplemental	propext
+Wavelet.Compile.ChanName.tail_cond_carry.sizeOf_spec	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.switch_cond.inj	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.tail_cond_steer_dests.sizeOf_spec	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.switch_cond.injEq	Wavelet.Compile.Fn	supplemental	propext
+Wavelet.Compile.ChanName.var.sizeOf_spec	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.input.injEq	Wavelet.Compile.Fn	supplemental	propext
+Wavelet.Compile.ChanName.final_tail_arg.injEq	Wavelet.Compile.Fn	supplemental	propext
+Wavelet.Compile.ChanName.merge_cond.inj	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.ChanName.switch_cond.sizeOf_spec	Wavelet.Compile.Fn	supplemental	
+Wavelet.Compile.linkProcs.congr_simp	Wavelet.Compile.Prog	supplemental	propext,Quot.sound
+Wavelet.Compile.LinkName.main.sizeOf_spec	Wavelet.Compile.Prog	supplemental	
+Wavelet.Compile.LinkName.base.injEq	Wavelet.Compile.Prog	supplemental	propext
+Wavelet.Compile.LinkName.base.sizeOf_spec	Wavelet.Compile.Prog	supplemental	
+Wavelet.Compile.LinkName.dep.inj	Wavelet.Compile.Prog	supplemental	
+Wavelet.Compile.LinkName.base.inj	Wavelet.Compile.Prog	supplemental	
+Wavelet.Compile.LinkName.dep.injEq	Wavelet.Compile.Prog	supplemental	propext
+Wavelet.Compile.LinkName.main.injEq	Wavelet.Compile.Prog	supplemental	propext
+Wavelet.Compile.LinkName.main.inj	Wavelet.Compile.Prog	supplemental	
+Wavelet.Compile.LinkName.dep.sizeOf_spec	Wavelet.Compile.Prog	supplemental	
+Wavelet.Compile.compileFn.congr_simp	Wavelet.Compile.Prog	supplemental	propext,Quot.sound
+Wavelet.Compile.compileProg.eq_def	Wavelet.Compile.Prog	supplemental	propext,Quot.sound
+Except.mapError.eq_1	Wavelet.Data.Basic	supplemental	
+Except.toBool.eq_1	Wavelet.Data.Basic	supplemental	
+List.Disjoint.eq_1	Wavelet.Data.Basic	supplemental	
+Except.mapError_ok_iff_ok	Wavelet.Data.Basic	supplemental	propext
+Except.toBool.eq_2	Wavelet.Data.Basic	supplemental	
+Except.mapError.eq_2	Wavelet.Data.Basic	supplemental	
+List.all_some_implies_mapM_some	Wavelet.Data.Basic	supplemental	Quot.sound,propext
+List.Disjoint.symm	Wavelet.Data.Basic	supplemental	
+Fin.Fin.castPred.eq_1	Wavelet.Data.Basic	supplemental	propext,Quot.sound
+List.forM_ok_iff_all_ok	Wavelet.Data.Basic	supplemental	Quot.sound,propext
+Wavelet.Dataflow.Proc.checkAffineChan.eq_1	Wavelet.Dataflow.AffineChan	supplemental	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.Proc.AffineChan.getElem_nodup	Wavelet.Dataflow.AffineChan	supplemental	propext
+Wavelet.Dataflow.AtomicProcs.checkNoDupIO.congr_simp	Wavelet.Dataflow.AffineChan	supplemental	Quot.sound
+Wavelet.Dataflow.AtomicProcs.checkNoDupIO.eq_1	Wavelet.Dataflow.AffineChan	supplemental	
+Wavelet.Dataflow.Proc.AffineChan.eq_1	Wavelet.Dataflow.AffineChan	supplemental	
+Wavelet.Dataflow.AtomicProcs.checkAffineChan.eq_1	Wavelet.Dataflow.AffineChan	supplemental	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.Proc.checkAffineChan.correct	Wavelet.Dataflow.AffineChan	supplemental	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.AtomicProc.checkNoDupIO.eq_1	Wavelet.Dataflow.AffineChan	supplemental	
+Wavelet.Dataflow.AtomicProcs.checkAffineChan.correct	Wavelet.Dataflow.AffineChan	supplemental	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.AtomicProcs.checkNoDupIO.correct	Wavelet.Dataflow.AffineChan	supplemental	propext,Quot.sound
+Wavelet.Dataflow.AtomicProcs.checkAffineChan.congr_simp	Wavelet.Dataflow.AffineChan	supplemental	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.AtomicProc.checkNoDupIO.congr_simp	Wavelet.Dataflow.AffineChan	supplemental	Quot.sound
+Wavelet.Dataflow.Proc.AffineChan.atom_inputs_disjoint	Wavelet.Dataflow.AffineChan	supplemental	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.checkNoDupIO.correct	Wavelet.Dataflow.AffineChan	supplemental	Quot.sound,propext
+Except.isOk.eq_1	Wavelet.Dataflow.AffineChan	supplemental	
+Wavelet.Dataflow.Proc.AffineChan.atom_outputs_disjoint	Wavelet.Dataflow.AffineChan	supplemental	propext,Quot.sound
+Wavelet.Dataflow.AsyncOp.steer.inj	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.Interp.input_sublist	Wavelet.Dataflow.AsyncOp	supplemental	propext,Quot.sound
+Wavelet.Dataflow.AsyncOp.steer.injEq	Wavelet.Dataflow.AsyncOp	supplemental	propext
+Wavelet.Dataflow.AsyncOp.Label.mk.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.Label.mk.inj	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.steer.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.inv.injEq	Wavelet.Dataflow.AsyncOp	supplemental	propext
+Wavelet.Dataflow.AsyncOp.forwardc.inj	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.MergeState.decider.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.switch.injEq	Wavelet.Dataflow.AsyncOp	supplemental	propext
+Wavelet.Dataflow.AsyncOp.forwardc.injEq	Wavelet.Dataflow.AsyncOp	supplemental	propext
+Wavelet.Dataflow.AsyncOp.MergeState.popRight.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.inv.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.merge.injEq	Wavelet.Dataflow.AsyncOp	supplemental	propext
+Wavelet.Dataflow.AsyncOp.fork.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.Interp.eq_label	Wavelet.Dataflow.AsyncOp	supplemental	propext,Quot.sound
+Wavelet.Dataflow.AsyncOp.fork.inj	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.MergeState.popLeft.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.MergeState.ofNat_ctorIdx	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.forward.injEq	Wavelet.Dataflow.AsyncOp	supplemental	propext
+Wavelet.Dataflow.AsyncOp.Label.mk.injEq	Wavelet.Dataflow.AsyncOp	supplemental	propext
+Wavelet.Dataflow.AsyncOp.Interp.det_inputs	Wavelet.Dataflow.AsyncOp	supplemental	propext,Quot.sound
+Wavelet.Dataflow.AsyncOp.forward.inj	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.sink.injEq	Wavelet.Dataflow.AsyncOp	supplemental	propext
+Wavelet.Dataflow.AsyncOp.const.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.order.injEq	Wavelet.Dataflow.AsyncOp	supplemental	propext
+Wavelet.Dataflow.AsyncOp.inact.injEq	Wavelet.Dataflow.AsyncOp	supplemental	propext
+Wavelet.Dataflow.AsyncOp.inv.inj	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.switch.inj	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.inact.inj	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.sink.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.const.inj	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.fork.injEq	Wavelet.Dataflow.AsyncOp	supplemental	propext
+Wavelet.Dataflow.AsyncOp.merge.inj	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.inact.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.sink.inj	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.forwardc.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.const.injEq	Wavelet.Dataflow.AsyncOp	supplemental	propext
+Wavelet.Dataflow.AsyncOp.order.inj	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.order.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.switch.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.forward.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.merge.sizeOf_spec	Wavelet.Dataflow.AsyncOp	supplemental	
+Wavelet.Dataflow.AsyncOp.Interp.det_outputs	Wavelet.Dataflow.AsyncOp	supplemental	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.AsyncOp.Interp.output_sublist	Wavelet.Dataflow.AsyncOp	supplemental	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.async.sizeOf_spec	Wavelet.Dataflow.Proc	supplemental	
+Wavelet.Dataflow.AtomicProc.async.injEq	Wavelet.Dataflow.Proc	supplemental	propext
+Wavelet.Dataflow.AtomicProc.op.inj	Wavelet.Dataflow.Proc	supplemental	
+Wavelet.Dataflow.Config.mk.inj	Wavelet.Dataflow.Proc	supplemental	
+Wavelet.Dataflow.Proc.mk.inj	Wavelet.Dataflow.Proc	supplemental	
+Wavelet.Dataflow.Proc.mk.injEq	Wavelet.Dataflow.Proc	supplemental	propext
+Wavelet.Dataflow.AtomicProc.op.injEq	Wavelet.Dataflow.Proc	supplemental	propext
+Wavelet.Dataflow.Proc.mk.sizeOf_spec	Wavelet.Dataflow.Proc	supplemental	
+Wavelet.Dataflow.Config.mk.sizeOf_spec	Wavelet.Dataflow.Proc	supplemental	
+Wavelet.Dataflow.AtomicProc.op.sizeOf_spec	Wavelet.Dataflow.Proc	supplemental	
+Wavelet.Dataflow.AtomicProc.async.inj	Wavelet.Dataflow.Proc	supplemental	
+Wavelet.Dataflow.Config.mk.injEq	Wavelet.Dataflow.Proc	supplemental	propext
+Wavelet.Determinacy.OpSpec.mk.injEq	Wavelet.Determinacy.OpSpec	supplemental	propext
+Wavelet.Determinacy.WithSpec.join.injEq	Wavelet.Determinacy.OpSpec	supplemental	propext
+Wavelet.Determinacy.OpSpec.mk.sizeOf_spec	Wavelet.Determinacy.OpSpec	supplemental	
+Wavelet.Determinacy.WithSpec.op.sizeOf_spec	Wavelet.Determinacy.OpSpec	supplemental	
+Wavelet.Determinacy.instNeZeroArityWithSpec	Wavelet.Determinacy.OpSpec	supplemental	propext
+Wavelet.Determinacy.IOSpec.mk.inj	Wavelet.Determinacy.OpSpec	supplemental	
+Wavelet.Seq.instNeZeroSigsExtendSigs	Wavelet.Determinacy.OpSpec	supplemental	propext
+Wavelet.Determinacy.instNeZeroNatK	Wavelet.Determinacy.OpSpec	supplemental	
+Wavelet.Determinacy.WithSpec.op.inj	Wavelet.Determinacy.OpSpec	supplemental	
+Wavelet.Determinacy.WithSpec.op.injEq	Wavelet.Determinacy.OpSpec	supplemental	propext
+Wavelet.Determinacy.IOSpec.mk.sizeOf_spec	Wavelet.Determinacy.OpSpec	supplemental	
+Wavelet.Determinacy.OpSpec.mk.inj	Wavelet.Determinacy.OpSpec	supplemental	
+Wavelet.Determinacy.WithSpec.join.inj	Wavelet.Determinacy.OpSpec	supplemental	
+Wavelet.Determinacy.WithSpec.join.sizeOf_spec	Wavelet.Determinacy.OpSpec	supplemental	
+Wavelet.Determinacy.IOSpec.mk.injEq	Wavelet.Determinacy.OpSpec	supplemental	propext
+Wavelet.Determinacy.IOSpec.neZero	Wavelet.Determinacy.OpSpec	supplemental	
+Wavelet.Determinacy.PCM.Cancellative.cancel_right	Wavelet.Determinacy.PCM	supplemental	
+Wavelet.Determinacy.PCM.Lawful.valid_zero	Wavelet.Determinacy.PCM	supplemental	
+Wavelet.Determinacy.PCM.instLawfulTriv	Wavelet.Determinacy.PCM	supplemental	
+Wavelet.Determinacy.PCM.Lawful.valid_add	Wavelet.Determinacy.PCM	supplemental	
+Wavelet.Determinacy.PCM.Hom.hom_zero	Wavelet.Determinacy.PCM	supplemental	
+Wavelet.Determinacy.PCM.Cancellative.cancel_left	Wavelet.Determinacy.PCM	supplemental	
+Wavelet.Determinacy.PCM.Lawful.add_comm	Wavelet.Determinacy.PCM	supplemental	
+Wavelet.Determinacy.PCM.Lawful.add_assoc	Wavelet.Determinacy.PCM	supplemental	
+Wavelet.Determinacy.PCM.Hom.hom_add	Wavelet.Determinacy.PCM	supplemental	
+Wavelet.Determinacy.PCM.Hom.hom_valid	Wavelet.Determinacy.PCM	supplemental	
+Wavelet.Determinacy.PCM.Lawful.add_ident	Wavelet.Determinacy.PCM	supplemental	
+Wavelet.Determinacy.PCM.Triv.zero.sizeOf_spec	Wavelet.Determinacy.PCM	supplemental	
+Wavelet.Semantics.Label.yield.sizeOf_spec	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.output.sizeOf_spec	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.isOutput.eq_2	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.input.sizeOf_spec	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.InterpConsts.unique_fromBool_toBool	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.output.injEq	Wavelet.Semantics.Defs	supplemental	propext
+Wavelet.Semantics.InterpConsts.bool_clonable	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.isSilent.eq_1	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.instNeZeroNatωOfNeZeroArity	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.instNeZeroAritySum	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.NeZeroArity.neZeroₒ	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.mk.sizeOf_spec	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.yield.injEq	Wavelet.Semantics.Defs	supplemental	propext
+Wavelet.Semantics.Label.isInput.eq_2	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.isInput.eq_1	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.isYield.eq_2	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.output.inj	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.input.inj	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.mk.inj	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.τ.sizeOf_spec	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.input.injEq	Wavelet.Semantics.Defs	supplemental	propext
+Wavelet.Semantics.instNeZeroNatιOfNeZeroArity	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.mk.injEq	Wavelet.Semantics.Defs	supplemental	propext
+Wavelet.Semantics.Label.isOutput.eq_1	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.yield.inj	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.NeZeroArity.neZeroᵢ	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.isYield.eq_1	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.InterpConsts.unique_toBool_fromBool	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.Label.isSilent.eq_2	Wavelet.Semantics.Defs	supplemental	
+Wavelet.Semantics.LinkState.mk.injEq	Wavelet.Semantics.Link	supplemental	propext
+Wavelet.Semantics.LinkState.mk.sizeOf_spec	Wavelet.Semantics.Link	supplemental	
+Wavelet.Semantics.LinkState.mk.inj	Wavelet.Semantics.Link	supplemental	
+Wavelet.Semantics.Lts.Star.map_step	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Star.map_step_state	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Bisimilarity.sim_step₂	Wavelet.Semantics.Lts	supplemental	Classical.choice
+Wavelet.Semantics.TrueR.comp	Wavelet.Semantics.Lts	supplemental	Quot.sound,propext
+Wavelet.Semantics.Lts.TauStar.eq_lhs	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Similarity.trans	Wavelet.Semantics.Lts	supplemental	Quot.sound,propext
+Wavelet.Semantics.Lts.Star.reverse_induction	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Bisimilarity.intro	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Similarity.refl_single	Wavelet.Semantics.Lts	supplemental	propext,Quot.sound
+Wavelet.Semantics.Lts.TauStarN.without_length	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.WeakStep.tail_tau	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.TauStar.brecOn	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Bisimilarity.bisim_init	Wavelet.Semantics.Lts	supplemental	Classical.choice
+Wavelet.Semantics.Lts.TauStar.to_star	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.SimilaritySt.sim_step	Wavelet.Semantics.Lts	supplemental	Classical.choice
+Wavelet.Semantics.Lts.SimilaritySt.sim_prop	Wavelet.Semantics.Lts	supplemental	Classical.choice
+Wavelet.Semantics.Lts.TauStar.prepend	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Bisimulation.coind₁	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.SimilaritySt.trans_single	Wavelet.Semantics.Lts	supplemental	Quot.sound,propext
+Wavelet.Semantics.Lts.WeakStep.to_tau_star	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Step.heq_lts	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Similarity.refl	Wavelet.Semantics.Lts	supplemental	propext,Quot.sound
+Wavelet.Semantics.Lts.Step.eq_lhs	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Bisimulation.coind₂	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.TauStarN.prepend	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.WeakStep.eq_rhs	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.TauStar.map	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Bisimilarity.sim_step₁	Wavelet.Semantics.Lts	supplemental	Classical.choice
+Wavelet.Semantics.Lts.SimilaritySt.trans	Wavelet.Semantics.Lts	supplemental	Quot.sound,propext
+Wavelet.Semantics.Lts.TauStarN.brecOn	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.TauStarN.eq_len	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Simulation.sim_step	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.SimilaritySt.sim_init	Wavelet.Semantics.Lts	supplemental	Classical.choice
+Wavelet.Semantics.Lts.TauStar.with_length	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Star.map_hetero_step	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.TauStar.eq_rhs	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Simulation.to_sim	Wavelet.Semantics.Lts	supplemental	Quot.sound,propext
+Wavelet.Semantics.Lts.TauStar.trans	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.RelComp.eq_1	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.WeakStep.tail_tau_star	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.TauStar.reverse_induction	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.TauStarN.trans	Wavelet.Semantics.Lts	supplemental	propext,Quot.sound
+Wavelet.Semantics.Lts.Star.brecOn	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Star.map_hetero_step_alt	Wavelet.Semantics.Lts	supplemental	Quot.sound,propext
+Wavelet.Semantics.Lts.Simulation.coind	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Simulation.sim_init	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.SimilaritySt.intro	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Bisimulation.init	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Bisimilarity.refl	Wavelet.Semantics.Lts	supplemental	propext
+Wavelet.Semantics.Lts.Similarity.intro	Wavelet.Semantics.Lts	supplemental	Quot.sound,propext
+Wavelet.Semantics.Lts.Star.prepend	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.WeakStep.tail_non_tau	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.TauStar.single	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.SimilaritySt.weaken	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Simulation.init	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Plus.brecOn	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.Step.eq_rhs	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.Lts.WeakStep.from_tau_star	Wavelet.Semantics.Lts	supplemental	
+Wavelet.Semantics.instNeZeroArityEmpty	Wavelet.Semantics.OpInterp	supplemental	
+Wavelet.Semantics.RespLabel.respond.inj	Wavelet.Semantics.OpInterp	supplemental	
+Wavelet.Semantics.RespLabel.respond.sizeOf_spec	Wavelet.Semantics.OpInterp	supplemental	
+Wavelet.Semantics.RespLabel.respond.injEq	Wavelet.Semantics.OpInterp	supplemental	propext
+Wavelet.Seq.Expr.AffineVar.brecOn	Wavelet.Seq.AffineVar	supplemental	
+Wavelet.Seq.Cont.expr.sizeOf_spec	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Expr.tail.inj	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Expr.br.sizeOf_spec	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Config.mk.injEq	Wavelet.Seq.Fn	supplemental	propext
+Wavelet.Seq.Expr.op.injEq	Wavelet.Seq.Fn	supplemental	propext
+Wavelet.Seq.Expr.ret.injEq	Wavelet.Seq.Fn	supplemental	propext
+Wavelet.Seq.Cont.init.sizeOf_spec	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Expr.op.sizeOf_spec	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Expr.tail.sizeOf_spec	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Expr.br.inj	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Fn.mk.injEq	Wavelet.Seq.Fn	supplemental	propext
+Wavelet.Seq.Expr.br.injEq	Wavelet.Seq.Fn	supplemental	propext
+Wavelet.Seq.Config.mk.sizeOf_spec	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Cont.expr.inj	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Fn.mk.inj	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Fn.mk.sizeOf_spec	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Expr.ret.sizeOf_spec	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Cont.expr.injEq	Wavelet.Seq.Fn	supplemental	propext
+Wavelet.Seq.Expr.op.inj	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Config.mk.inj	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.Expr.tail.injEq	Wavelet.Seq.Fn	supplemental	propext
+Wavelet.Seq.Expr.ret.inj	Wavelet.Seq.Fn	supplemental	
+Wavelet.Seq.SigOps.call.sizeOf_spec	Wavelet.Seq.Prog	supplemental	
+Wavelet.Seq.Sig.mk.injEq	Wavelet.Seq.Prog	supplemental	propext
+Wavelet.Seq.SigOps.toFin.eq_1	Wavelet.Seq.Prog	supplemental	propext,Quot.sound
+Wavelet.Seq.NeZeroSigs.neZeroᵢ	Wavelet.Seq.Prog	supplemental	
+Wavelet.Seq.instNeZeroAritySigOpsOfNeZeroSigs	Wavelet.Seq.Prog	supplemental	propext,Quot.sound
+Wavelet.Seq.SigOps.toFin'.eq_1	Wavelet.Seq.Prog	supplemental	
+Wavelet.Seq.NeZeroSigs.neZeroₒ	Wavelet.Seq.Prog	supplemental	
+Wavelet.Seq.Fn.semantics.congr_simp	Wavelet.Seq.Prog	supplemental	propext,Quot.sound
+Wavelet.Seq.Prog.semantics.eq_def	Wavelet.Seq.Prog	supplemental	propext,Quot.sound
+Wavelet.Seq.SigOps.call.injEq	Wavelet.Seq.Prog	supplemental	propext
+Wavelet.Semantics.link.congr_simp	Wavelet.Seq.Prog	supplemental	Quot.sound
+Wavelet.Seq.Sig.mk.inj	Wavelet.Seq.Prog	supplemental	
+Wavelet.Seq.Sig.mk.sizeOf_spec	Wavelet.Seq.Prog	supplemental	
+Wavelet.Seq.instNeZeroNatιOfNeZeroSigs	Wavelet.Seq.Prog	supplemental	
+Wavelet.Seq.instNeZeroNatωOfNeZeroSigs	Wavelet.Seq.Prog	supplemental	
+Wavelet.Seq.SigOps.call.inj	Wavelet.Seq.Prog	supplemental	
+Wavelet.Seq.Expr.AffineInrOp.brecOn	Wavelet.Thm.Compile.AffineOp	documented	
+Wavelet.Compile.compileExpr.eq_1	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Compile.compile_expr_preserves_aff_op	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.compileFn.eq_1	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProcs.AffineInrOp.eq_1	Wavelet.Thm.Compile.AffineOp	documented	
+Wavelet.Dataflow.Proc.AffineInrOp.of_mem	Wavelet.Thm.Compile.AffineOp	documented	propext
+Wavelet.Dataflow.AtomicProc.merge.eq_1	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Compile.compileFn.initCarry.eq_1	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Dataflow.Proc.AffineInrOp.eq_1	Wavelet.Thm.Compile.AffineOp	documented	
+Wavelet.Compile.compileExpr.branchMerge.eq_1	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.carry.congr_simp	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Compile.compileExpr.eq_4	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.merge.congr_simp	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.switch.eq_1	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Compile.compile_fn_preserves_aff_op	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.compileExpr.eq_3	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Compile.compileExpr.eq_2	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.fork.eq_1	Wavelet.Thm.Compile.AffineOp	documented	
+Wavelet.Compile.map_chans_preserves_aff_op	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Compile.compileFn.resultSteers.eq_1	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.steer.eq_1	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Compile.compileFn.bodyComp.eq_1	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.forwardc.eq_1	Wavelet.Thm.Compile.AffineOp	documented	
+Wavelet.Compile.compileExpr.congr_simp	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Compile.compileFn.bodyComp.congr_simp	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.carry.eq_1	Wavelet.Thm.Compile.AffineOp	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.sink.eq_1	Wavelet.Thm.Compile.AffineOp	documented	
+Wavelet.Compile.compileExpr.tailExprOutputs.eq_1	Wavelet.Thm.Compile.Fn.AffineVar	documented	propext,Quot.sound
+Wavelet.Compile.compileExpr.allVarsExcept.eq_1	Wavelet.Thm.Compile.Fn.AffineVar	documented	propext,Quot.sound
+Wavelet.Seq.Fn.AffineVar.congr_simp	Wavelet.Thm.Compile.Fn.AffineVar	documented	Quot.sound
+Wavelet.Dataflow.AtomicProc.forwardc.congr_simp	Wavelet.Thm.Compile.Fn.AffineVar	documented	
+Wavelet.Compile.compileFn.outputs.eq_1	Wavelet.Thm.Compile.Fn.AffineVar	documented	propext,Quot.sound
+Wavelet.Compile.compileFn.inputs.eq_1	Wavelet.Thm.Compile.Fn.AffineVar	documented	propext,Quot.sound
+Wavelet.Compile.compileExpr.exprOutputs.eq_1	Wavelet.Thm.Compile.Fn.AffineVar	documented	propext,Quot.sound
+Wavelet.Compile.compileFn.initCarry.congr_simp	Wavelet.Thm.Compile.Fn.AffineVar	documented	propext,Quot.sound
+Wavelet.Compile.compile_fn_preserves_aff_var	Wavelet.Thm.Compile.Fn.AffineVar	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.exprOutputs_finIdxOf?_no_match_tail_args	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.input_finIdxOf?_index	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.allVarsExcept_finIdxOf?_some	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound
+Wavelet.Compile.exprOutputs_finIdxOf?_no_match_tail_cond_steer_dests	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.path_conds_nodup_alt	Wavelet.Thm.Compile.Fn.Lemmas	documented	Classical.choice,propext,Quot.sound
+Wavelet.Compile.allVarsExcept_finIdxOf?_none_if_diff_path_conds	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.allVarsExcept_nodup	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound
+Wavelet.Compile.exprOutputs_finIdxOf?_no_match_switch_cond	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.exprOutputs_finIdxOf?_no_match_tail_cond_steer_tail_args	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.tailExprOutputs_finIdxOf?_some_to_exprOutputs	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.tailExprOutputs_finIdxOf?_none_to_exprOutputs	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.exprOutputs_finIdxOf?_no_match_var	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.allVarsExcept_finIdxOf?_none_if_not_defined	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.vars_nodup_to_var_names_nodup	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound
+Wavelet.Compile.final_dest_finIdxOf?_index	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.allVarsExcept_finIdxOf?_none_if_removed	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.exprOutputs_finIdxOf?_tail_cond	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.exprOutputs_finIdxOf?_dest	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.exprOutputs_finIdxOf?_no_match_dest	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.exprOutputs_nodup	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.exprOutputs_finIdxOf?_no_match_input	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.input_finIdxOf?_none	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.tailExprOutputs_finIdxOf?_no_match_var	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.mem_allVarsExcept	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound
+Wavelet.Compile.exprOutputs_finIdxOf?_no_match_tail_cond	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.tailExprOutputs_nodup	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.exprOutputs_finIdxOf?_tail_args	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.exprOutputs_finIdxOf?_no_match_tail_cond_carry	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.final_dest_finIdxOf?_none	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.exprOutputs_finIdxOf?_no_match_final_dest	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.exprOutputs_finIdxOf?_no_match_final_tail_arg	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.exprOutputs_finIdxOf?_no_match_merge_cond	Wavelet.Thm.Compile.Fn.Lemmas	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.sim_compile_fn	Wavelet.Thm.Compile.Fn.Simulation	documented	propext,Quot.sound,Classical.choice
+Wavelet.Seq.Fn.semantics.eq_1	Wavelet.Thm.Compile.Fn.Simulation	documented	propext,Quot.sound
+Wavelet.Seq.Config.init.eq_1	Wavelet.Thm.Compile.Fn.Simulation	documented	
+Wavelet.Compile.sim_compile_fn_preserves_init	Wavelet.Thm.Compile.Fn.Simulation	documented	propext,Quot.sound,Classical.choice
+Wavelet.Seq.VarMap.removeVar.congr_simp	Wavelet.Thm.Compile.Fn.Simulation.Br	documented	Quot.sound
+Wavelet.Compile.Fn.sim_step_br	Wavelet.Thm.Compile.Fn.Simulation.Br	documented	propext,Quot.sound,Classical.choice
+Wavelet.Seq.VarMap.removeVar.eq_1	Wavelet.Thm.Compile.Fn.Simulation.Br	documented	
+Wavelet.Compile.Fn.intermChans.congr_simp	Wavelet.Thm.Compile.Fn.Simulation.BrMerges	documented	propext,Quot.sound
+Wavelet.Compile.Fn.intermChans.eq_1	Wavelet.Thm.Compile.Fn.Simulation.BrMerges	documented	propext,Quot.sound
+Wavelet.Compile.Fn.sim_step_merges	Wavelet.Thm.Compile.Fn.Simulation.BrMerges	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.Fn.intermChans.eq_2	Wavelet.Thm.Compile.Fn.Simulation.BrMerges	documented	propext,Quot.sound
+Relator.RightUnique.eq_1	Wavelet.Thm.Compile.Fn.Simulation.Init	documented	
+Wavelet.Seq.VarMap.fromList.congr_simp	Wavelet.Thm.Compile.Fn.Simulation.Init	documented	Quot.sound
+Wavelet.Compile.Fn.sim_step_init	Wavelet.Thm.Compile.Fn.Simulation.Init	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.Fn.varsToChans.eq_3	Wavelet.Thm.Compile.Fn.Simulation.Init	documented	propext
+Wavelet.Compile.Fn.varsToChans.congr_simp	Wavelet.Thm.Compile.Fn.Simulation.Init	documented	propext,Quot.sound
+Wavelet.Compile.Fn.varsToChans.eq_2	Wavelet.Thm.Compile.Fn.Simulation.Init	documented	propext
+Wavelet.Compile.Fn.varsToChans.eq_1	Wavelet.Thm.Compile.Fn.Simulation.Init	documented	propext
+Wavelet.Compile.Fn.GhostState.mk.inj	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	
+Wavelet.Compile.Fn.HasMerges.eq_2	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	propext,Quot.sound
+Wavelet.Compile.Fn.GhostState.empty.eq_1	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	
+Wavelet.Compile.Fn.GhostState.mk.injEq	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	propext
+Wavelet.Compile.Fn.GhostState.init.eq_1	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	
+Wavelet.Compile.Fn.SimRel.eq_1	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	propext,Quot.sound
+Wavelet.Compile.Fn.OrderedPathConds.eq_1	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	
+Wavelet.Compile.Fn.GhostState.mk.sizeOf_spec	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	
+Wavelet.Compile.Fn.HasMerges.eq_1	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	propext,Quot.sound
+Wavelet.Compile.Fn.HasCompiledProcs.eq_1	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	propext,Quot.sound
+Wavelet.Compile.Fn.SimRel.congr_simp	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	propext,Quot.sound
+Wavelet.Compile.Fn.GhostState.useThenDefine.eq_1	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	
+Wavelet.Compile.Fn.GhostState.useThenBranch.eq_1	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	
+Wavelet.Compile.Fn.HasCompiledProcs.congr_simp	Wavelet.Thm.Compile.Fn.Simulation.Invariants	documented	propext,Quot.sound
+Wavelet.Compile.Fn.sim_step_op	Wavelet.Thm.Compile.Fn.Simulation.Op	documented	propext,Quot.sound,Classical.choice
+Wavelet.Seq.VarMap.removeVars.congr_simp	Wavelet.Thm.Compile.Fn.Simulation.Op	documented	propext,Quot.sound
+Wavelet.Seq.VarMap.insertVars.congr_simp	Wavelet.Thm.Compile.Fn.Simulation.Op	documented	propext,Quot.sound
+Wavelet.Compile.Fn.sim_step_ret	Wavelet.Thm.Compile.Fn.Simulation.Ret	documented	propext,Quot.sound,Classical.choice
+Wavelet.Seq.VarMap.empty.eq_1	Wavelet.Thm.Compile.Fn.Simulation.Ret	documented	
+Wavelet.Compile.Fn.sim_step_tail	Wavelet.Thm.Compile.Fn.Simulation.Tail	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.Config.init.eq_1	Wavelet.Thm.Compile.MapChans	documented	
+Wavelet.Dataflow.AtomicProc.mapChans.eq_2	Wavelet.Thm.Compile.MapChans	documented	propext,Quot.sound
+Wavelet.Dataflow.map_chans_comm_inputs	Wavelet.Thm.Compile.MapChans	documented	propext,Quot.sound
+Wavelet.Dataflow.Proc.mapChans.eq_1	Wavelet.Thm.Compile.MapChans	documented	propext,Quot.sound
+Wavelet.Dataflow.sim_map_chans_inj_preserves_init	Wavelet.Thm.Compile.MapChans	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.map_chans_comm_outputs	Wavelet.Thm.Compile.MapChans	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.mapChans.eq_1	Wavelet.Thm.Compile.MapChans	documented	propext,Quot.sound
+Wavelet.Dataflow.async_op_interp_map_chans	Wavelet.Thm.Compile.MapChans	documented	propext,Quot.sound
+Wavelet.Dataflow.Proc.semantics.eq_1	Wavelet.Thm.Compile.MapChans	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProcs.AffineChan.eq_1	Wavelet.Thm.Compile.MapChans	documented	
+Wavelet.Dataflow.AtomicProcs.mapChans.eq_1	Wavelet.Thm.Compile.MapChans	documented	propext,Quot.sound
+Wavelet.Dataflow.ChanMap.AllNames.eq_1	Wavelet.Thm.Compile.MapChans	documented	
+Wavelet.Dataflow.map_chans_preserves_aff_var	Wavelet.Thm.Compile.MapChans	documented	propext,Quot.sound
+Wavelet.Dataflow.sim_map_chans_inj	Wavelet.Thm.Compile.MapChans	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.link_procs_preserves_aff_var	Wavelet.Thm.Compile.Prog.AffineVar	documented	propext,Quot.sound
+Wavelet.Compile.compile_prog_preserves_aff_var	Wavelet.Thm.Compile.Prog.AffineVar	documented	propext,Quot.sound,Classical.choice
+Wavelet.Seq.Prog.semantics.eq_1	Wavelet.Thm.Compile.Prog.Simulation	documented	propext,Quot.sound
+Wavelet.Compile.sim_compile_prog	Wavelet.Thm.Compile.Prog.Simulation	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.linkAtomicProc.congr_simp	Wavelet.Thm.Compile.Prog.Simulation	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.forward.congr_simp	Wavelet.Thm.Compile.Prog.Simulation	documented	
+Wavelet.Compile.linkAtomicProc.eq_2	Wavelet.Thm.Compile.Prog.Simulation	documented	propext,Quot.sound
+Wavelet.Compile.sim_link_procs_push_vals_main	Wavelet.Thm.Compile.Prog.Simulation	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.linkAtomicProc.eq_3	Wavelet.Thm.Compile.Prog.Simulation	documented	propext,Quot.sound
+Wavelet.Compile.sim_link_procs	Wavelet.Thm.Compile.Prog.Simulation	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.sim_compile_prog_preserves_init	Wavelet.Thm.Compile.Prog.Simulation	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.compileProg.eq_1	Wavelet.Thm.Compile.Prog.Simulation	documented	propext,Quot.sound
+Wavelet.Compile.sim_link_procs_preserves_init	Wavelet.Thm.Compile.Prog.Simulation	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.linkAtomicProc.eq_1	Wavelet.Thm.Compile.Prog.Simulation	documented	propext,Quot.sound
+Wavelet.Compile.linkProcs.eq_1	Wavelet.Thm.Compile.Prog.Simulation	documented	propext,Quot.sound
+Function.update'_eq_update	Wavelet.Thm.Data.Function	documented	Quot.sound,propext
+Function.update'.eq_1	Wavelet.Thm.Data.Function	documented	
+Function.update'.congr_simp	Wavelet.Thm.Data.Function	documented	Quot.sound
+List.disjoint_implies_filter_disjoint_left	Wavelet.Thm.Data.List	documented	propext
+List.flatten_update_index	Wavelet.Thm.Data.List	documented	propext,Quot.sound
+List.Forall₂.instTrans	Wavelet.Thm.Data.List	documented	propext,Quot.sound,Classical.choice
+List.both_suffix_with_cons	Wavelet.Thm.Data.List	documented	propext
+List.getElem_of_append_cons	Wavelet.Thm.Data.List	documented	propext
+List.removeAll_nodup	Wavelet.Thm.Data.List	documented	propext
+List.forall₂_replicate	Wavelet.Thm.Data.List	documented	propext,Quot.sound
+List.mem_set_ne	Wavelet.Thm.Data.List	documented	propext
+List.mem_implies_mem_eraseDups	Wavelet.Thm.Data.List	documented	propext,Quot.sound
+List.to_append_cons	Wavelet.Thm.Data.List	documented	propext
+List.mem_eraseDups_implies_mem	Wavelet.Thm.Data.List	documented	propext,Quot.sound
+List.mapM_some_implies_all_some	Wavelet.Thm.Data.List	documented	Quot.sound,propext
+List.forall₂_true	Wavelet.Thm.Data.List	documented	propext,Quot.sound
+List.cons_not_suffix	Wavelet.Thm.Data.List	documented	propext,Quot.sound
+List.forall₂_set	Wavelet.Thm.Data.List	documented	propext,Quot.sound
+List.removeAll_disjoint	Wavelet.Thm.Data.List	documented	propext
+List.mem_removeAll_to_mem	Wavelet.Thm.Data.List	documented	Classical.choice,propext,Quot.sound
+List.Forall₂.instRefl	Wavelet.Thm.Data.List	documented	propext
+List.mem_flatten_map	Wavelet.Thm.Data.List	documented	propext,Quot.sound
+List.same_suffix_cons	Wavelet.Thm.Data.List	documented	propext,Classical.choice,Quot.sound
+List.mem_to_mem_removeAll	Wavelet.Thm.Data.List	documented	propext,Quot.sound,Classical.choice
+List.forall₂_implies_all_left	Wavelet.Thm.Data.List	documented	Quot.sound,propext
+List.disjoint_diff_map	Wavelet.Thm.Data.List	documented	propext,Quot.sound
+List.mapM_some_iff_forall₂	Wavelet.Thm.Data.List	documented	propext,Quot.sound
+List.forall₂_append	Wavelet.Thm.Data.List	documented	propext,Quot.sound
+List.mem_flatten_mapIdx	Wavelet.Thm.Data.List	documented	propext,Quot.sound,Classical.choice
+List.mem_iff_mem_eraseDups	Wavelet.Thm.Data.List	documented	propext,Quot.sound
+List.Forall₂.instSymm	Wavelet.Thm.Data.List	documented	
+Vector.toList_inj_heq	Wavelet.Thm.Data.Vector	documented	propext
+Vector.nodup_implies_pop_nodup	Wavelet.Thm.Data.Vector	documented	propext
+Vector.forall₂_append_to_vector	Wavelet.Thm.Data.Vector	documented	propext
+Vector.push_zip	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.map_inl_eq	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.inj_map	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.pop_zip	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound,Classical.choice
+Vector.mapM_push	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound,Classical.choice
+Vector.nodup_implies_back_not_mem_pop	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound,Classical.choice
+Vector.mem_pop_implies_mem	Wavelet.Thm.Data.Vector	documented	propext
+Vector.forall₂_exists_map	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound,Classical.choice
+Vector.append_eq_append_alt	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.forall₂_to_forall₂_push_toList	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.forall₂_push_to_vector	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.map_inr_eq	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.back_induction	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Array.mapM_push	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound,Classical.choice
+Vector.mem_implies_mem_zip_left	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.back_zip	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound,Classical.choice
+Vector.mem_pop_iff	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.back_map	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.forall₂_push_toList_to_forall₂	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.forall₂_to_vector	Wavelet.Thm.Data.Vector	documented	propext
+Vector.forall₂_append_toList_to_forall₂	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.back_push	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.mapM_some_implies_all_some	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+Vector.exists_inverse_to_map	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound,Classical.choice
+Vector.mapM_toList	Wavelet.Thm.Data.Vector	documented	propext,Quot.sound
+List.toVector.eq_1	Wavelet.Thm.Data.Vector	documented	
+Wavelet.Dataflow.Proc.AffineChan.inv	Wavelet.Thm.Dataflow.AffineChan	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.AtomicProc.inputs.eq_1	Wavelet.Thm.Dataflow.AffineChan	documented	
+Wavelet.Dataflow.AtomicProc.outputs.eq_2	Wavelet.Thm.Dataflow.AffineChan	documented	
+Wavelet.Dataflow.AtomicProc.inputs.eq_2	Wavelet.Thm.Dataflow.AffineChan	documented	
+Wavelet.Dataflow.AtomicProc.outputs.eq_1	Wavelet.Thm.Dataflow.AffineChan	documented	
+Wavelet.Dataflow.Config.Step.step_fork	Wavelet.Thm.Dataflow.AltStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.Step.step_carry_left	Wavelet.Thm.Dataflow.AltStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.Step.step_forward	Wavelet.Thm.Dataflow.AltStep	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.const.eq_1	Wavelet.Thm.Dataflow.AltStep	documented	
+Wavelet.Dataflow.Config.Step.step_carry_decider	Wavelet.Thm.Dataflow.AltStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.Step.step_sink	Wavelet.Thm.Dataflow.AltStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.Step.step_const	Wavelet.Thm.Dataflow.AltStep	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.forward.eq_1	Wavelet.Thm.Dataflow.AltStep	documented	
+Wavelet.Dataflow.Config.Step.step_forwardc	Wavelet.Thm.Dataflow.AltStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.Step.step_switch	Wavelet.Thm.Dataflow.AltStep	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.Config.Step.step_async_alt	Wavelet.Thm.Dataflow.AltStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.Step.step_merge	Wavelet.Thm.Dataflow.AltStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.Step.step_steer	Wavelet.Thm.Dataflow.AltStep	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.Config.Step.step_carry_right	Wavelet.Thm.Dataflow.AltStep	documented	propext,Quot.sound
+Wavelet.Dataflow.push_val_push_vals_disj_commute	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.pop_vals_map_chans	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound
+Wavelet.Dataflow.push_vals_preserves_all_names	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.ChanMap.pushVal.eq_1	Wavelet.Thm.Dataflow.ChanMap	documented	
+Wavelet.Dataflow.pop_val_monotone	Wavelet.Thm.Dataflow.ChanMap	documented	propext
+Wavelet.Dataflow.push_vals_push_vals_disj_commute	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.ChanMap.pushVal.congr_simp	Wavelet.Thm.Dataflow.ChanMap	documented	Quot.sound
+Wavelet.Dataflow.ChanMap.pushVals.congr_simp	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound
+Wavelet.Dataflow.pop_vals_eq_head	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.ChanMap.empty.eq_1	Wavelet.Thm.Dataflow.ChanMap	documented	
+Wavelet.Dataflow.pop_val_to_pop_vals	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound
+Wavelet.Dataflow.push_val_map_chans	Wavelet.Thm.Dataflow.ChanMap	documented	Quot.sound,propext
+Wavelet.Dataflow.push_vals_empty	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.pop_vals_empty	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.push_val_empty	Wavelet.Thm.Dataflow.ChanMap	documented	Quot.sound,propext
+Wavelet.Dataflow.ChanMap.pairwise_empty	Wavelet.Thm.Dataflow.ChanMap	documented	propext
+Wavelet.Dataflow.pop_vals_push_vals_commute	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.empty_compose	Wavelet.Thm.Dataflow.ChanMap	documented	Quot.sound,propext
+Wavelet.Dataflow.pop_vals_pop_vals_disj_preserves_pairwise	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound
+Wavelet.Dataflow.ChanMap.popVal.eq_1	Wavelet.Thm.Dataflow.ChanMap	documented	
+Wavelet.Dataflow.push_vals_map_chans	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.pop_vals_monotone	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound
+Wavelet.Dataflow.pop_vals_push_val_commute	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.pop_vals_zero	Wavelet.Thm.Dataflow.ChanMap	documented	propext
+Wavelet.Dataflow.push_vals_disjoint	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.pop_vals_pop_vals_disj_commute	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.push_val_preserves_all_names	Wavelet.Thm.Dataflow.ChanMap	documented	propext
+Wavelet.Dataflow.pop_val_pop_val_disj_commute	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.push_vals_map	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.pop_val_pop_vals_disj_commute	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.pop_val_singleton	Wavelet.Thm.Dataflow.ChanMap	documented	propext
+Wavelet.Dataflow.push_vals_zero	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound
+Wavelet.Dataflow.pop_val_map_chans	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound
+Wavelet.Dataflow.pop_vals_append	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.ChanMap.popVals.eq_1	Wavelet.Thm.Dataflow.ChanMap	documented	propext
+Wavelet.Dataflow.push_val_push_val_disj_commute	Wavelet.Thm.Dataflow.ChanMap	documented	Quot.sound,Classical.choice,propext
+Wavelet.Dataflow.push_vals_unfold	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Vector.get.eq_1	Wavelet.Thm.Dataflow.ChanMap	documented	propext
+Wavelet.Dataflow.ChanMap.popVals.eq_2	Wavelet.Thm.Dataflow.ChanMap	documented	propext
+Wavelet.Dataflow.pop_vals_preserves_all_names	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound
+Wavelet.Dataflow.pop_vals_unfold	Wavelet.Thm.Dataflow.ChanMap	documented	propext
+Wavelet.Dataflow.pop_vals_singleton	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.pop_vals_exists_get_index	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound
+Wavelet.Dataflow.pop_val_push_val_commute	Wavelet.Thm.Dataflow.ChanMap	documented	Quot.sound,propext,Classical.choice
+Wavelet.Dataflow.ChanMap.pushVals.eq_1	Wavelet.Thm.Dataflow.ChanMap	documented	propext,Quot.sound
+Wavelet.Dataflow.AsyncOp.EqMod.eq_1	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.AsyncOp.EqMod.eq_4	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.instIsReflChanMapEqMod	Wavelet.Thm.Dataflow.EqMod	documented	propext,Quot.sound
+Wavelet.Dataflow.AtomicProc.EqMod.eq_3	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.AtomicProc.EqMod.eq_1	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.ChanMap.EqMod.eq_1	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.ChanMap.EqMod.eq_eq	Wavelet.Thm.Dataflow.EqMod	documented	Quot.sound,propext
+Wavelet.Dataflow.ChanMap.EqMod.instTrans	Wavelet.Thm.Dataflow.EqMod	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.congr_eq_mod_push_val	Wavelet.Thm.Dataflow.EqMod	documented	propext,Quot.sound
+Wavelet.Dataflow.AsyncOp.EqMod.instRefl	Wavelet.Thm.Dataflow.EqMod	documented	propext
+Wavelet.Dataflow.Proc.EqMod.eq_eq	Wavelet.Thm.Dataflow.EqMod	documented	Quot.sound,propext,Classical.choice
+Wavelet.Dataflow.Config.EqMod.eq_1	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.Config.EqMod.eq_eq	Wavelet.Thm.Dataflow.EqMod	documented	Quot.sound,propext,Classical.choice
+Wavelet.Dataflow.AsyncOp.EqMod.eq_11	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.instIsTransProcEqMod	Wavelet.Thm.Dataflow.EqMod	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.ChanMap.EqMod.instSymm	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.Config.EqMod.instRefl	Wavelet.Thm.Dataflow.EqMod	documented	propext,Quot.sound
+Wavelet.Dataflow.congr_eq_mod_pop_vals	Wavelet.Thm.Dataflow.EqMod	documented	propext,Quot.sound
+Wavelet.Dataflow.Proc.EqMod.instRefl	Wavelet.Thm.Dataflow.EqMod	documented	propext
+Wavelet.Dataflow.AtomicProc.EqMod.eq_eq	Wavelet.Thm.Dataflow.EqMod	documented	Quot.sound,propext,Classical.choice
+Wavelet.Dataflow.AsyncOp.EqMod.eq_9	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.AsyncOp.EqMod.instSymm	Wavelet.Thm.Dataflow.EqMod	documented	Classical.choice,propext,Quot.sound
+Wavelet.Dataflow.AsyncOp.EqMod.eq_eq	Wavelet.Thm.Dataflow.EqMod	documented	Quot.sound,propext
+Wavelet.Dataflow.Config.EqMod.instSymm	Wavelet.Thm.Dataflow.EqMod	documented	propext,Classical.choice,Quot.sound
+Wavelet.Dataflow.AsyncOp.EqMod.instTrans	Wavelet.Thm.Dataflow.EqMod	documented	propext,Classical.choice,Quot.sound
+Wavelet.Dataflow.AtomicProc.EqMod.instTrans	Wavelet.Thm.Dataflow.EqMod	documented	propext,Classical.choice,Quot.sound
+Wavelet.Dataflow.AsyncOp.EqMod.eq_12	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.Proc.EqMod.instSymm	Wavelet.Thm.Dataflow.EqMod	documented	propext,Classical.choice,Quot.sound
+Wavelet.Dataflow.AsyncOp.EqMod.match_1.hcongr_17	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.AsyncOp.EqMod.eq_3	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.AtomicProc.EqMod.instRefl	Wavelet.Thm.Dataflow.EqMod	documented	propext
+Wavelet.Dataflow.Config.EqMod.instTrans	Wavelet.Thm.Dataflow.EqMod	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.AsyncOp.EqMod.eq_8	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.AsyncOp.EqMod.eq_5	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.ChanMap.EqMod.instRefl	Wavelet.Thm.Dataflow.EqMod	documented	propext,Quot.sound
+Wavelet.Dataflow.Proc.EqMod.eq_1	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.AtomicProc.EqMod.instSymm	Wavelet.Thm.Dataflow.EqMod	documented	propext,Classical.choice,Quot.sound
+Wavelet.Dataflow.AsyncOp.EqMod.eq_2	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.congr_eq_mod_push_vals	Wavelet.Thm.Dataflow.EqMod	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.AsyncOp.EqMod.eq_13	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.AtomicProc.EqMod.eq_2	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.AsyncOp.EqMod.eq_6	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.congr_eq_mod_push_vals_alt	Wavelet.Thm.Dataflow.EqMod	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.AsyncOp.EqMod.eq_10	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.AsyncOp.EqMod.eq_7	Wavelet.Thm.Dataflow.EqMod	documented	
+Wavelet.Dataflow.congr_eq_mod_pop_val	Wavelet.Thm.Dataflow.EqMod	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IndexedStep.unique_index	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.Config.IndexedStep.to_step_yield_or_tau	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IndexedStep.unique_index_mod	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.Config.IndexedStep.same_label_kind	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.Config.IndexedStep.iff_step_tau	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound
+Wavelet.Semantics.Label.EqModYieldOutputs.eq_2	Wavelet.Thm.Dataflow.IndexedStep	documented	
+Wavelet.Dataflow.Config.IndexedStep.to_step_tau	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IndexedStep.iff_step_yield_or_tau	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound
+Wavelet.Semantics.Label.EqModYieldOutputs.eq_1	Wavelet.Thm.Dataflow.IndexedStep	documented	
+Wavelet.Dataflow.Config.IndexedStep.to_step_yield	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IndexedStep.iff_step_yield	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IndexedStep.unique_index_alt	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.Config.IndexedStep.from_step_tau	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IndexedStep.from_step_yield_or_tau	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IndexedStep.unique_label_mod_outputs	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IndexedStep.from_step_yield	Wavelet.Thm.Dataflow.IndexedStep	documented	propext,Quot.sound
+Wavelet.Determinacy.proc_indexed_interp_guarded_strong_confl_at	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_guarded_spec_strong_confl_at	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.OpSpec.CompatLabels.eq_1	Wavelet.Thm.Determinacy.Confluence	documented	
+Wavelet.Determinacy.proc_interp_guarded_output_init_invert	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_strong_confl_at_mod	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_guarded_output_init_invert	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_output_init_invert	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_strong_confl_at_mod	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_strong_confl_at	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_guarded_spec_strong_confl_at	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_interp_guarded_terminal_confl	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_unguarded_strong_confl_at_mod	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.async_op_interp_ne_zero_inputs	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_unguarded_strong_confl_at_mod	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_strong_confl_at	Wavelet.Thm.Determinacy.Confluence	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.congr_eq_mod_ghost_proc_indexed_unguarded	Wavelet.Thm.Determinacy.Congr	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.congr_eq_mod_ghost_async_op_interp	Wavelet.Thm.Determinacy.Congr	documented	propext,Quot.sound
+Wavelet.Dataflow.congr_eq_mod_ghost_proc_indexed_interp_unguarded	Wavelet.Thm.Determinacy.Congr	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.congr_eq_mod_ghost_proc_interp_unguarded_tau_star_n	Wavelet.Thm.Determinacy.Congr	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.congr_eq_mod_ghost_proc_interp_unguarded_tau	Wavelet.Thm.Determinacy.Congr	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.congr_eq_is_clonable	Wavelet.Thm.Determinacy.Congr	documented	propext
+Wavelet.Dataflow.congr_eq_mod_ghost_proc_interp_unguarded_output	Wavelet.Thm.Determinacy.Congr	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.congr_eq_interp_bool	Wavelet.Thm.Determinacy.Congr	documented	propext
+Wavelet.Dataflow.congr_eq_spec_guard	Wavelet.Thm.Determinacy.Congr	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IdxTrivStep.congr_simp	Wavelet.Thm.Determinacy.Congr	documented	propext,Quot.sound
+Wavelet.Dataflow.congr_eq_mod_ghost_triv_guard	Wavelet.Thm.Determinacy.Congr	documented	propext,Quot.sound
+Wavelet.Dataflow.congr_eq_mod_ghost_proc_indexed_interp_unguarded_star	Wavelet.Thm.Determinacy.Congr	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.Config.TrivStep.to_indexed_unguarded	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IdxInterpGuardStep.to_indexed_interp_unguarded_star	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.InterpTrivStep.to_indexed_interp_unuarded_tau_star	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IdxInterpGuardStep.to_indexed_interp_unguarded	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IdxInterpTrivStep.to_interp_unguarded_tau_star	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IdxGuardStep.to_indexed_unguarded	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IdxInterpGuardStep.to_interp_guarded	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.InterpGuardStep.congr_simp	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.InterpTrivStep.to_indexed_interp_unguarded_tau	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.InterpGuardStep.to_indexed_interp_guarded_tau	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.InterpGuardStep.to_indexed_interp_guarded_tau_star	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.InterpTrivStep.congr_simp	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IdxGuardStep.to_guarded	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IdxInterpGuardStep.to_interp_guarded_tau_star	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.GuardStep.to_indexed_guarded	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.InterpGuardStep.to_interp_unguarded	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IdxTrivStep.to_unguarded	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Dataflow.Config.IdxInterpTrivStep.to_interp_unguarded	Wavelet.Thm.Determinacy.Convert	documented	propext,Quot.sound
+Wavelet.Determinacy.proc_interp_guarded_det_input	Wavelet.Thm.Determinacy.Determinism	documented	propext,Quot.sound
+Wavelet.Determinacy.proc_indexed_interp_unguarded_step_label	Wavelet.Thm.Determinacy.Determinism	documented	propext,Quot.sound
+Wavelet.Determinacy.proc_interp_guarded_unguarded_det_input_mod	Wavelet.Thm.Determinacy.Determinism	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_interp_unguarded_step_det_mod	Wavelet.Thm.Determinacy.Determinism	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_unguarded_step_same_label_kind	Wavelet.Thm.Determinacy.Determinism	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_unguarded_step_det_label_mod	Wavelet.Thm.Determinacy.Determinism	documented	propext,Quot.sound
+Wavelet.Determinacy.proc_indexed_unguarded_step_label	Wavelet.Thm.Determinacy.Determinism	documented	propext,Quot.sound
+Wavelet.Determinacy.proc_indexed_unguarded_step_det_mod	Wavelet.Thm.Determinacy.Determinism	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_guarded_step_unique_label	Wavelet.Thm.Determinacy.Determinism	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_interp_guarded_step_label	Wavelet.Thm.Determinacy.Determinism	documented	propext,Quot.sound
+Wavelet.Determinacy.proc_indexed_guarded_step_label	Wavelet.Thm.Determinacy.Determinism	documented	propext,Quot.sound
+Wavelet.Dataflow.Proc.HasNoTokenConst.eq_1	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Determinacy.Config.DisjointTokens.interp_guarded_init_input	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.Config.DisjointTokens.indexed_interp_guarded_inv	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.AtomicProc.HasNoTokenConst.eq_1	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Determinacy.InrDisjointTokens.pairwise_map_inl	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound
+Wavelet.Determinacy.Config.DisjointTokens.interp_guarded_inv	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.AsyncOp.HasNoTokenConst.eq_2	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Dataflow.ChanMap.tokSum.eq_1	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Determinacy.async_op_interp_le_tok_sum	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.asTok.eq_1	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Determinacy.Config.DisjointTokens.guarded_init_input	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.Config.IdxInterpGuardStep.congr_simp	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound
+Wavelet.Determinacy.async_op_interp_preserves_no_token_const	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound
+Wavelet.Dataflow.asTok.eq_2	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Dataflow.pop_vals_disj_with	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound
+Wavelet.Determinacy.PCM.framePreserving.eq_1	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Determinacy.proc_interp_guarded_inv_aff	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.AsyncOp.HasNoTokenConst.eq_3	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Dataflow.InrDisjointTokens.eq_1	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Dataflow.push_val_disj_with	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound
+Wavelet.Dataflow.AsyncOp.HasNoTokenConst.eq_4	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Dataflow.AtomicProc.HasNoTokenConst.eq_2	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Dataflow.push_vals_disj_toks	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_guarded_inv_aff	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.pop_val_disj_with	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound
+Wavelet.Determinacy.proc_indexed_interp_guarded_inv_aff	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.empty_token_sum_zero	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext
+Wavelet.Determinacy.Config.DisjointTokens.guarded_inv	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.AtomicProcs.HasNoTokenConst.eq_1	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Dataflow.mem_map_tok	Wavelet.Thm.Determinacy.DisjointTokens	documented	Classical.choice,propext,Quot.sound
+Wavelet.Determinacy.sum_as_tok_map_inl	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext
+Wavelet.Dataflow.Config.DisjointTokens.eq_1	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Dataflow.Config.IdxGuardStep.congr_simp	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound
+Wavelet.Dataflow.pop_vals_disj_toks	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound
+Wavelet.Dataflow.push_vals_disj_with	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound,Classical.choice
+Wavelet.Dataflow.AsyncOp.HasNoTokenConst.eq_1	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Determinacy.proc_guarded_inv_aff	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.sum_as_tok_map_inr	Wavelet.Thm.Determinacy.DisjointTokens	documented	propext
+Wavelet.Dataflow.ChanMap.DisjointWith.eq_1	Wavelet.Thm.Determinacy.DisjointTokens	documented	
+Wavelet.Determinacy.map_chans_has_no_token_const	Wavelet.Thm.Determinacy.HasNoTokenConst	documented	propext,Quot.sound
+Wavelet.Determinacy.compile_prog_has_no_token_const	Wavelet.Thm.Determinacy.HasNoTokenConst	documented	propext,Quot.sound
+Wavelet.Determinacy.link_procs_has_no_token_const	Wavelet.Thm.Determinacy.HasNoTokenConst	documented	propext,Quot.sound
+Wavelet.Determinacy.compile_fn_has_no_token_const	Wavelet.Thm.Determinacy.HasNoTokenConst	documented	propext,Quot.sound
+Wavelet.Determinacy.proc_indexed_interp_guarded_hetero_confl	Wavelet.Thm.Determinacy.Hetero	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_interp_guarded_hetero_terminal_confl	Wavelet.Thm.Determinacy.Hetero	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_interp_unguarded_term_to_dom	Wavelet.Thm.Determinacy.Hetero	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_interp_guarded_hetero_terminal_confl	Wavelet.Thm.Determinacy.Hetero	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_commute_indexed_unguarded	Wavelet.Thm.Determinacy.Hetero	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_guarded_hetero_confl_single	Wavelet.Thm.Determinacy.Hetero	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_interp_guarded_hetero_confl_single	Wavelet.Thm.Determinacy.Hetero	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.proc_indexed_guarded_hetero_confl	Wavelet.Thm.Determinacy.Hetero	documented	propext,Quot.sound,Classical.choice
+Wavelet.Determinacy.WithSpec.opInputs.eq_1	Wavelet.Thm.Determinacy.OpSpec	documented	propext,Quot.sound
+Wavelet.Determinacy.instNeZeroNatK_1	Wavelet.Thm.Determinacy.OpSpec	documented	propext
+Wavelet.Determinacy.instIsSymmSumEqModGhost	Wavelet.Thm.Determinacy.OpSpec	documented	Classical.choice,propext,Quot.sound
+Wavelet.Determinacy.WithSpec.opInputs.inj	Wavelet.Thm.Determinacy.OpSpec	documented	propext,Quot.sound
+Wavelet.Determinacy.instLawfulGuardWithSpecSumGuard	Wavelet.Thm.Determinacy.OpSpec	documented	propext,Quot.sound
+Wavelet.Determinacy.instIsReflSumEqModGhost	Wavelet.Thm.Determinacy.OpSpec	documented	propext
+Wavelet.Determinacy.instNeZeroArityWithSpec_1	Wavelet.Thm.Determinacy.OpSpec	documented	propext
+Wavelet.Determinacy.instIsTransSumEqModGhost	Wavelet.Thm.Determinacy.OpSpec	documented	Classical.choice,propext,Quot.sound
+Wavelet.Determinacy.instLawfulGuardWithSpecSumTrivGuard	Wavelet.Thm.Determinacy.OpSpec	documented	propext,Quot.sound
+Wavelet.Determinacy.EqModGhost.eq_2	Wavelet.Thm.Determinacy.OpSpec	documented	
+Wavelet.Determinacy.EqModGhost.eq_1	Wavelet.Thm.Determinacy.OpSpec	documented	
+Wavelet.Determinacy.WithSpec.opOutputs.inj	Wavelet.Thm.Determinacy.OpSpec	documented	propext,Quot.sound
+Wavelet.Determinacy.WithSpec.opOutputs.eq_1	Wavelet.Thm.Determinacy.OpSpec	documented	propext,Quot.sound
+Wavelet.Determinacy.OpSpec.spec_guard_implies_triv_guard	Wavelet.Thm.Determinacy.OpSpec	documented	propext,Quot.sound
+Wavelet.Determinacy.EqModGhost.eq_3	Wavelet.Thm.Determinacy.OpSpec	documented	
+Wavelet.Determinacy.PCM.le.refl	Wavelet.Thm.Determinacy.PCM	documented	propext
+Wavelet.Determinacy.PCM.sum.le_disj_get	Wavelet.Thm.Determinacy.PCM	documented	propext
+Wavelet.Determinacy.PCM.FractionPerm.zero_apply	Wavelet.Thm.Determinacy.PCM	documented	propext,Classical.choice,Quot.sound
+Wavelet.Determinacy.PCM.add.le_add_right_alt	Wavelet.Thm.Determinacy.PCM	documented	propext
+Wavelet.Determinacy.PCM.instLawfulRightIdentityAddZeroOfLawful	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.instLawfulFractionPerm	Wavelet.Thm.Determinacy.PCM	documented	propext,Classical.choice,Quot.sound
+Wavelet.Determinacy.PCM.valid.add_left	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.valid.add_right	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.sum.mem_to_le	Wavelet.Thm.Determinacy.PCM	documented	propext
+Wavelet.Determinacy.PCM.add.le_add_left	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.valid.le	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.framePreserving.from_le	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.le.zero	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.FractionPerm.add_apply	Wavelet.Thm.Determinacy.PCM	documented	propext,Classical.choice,Quot.sound
+Wavelet.Determinacy.PCM.instAssociativeAddOfLawful	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.add.le_add_congr	Wavelet.Thm.Determinacy.PCM	documented	propext
+Wavelet.Determinacy.PCM.add.le_add_left_alt	Wavelet.Thm.Determinacy.PCM	documented	propext
+Wavelet.Determinacy.PCM.framePreserving.congr_add_left	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.le.trans	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.instRightIdentityAddZero	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.sum.cons	Wavelet.Thm.Determinacy.PCM	documented	propext
+Wavelet.Determinacy.PCM.disjoint.symm	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.sum.eq_1	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.sum.nil	Wavelet.Thm.Determinacy.PCM	documented	propext
+Wavelet.Determinacy.PCM.instHomTrivHomFrom	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.sum.append	Wavelet.Thm.Determinacy.PCM	documented	propext
+Wavelet.Determinacy.PCM.add.le_add_right	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.disjoint.eq_1	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.instCommutativeAddOfLawful	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.instLawfulLeftIdentityAddZeroOfLawful	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.FractionPerm.le_add_right	Wavelet.Thm.Determinacy.PCM	documented	propext,Classical.choice,Quot.sound
+Wavelet.Determinacy.PCM.add.right_zero_id	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.instLeftIdentityAddZero	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.add.left_zero_id	Wavelet.Thm.Determinacy.PCM	documented	
+Wavelet.Determinacy.PCM.sum.replicate_zero	Wavelet.Thm.Determinacy.PCM	documented	propext
+Wavelet.Determinacy.PCM.sum.singleton	Wavelet.Thm.Determinacy.PCM	documented	propext
+Wavelet.sim_guarded_unguarded	Wavelet.Thm.HighLevel	documented	propext,Quot.sound
+Wavelet.compile_forward_sim	Wavelet.Thm.HighLevel	documented	propext,Quot.sound,Classical.choice
+Wavelet.compile_strong_norm	Wavelet.Thm.HighLevel	documented	propext,Quot.sound,Classical.choice
+Wavelet.compile_forward_sim_guarded	Wavelet.Thm.HighLevel	documented	propext,Quot.sound,Classical.choice
+Wavelet.Compile.compileProg.congr_simp	Wavelet.Thm.HighLevel	documented	propext,Quot.sound
+Wavelet.Semantics.Lts.guarded_strong_confl_at_mod	Wavelet.Thm.Semantics.Confluence	documented	propext
+Wavelet.Semantics.Lts.strong_confl_at_mod_imp_compat	Wavelet.Thm.Semantics.Confluence	documented	
+Wavelet.Semantics.Lts.guarded_strong_confl_at	Wavelet.Thm.Semantics.Confluence	documented	propext
+Wavelet.Semantics.Lts.strong_confl_final_confl_tau	Wavelet.Thm.Semantics.Confluence	documented	propext
+Wavelet.Semantics.Lts.strong_confl_at_imp_compat	Wavelet.Thm.Semantics.Confluence	documented	
+Wavelet.Semantics.Lts.GuardStep.star_to_base_star	Wavelet.Thm.Semantics.Guard	documented	
+Wavelet.Semantics.sim_guard_imp	Wavelet.Thm.Semantics.Guard	documented	Quot.sound,propext
+Wavelet.Semantics.guard_single	Wavelet.Thm.Semantics.Guard	documented	
+Wavelet.Semantics.guard_tau_star	Wavelet.Thm.Semantics.Guard	documented	
+Wavelet.Semantics.LawfulGuard.guard_output	Wavelet.Thm.Semantics.Guard	documented	
+Wavelet.Semantics.LawfulGuard.guard_yield	Wavelet.Thm.Semantics.Guard	documented	
+Wavelet.Semantics.guard.eq_1	Wavelet.Thm.Semantics.Guard	documented	
+Wavelet.Semantics.Lts.GuardStep.map_guard	Wavelet.Thm.Semantics.Guard	documented	
+Wavelet.Semantics.Lts.GuardStep.map_inv	Wavelet.Thm.Semantics.Guard	documented	
+Wavelet.Semantics.Lts.GuardStep.map_step	Wavelet.Thm.Semantics.Guard	documented	
+Wavelet.Semantics.sim_weak_guard	Wavelet.Thm.Semantics.Guard	documented	Quot.sound,propext,Classical.choice
+Wavelet.Semantics.Lts.GuardStep.to_base_step	Wavelet.Thm.Semantics.Guard	documented	
+Wavelet.Semantics.LawfulGuard.guard_input	Wavelet.Thm.Semantics.Guard	documented	
+Wavelet.Semantics.LawfulGuard.guard_tau_only	Wavelet.Thm.Semantics.Guard	documented	
+Wavelet.Semantics.sim_guard	Wavelet.Thm.Semantics.Guard	documented	Classical.choice,propext
+Wavelet.Semantics.LawfulGuard.guard_tau	Wavelet.Thm.Semantics.Guard	documented	
+Wavelet.Semantics.Lts.IsInvariantForAt.base	Wavelet.Thm.Semantics.Invariant	documented	Quot.sound,propext
+Wavelet.Semantics.IsFinal.eq_1	Wavelet.Thm.Semantics.Invariant	documented	
+Wavelet.Semantics.Lts.IsInvariantAt.base	Wavelet.Thm.Semantics.Invariant	documented	
+Wavelet.Semantics.Lts.IsInvariantAt.unfold	Wavelet.Thm.Semantics.Invariant	documented	
+Wavelet.Semantics.Lts.IsInvariantAt.map_step	Wavelet.Thm.Semantics.Invariant	documented	
+Wavelet.Semantics.Lts.IsInvariantForAt.unfold	Wavelet.Thm.Semantics.Invariant	documented	Quot.sound,propext
+Wavelet.Semantics.IsFinalFor.eq_1	Wavelet.Thm.Semantics.Invariant	documented	
+Wavelet.Semantics.Lts.IsInvariantAt.by_induction	Wavelet.Thm.Semantics.Invariant	documented	
+Wavelet.Semantics.Lts.IsInvariantForAt.imp_labels	Wavelet.Thm.Semantics.Invariant	documented	
+Wavelet.Semantics.Lts.IsFinalFor.map_step	Wavelet.Thm.Semantics.Invariant	documented	
+Wavelet.Semantics.Lts.IsInvariantForAt.by_induction	Wavelet.Thm.Semantics.Invariant	documented	Quot.sound,propext
+Wavelet.Semantics.Lts.IsInvariantForAt.by_strong_induction	Wavelet.Thm.Semantics.Invariant	documented	Quot.sound,Classical.choice,propext
+Wavelet.Semantics.Lts.IsInvariantForAt.to_inv_at	Wavelet.Thm.Semantics.Invariant	documented	Quot.sound,propext
+Wavelet.Semantics.Lts.IsInvariantAt.imp	Wavelet.Thm.Semantics.Invariant	documented	
+Wavelet.Semantics.Lts.IsInvariantAt.by_strong_induction	Wavelet.Thm.Semantics.Invariant	documented	
+Wavelet.Semantics.Lts.IsInvariantForAt.map_step	Wavelet.Thm.Semantics.Invariant	documented	Quot.sound,propext
+Wavelet.Semantics.Label.EqMod.eq_4	Wavelet.Thm.Semantics.Label	documented	
+Wavelet.Semantics.Label.IsYieldOrSilentAndDet.eq_1	Wavelet.Thm.Semantics.Label	documented	
+Wavelet.Semantics.Label.EqMod.eq_2	Wavelet.Thm.Semantics.Label	documented	
+Wavelet.Semantics.instIsReflLabelEqMod	Wavelet.Thm.Semantics.Label	documented	propext
+Wavelet.Semantics.Label.IsYieldOrSilentAndDetMod.eq_1	Wavelet.Thm.Semantics.Label	documented	
+Wavelet.Semantics.Label.EqMod.eq_5	Wavelet.Thm.Semantics.Label	documented	
+Wavelet.Semantics.Label.DeterministicMod.eq_eq	Wavelet.Thm.Semantics.Label	documented	propext,Quot.sound
+Wavelet.Semantics.Label.DeterministicMod.eq_1	Wavelet.Thm.Semantics.Label	documented	
+Wavelet.Semantics.Label.IsYieldOrSilentAndDetMod.eq_eq	Wavelet.Thm.Semantics.Label	documented	propext,Quot.sound
+Wavelet.Semantics.Label.EqMod.eq_1	Wavelet.Thm.Semantics.Label	documented	
+Wavelet.Semantics.Label.EqMod.eq_3	Wavelet.Thm.Semantics.Label	documented	
+Wavelet.Semantics.Label.Deterministic.eq_1	Wavelet.Thm.Semantics.Label	documented	
+Wavelet.Semantics.link.eq_1	Wavelet.Thm.Semantics.Link	documented	
+Wavelet.Semantics.sim_congr_link	Wavelet.Thm.Semantics.Link	documented	Quot.sound,propext,Classical.choice
+Wavelet.Semantics.LinkState.init.eq_1	Wavelet.Thm.Semantics.Link	documented	
+Wavelet.Semantics.LinkStep.step_dep_tau_star	Wavelet.Thm.Semantics.Link	documented	Quot.sound,propext,Classical.choice
+Wavelet.Semantics.LinkStep.step_main_tau_star	Wavelet.Thm.Semantics.Link	documented	
+Wavelet.Semantics.LinkStep.step_main_io_restricted	Wavelet.Thm.Semantics.Link	documented	propext
+Wavelet.Semantics.LinkInv.eq_1	Wavelet.Thm.Semantics.Link	documented	
+Wavelet.Semantics.LinkStep.step_dep_io_restricted	Wavelet.Thm.Semantics.Link	documented	Quot.sound,propext,Classical.choice
+Wavelet.Semantics.link_star_to_dep_star	Wavelet.Thm.Semantics.Link	documented	Quot.sound,propext
+Wavelet.Semantics.link_inv	Wavelet.Thm.Semantics.Link	documented	Quot.sound,propext
+Wavelet.Semantics.sim_congr_link_preserves_init	Wavelet.Thm.Semantics.Link	documented	Classical.choice,propext,Quot.sound
+Wavelet.Semantics.Lts.SimilaritySt.Sim.congr_simp	Wavelet.Thm.Semantics.Link	documented	Classical.choice
+Wavelet.Semantics.sim_interp	Wavelet.Thm.Semantics.OpInterp	documented	Classical.choice,propext,Quot.sound
+Wavelet.Semantics.InterpSim.eq_1	Wavelet.Thm.Semantics.OpInterp	documented	Classical.choice
+Wavelet.Semantics.interpret.eq_1	Wavelet.Thm.Semantics.OpInterp	documented	
+Wavelet.Semantics.IORestrictedSimilarity.trans	Wavelet.Thm.Semantics.Simulation	documented	Quot.sound,propext,Classical.choice
+Wavelet.Semantics.PreservesInit.eq_1	Wavelet.Thm.Semantics.Simulation	documented	
+Wavelet.Semantics.Lts.IORestrictedStep.tail_non_tau	Wavelet.Thm.Semantics.Simulation	documented	propext
+Wavelet.Semantics.IORestrictedSimilaritySt.trans	Wavelet.Thm.Semantics.Simulation	documented	Quot.sound,propext,Classical.choice
+Wavelet.Semantics.Lts.IORestrictedStep.to_tau_star	Wavelet.Thm.Semantics.Simulation	documented	
+Wavelet.Semantics.WeakSimilarity.trans	Wavelet.Thm.Semantics.Simulation	documented	Quot.sound,propext,Classical.choice
+Wavelet.Semantics.instIsTransIORestrictedSimilarity	Wavelet.Thm.Semantics.Simulation	documented	Quot.sound,propext,Classical.choice
+Wavelet.Semantics.IORestrictedSimilarity.to_weak_sim	Wavelet.Thm.Semantics.Simulation	documented	Quot.sound,propext,Classical.choice
+Wavelet.Semantics.WeakSimilarity.refl	Wavelet.Thm.Semantics.Simulation	documented	propext,Quot.sound
+Wavelet.Semantics.StrongSimilaritySt.to_restricted_sim	Wavelet.Thm.Semantics.Simulation	documented	Classical.choice
+Wavelet.Semantics.IORestrictedSimilaritySt.map_tau_star	Wavelet.Thm.Semantics.Simulation	documented	Classical.choice
+Wavelet.Semantics.Lts.IORestrictedStep.tail_tau	Wavelet.Thm.Semantics.Simulation	documented	propext
+Wavelet.Semantics.IORestrictedSimilaritySt.trans_preserves_init	Wavelet.Thm.Semantics.Simulation	documented	Quot.sound,propext,Classical.choice
+Wavelet.Semantics.IORestrictedSimilaritySt.alt	Wavelet.Thm.Semantics.Simulation	documented	Classical.choice
+Wavelet.Semantics.IORestrictedSimilarity.refl	Wavelet.Thm.Semantics.Simulation	documented	propext,Quot.sound
+Wavelet.Semantics.Lts.IORestrictedStep.eq_rhs	Wavelet.Thm.Semantics.Simulation	documented	
+Wavelet.Semantics.Lts.IORestrictedStep.eq_lhs	Wavelet.Thm.Semantics.Simulation	documented	
+Wavelet.Semantics.Lts.IORestrictedStep.single	Wavelet.Thm.Semantics.Simulation	documented	
+Wavelet.Semantics.WeakSimilarity.alt	Wavelet.Thm.Semantics.Simulation	documented	Quot.sound,propext,Classical.choice
+Wavelet.Semantics.instIsReflIORestrictedSimilarity	Wavelet.Thm.Semantics.Simulation	documented	propext,Quot.sound
+Wavelet.Seq.Expr.AffineVar.wf_br_preserves_disjoint	Wavelet.Thm.Seq.AffineVar	documented	propext,Quot.sound
+Wavelet.Seq.Expr.AffineVar.wf_op_preserves_disjoint	Wavelet.Thm.Seq.AffineVar	documented	propext,Quot.sound
+Wavelet.Seq.Prog.InvConstProg.eq_1	Wavelet.Thm.Seq.Invariants	documented	propext,Quot.sound
+Wavelet.Seq.Prog.InvInitDeps'.eq_1	Wavelet.Thm.Seq.Invariants	documented	propext,Quot.sound
+Wavelet.Seq.Prog.InvInitDeps.eq_1	Wavelet.Thm.Seq.Invariants	documented	propext,Quot.sound
+Wavelet.Seq.Prog.output_init	Wavelet.Thm.Seq.Invariants	documented	propext,Quot.sound
+Wavelet.Seq.Prog.InvConstProg'.eq_def	Wavelet.Thm.Seq.Invariants	documented	propext,Quot.sound
+Wavelet.Seq.Prog.inv_init_deps	Wavelet.Thm.Seq.Invariants	documented	propext,Quot.sound
+Wavelet.Seq.Prog.inv_const_prog	Wavelet.Thm.Seq.Invariants	documented	propext,Quot.sound
+Wavelet.Seq.Fn.inv_const_fn	Wavelet.Thm.Seq.Invariants	documented	propext,Quot.sound
+Wavelet.Seq.Fn.semantics_output_init	Wavelet.Thm.Seq.Invariants	documented	propext,Quot.sound
+Wavelet.Seq.Prog.InvConstProg'.eq_1	Wavelet.Thm.Seq.Invariants	documented	propext,Quot.sound
+Wavelet.Seq.Prog.fold_init	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.Prog.state_fold_unfold_eq	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.Prog.fold_step	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.Prog.unfold_step	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.Prog.unfold_init	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.Prog.semantics_state	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.Prog.unfold_init_heq	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.Prog.state_unfold_fold_eq	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.Prog.foldState.eq_1	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.Prog.unfold_lts	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.Prog.unfold_is_invariant	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.Prog.fold_star	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.Prog.unfoldState.eq_1	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.Prog.unfold_star	Wavelet.Thm.Seq.Prog	documented	propext,Quot.sound
+Wavelet.Seq.var_map_fromList_get_vars_index	Wavelet.Thm.Seq.VarMap	documented	propext,Quot.sound,Classical.choice
+Wavelet.Seq.var_map_insert_vars_disj	Wavelet.Thm.Seq.VarMap	documented	propext,Quot.sound
+Wavelet.Seq.VarMap.removeVars.eq_1	Wavelet.Thm.Seq.VarMap	documented	propext
+Wavelet.Seq.VarMap.insertVars.eq_1	Wavelet.Thm.Seq.VarMap	documented	propext,Quot.sound
+Wavelet.Seq.VarMap.getVar.eq_1	Wavelet.Thm.Seq.VarMap	documented	
+Wavelet.Seq.VarMap.fromList.eq_1	Wavelet.Thm.Seq.VarMap	documented	
+Wavelet.Seq.var_map_remove_vars_disj	Wavelet.Thm.Seq.VarMap	documented	propext
+Wavelet.Seq.var_map_fromList_get_vars	Wavelet.Thm.Seq.VarMap	documented	propext,Quot.sound

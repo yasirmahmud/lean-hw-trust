@@ -1,0 +1,13 @@
+@bitonicSorter_sorts : ∀ {k : ℕ},
+  0 < k →
+    ∀ (n : ℕ) (x : Fin (2 ^ n) → Fin (k * 4) → Bool),
+      values ((bitonicSorter k n).eval x) = (values x).mergeSort fun x1 x2 => decide (x1 ≤ x2)
+@bitonicSorter_pipelined : ∀ {k : ℕ},
+  0 < k →
+    ∀ (n : ℕ) (xs : Shape.Val Ruby.Stream (Shape.vec (2 ^ n) (Shape.word (k * 4)))) (t : ℕ),
+      values (Shape.sample ((bitonicSorter k n).evalS xs) (t + Circuit.tri n)) =
+        (values (Shape.sample xs t)).mergeSort fun x1 x2 => decide (x1 ≤ x2)
+def Ruby.Sorter.values : {N w : ℕ} → (Fin N → Fin w → Bool) → List ℕ :=
+fun {N w} x => List.ofFn fun i => wordVal (x i)
+bitonicSorter_sorts (of_decide_eq_true (id (Eq.refl true))) 2
+  input : values ((bitonicSorter 1 2).eval input) = (values input).mergeSort fun x1 x2 => decide (x1 ≤ x2)

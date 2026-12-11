@@ -1,0 +1,27 @@
+{
+  "name": "kaufmann_saccomani",
+  "scope": "artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean",
+  "commands": [
+    {
+      "command": [
+        "bash",
+        "../../scripts/build-lean.sh"
+      ],
+      "exit": 0,
+      "wall_time_s": 18.359
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "examples/sp_ar_cl_4.lean"
+      ],
+      "exit": 0,
+      "wall_time_s": 32.33
+    }
+  ],
+  "wall_time_s": 50.695,
+  "complete": true,
+  "log_path": "audit/stage2/kaufmann_saccomani.log"
+}

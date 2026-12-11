@@ -1,0 +1,757 @@
+{
+  "batches": [
+    {
+      "crosschecks": 38,
+      "mismatches": 0,
+      "modules": [
+        "LambdaHDL",
+        "LambdaHDL.Backend.CppSim",
+        "LambdaHDL.Backend.FIRRTL",
+        "LambdaHDL.Backend.SMT2",
+        "LambdaHDL.Backend.Verilog",
+        "LambdaHDL.Backend.XDC",
+        "LambdaHDL.Core.AutoPipeline",
+        "LambdaHDL.Core.AutoSchedule",
+        "LambdaHDL.Core.Builder",
+        "LambdaHDL.Core.Bundle",
+        "LambdaHDL.Core.Check",
+        "LambdaHDL.Core.CheckSupport",
+        "LambdaHDL.Core.DAG",
+        "LambdaHDL.Core.DCE",
+        "LambdaHDL.Core.Domain",
+        "LambdaHDL.Core.EHR",
+        "LambdaHDL.Core.Estimate",
+        "LambdaHDL.Core.Expr",
+        "LambdaHDL.Core.FSM",
+        "LambdaHDL.Core.Keywords",
+        "LambdaHDL.Core.Module",
+        "LambdaHDL.Core.Pipeline",
+        "LambdaHDL.Core.Refinement",
+        "LambdaHDL.Core.Schedule",
+        "LambdaHDL.Core.Settle",
+        "LambdaHDL.Core.Struct",
+        "LambdaHDL.Core.Type",
+        "LambdaHDL.Examples.AXIFunctional",
+        "LambdaHDL.Examples.AsyncFIFORefinement",
+        "LambdaHDL.Examples.Regressions",
+        "LambdaHDL.Examples.Showcase",
+        "LambdaHDL.Examples.StreamingExamples",
+        "LambdaHDL.Examples.SupportExample",
+        "LambdaHDL.Examples.TinyTapeout",
+        "LambdaHDL.Examples.ULX3STop",
+        "LambdaHDL.Examples.WideMulPipe",
+        "LambdaHDL.Examples.XilinxUltraScale",
+        "LambdaHDL.Explore",
+        "LambdaHDL.Explore.Routing",
+        "LambdaHDL.Proofs.CSEModule",
+        "LambdaHDL.Proofs.DesignOpt",
+        "LambdaHDL.Proofs.ScheduleORAAT",
+        "LambdaHDL.Proofs.Soundness",
+        "LambdaHDL.Proofs.StepCongr",
+        "LambdaHDL.Proofs.Support",
+        "LambdaHDL.Protocols.AXI4",
+        "LambdaHDL.Protocols.AXI4Burst",
+        "LambdaHDL.Protocols.AXI4Crossbar",
+        "LambdaHDL.Protocols.AXI4Lite",
+        "LambdaHDL.Protocols.AXI4Mux4",
+        "LambdaHDL.Protocols.AXIS",
+        "LambdaHDL.Protocols.AsyncFIFO",
+        "LambdaHDL.Protocols.Cache",
+        "LambdaHDL.Protocols.Peripherals",
+        "LambdaHDL.Protocols.Streaming",
+        "LambdaHDL.Protocols.Xilinx",
+        "LambdaHDL.Sim.SMTVCD",
+        "LambdaHDL.Sim.VCD",
+        "LambdaHDL.StdLib",
+        "LambdaHDL.Tactics.BitBlast",
+        "LambdaHDL.Tests.BitBlast",
+        "LambdaHDL.Tests.Keywords"
+      ],
+      "stem": "closure-batch-0"
+    }
+  ],
+  "counts": {
+    "bv_decide": 0,
+    "custom_axiom": 0,
+    "kernel": 304,
+    "kernel_skipped": 0,
+    "native_decide": 0,
+    "sorry": 0
+  },
+  "counts_by_kind": {
+    "documented": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 304,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "supplemental": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "counts_by_module": {
+    "LambdaHDL": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Backend.CppSim": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Backend.FIRRTL": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Backend.SMT2": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Backend.Verilog": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Backend.XDC": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.AutoPipeline": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.AutoSchedule": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Builder": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Bundle": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Check": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.CheckSupport": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 25,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.DAG": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 16,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.DCE": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Domain": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.EHR": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Estimate": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Expr": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.FSM": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Keywords": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Module": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Pipeline": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Refinement": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Schedule": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Settle": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 33,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Struct": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Core.Type": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Examples.AXIFunctional": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Examples.AsyncFIFORefinement": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Examples.Regressions": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Examples.Showcase": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Examples.StreamingExamples": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Examples.SupportExample": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Examples.TinyTapeout": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Examples.ULX3STop": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Examples.WideMulPipe": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Examples.XilinxUltraScale": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Explore": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Explore.Routing": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Proofs.CSEModule": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 12,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Proofs.DesignOpt": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Proofs.ScheduleORAAT": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Proofs.Soundness": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 19,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Proofs.StepCongr": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Proofs.Support": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 21,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Protocols.AXI4": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Protocols.AXI4Burst": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Protocols.AXI4Crossbar": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Protocols.AXI4Lite": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Protocols.AXI4Mux4": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Protocols.AXIS": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Protocols.AsyncFIFO": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Protocols.Cache": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Protocols.Peripherals": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Protocols.Streaming": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 16,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Protocols.Xilinx": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Sim.SMTVCD": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Sim.VCD": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.StdLib": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Tactics.BitBlast": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 11,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Tests.BitBlast": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "LambdaHDL.Tests.Keywords": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "crosschecks": {
+    "count": 38,
+    "mismatches": 0
+  },
+  "custom_axioms": {},
+  "documented_modules": [
+    "LambdaHDL",
+    "LambdaHDL.Backend.CppSim",
+    "LambdaHDL.Backend.FIRRTL",
+    "LambdaHDL.Backend.SMT2",
+    "LambdaHDL.Backend.Verilog",
+    "LambdaHDL.Backend.XDC",
+    "LambdaHDL.Core.AutoPipeline",
+    "LambdaHDL.Core.AutoSchedule",
+    "LambdaHDL.Core.Builder",
+    "LambdaHDL.Core.Bundle",
+    "LambdaHDL.Core.Check",
+    "LambdaHDL.Core.CheckSupport",
+    "LambdaHDL.Core.DAG",
+    "LambdaHDL.Core.DCE",
+    "LambdaHDL.Core.Domain",
+    "LambdaHDL.Core.EHR",
+    "LambdaHDL.Core.Estimate",
+    "LambdaHDL.Core.Expr",
+    "LambdaHDL.Core.FSM",
+    "LambdaHDL.Core.Keywords",
+    "LambdaHDL.Core.Module",
+    "LambdaHDL.Core.Pipeline",
+    "LambdaHDL.Core.Refinement",
+    "LambdaHDL.Core.Schedule",
+    "LambdaHDL.Core.Settle",
+    "LambdaHDL.Core.Struct",
+    "LambdaHDL.Core.Type",
+    "LambdaHDL.Examples.AXIFunctional",
+    "LambdaHDL.Examples.AsyncFIFORefinement",
+    "LambdaHDL.Examples.Regressions",
+    "LambdaHDL.Examples.Showcase",
+    "LambdaHDL.Examples.StreamingExamples",
+    "LambdaHDL.Examples.SupportExample",
+    "LambdaHDL.Examples.TinyTapeout",
+    "LambdaHDL.Examples.ULX3STop",
+    "LambdaHDL.Examples.WideMulPipe",
+    "LambdaHDL.Examples.XilinxUltraScale",
+    "LambdaHDL.Explore",
+    "LambdaHDL.Explore.Routing",
+    "LambdaHDL.Proofs.CSEModule",
+    "LambdaHDL.Proofs.DesignOpt",
+    "LambdaHDL.Proofs.ScheduleORAAT",
+    "LambdaHDL.Proofs.Soundness",
+    "LambdaHDL.Proofs.StepCongr",
+    "LambdaHDL.Proofs.Support",
+    "LambdaHDL.Protocols.AXI4",
+    "LambdaHDL.Protocols.AXI4Burst",
+    "LambdaHDL.Protocols.AXI4Crossbar",
+    "LambdaHDL.Protocols.AXI4Lite",
+    "LambdaHDL.Protocols.AXI4Mux4",
+    "LambdaHDL.Protocols.AXIS",
+    "LambdaHDL.Protocols.AsyncFIFO",
+    "LambdaHDL.Protocols.Cache",
+    "LambdaHDL.Protocols.Peripherals",
+    "LambdaHDL.Protocols.Streaming",
+    "LambdaHDL.Protocols.Xilinx",
+    "LambdaHDL.Sim.SMTVCD",
+    "LambdaHDL.Sim.VCD",
+    "LambdaHDL.StdLib",
+    "LambdaHDL.Tactics.BitBlast",
+    "LambdaHDL.Tests.BitBlast",
+    "LambdaHDL.Tests.Keywords"
+  ],
+  "exit_code": 0,
+  "generated_excluded": 643,
+  "import_conflict_splits": [],
+  "kernel_skipped": [],
+  "missing_sources": [],
+  "modules": [
+    "LambdaHDL",
+    "LambdaHDL.Backend.CppSim",
+    "LambdaHDL.Backend.FIRRTL",
+    "LambdaHDL.Backend.SMT2",
+    "LambdaHDL.Backend.Verilog",
+    "LambdaHDL.Backend.XDC",
+    "LambdaHDL.Core.AutoPipeline",
+    "LambdaHDL.Core.AutoSchedule",
+    "LambdaHDL.Core.Builder",
+    "LambdaHDL.Core.Bundle",
+    "LambdaHDL.Core.Check",
+    "LambdaHDL.Core.CheckSupport",
+    "LambdaHDL.Core.DAG",
+    "LambdaHDL.Core.DCE",
+    "LambdaHDL.Core.Domain",
+    "LambdaHDL.Core.EHR",
+    "LambdaHDL.Core.Estimate",
+    "LambdaHDL.Core.Expr",
+    "LambdaHDL.Core.FSM",
+    "LambdaHDL.Core.Keywords",
+    "LambdaHDL.Core.Module",
+    "LambdaHDL.Core.Pipeline",
+    "LambdaHDL.Core.Refinement",
+    "LambdaHDL.Core.Schedule",
+    "LambdaHDL.Core.Settle",
+    "LambdaHDL.Core.Struct",
+    "LambdaHDL.Core.Type",
+    "LambdaHDL.Examples.AXIFunctional",
+    "LambdaHDL.Examples.AsyncFIFORefinement",
+    "LambdaHDL.Examples.Regressions",
+    "LambdaHDL.Examples.Showcase",
+    "LambdaHDL.Examples.StreamingExamples",
+    "LambdaHDL.Examples.SupportExample",
+    "LambdaHDL.Examples.TinyTapeout",
+    "LambdaHDL.Examples.ULX3STop",
+    "LambdaHDL.Examples.WideMulPipe",
+    "LambdaHDL.Examples.XilinxUltraScale",
+    "LambdaHDL.Explore",
+    "LambdaHDL.Explore.Routing",
+    "LambdaHDL.Proofs.CSEModule",
+    "LambdaHDL.Proofs.DesignOpt",
+    "LambdaHDL.Proofs.ScheduleORAAT",
+    "LambdaHDL.Proofs.Soundness",
+    "LambdaHDL.Proofs.StepCongr",
+    "LambdaHDL.Proofs.Support",
+    "LambdaHDL.Protocols.AXI4",
+    "LambdaHDL.Protocols.AXI4Burst",
+    "LambdaHDL.Protocols.AXI4Crossbar",
+    "LambdaHDL.Protocols.AXI4Lite",
+    "LambdaHDL.Protocols.AXI4Mux4",
+    "LambdaHDL.Protocols.AXIS",
+    "LambdaHDL.Protocols.AsyncFIFO",
+    "LambdaHDL.Protocols.Cache",
+    "LambdaHDL.Protocols.Peripherals",
+    "LambdaHDL.Protocols.Streaming",
+    "LambdaHDL.Protocols.Xilinx",
+    "LambdaHDL.Sim.SMTVCD",
+    "LambdaHDL.Sim.VCD",
+    "LambdaHDL.StdLib",
+    "LambdaHDL.Tactics.BitBlast",
+    "LambdaHDL.Tests.BitBlast",
+    "LambdaHDL.Tests.Keywords"
+  ],
+  "native_impl_findings": [],
+  "project": "$ROOT/artifacts/lambda-hdl",
+  "runtime_seconds": 74.4,
+  "sorry_theorems": [],
+  "source_scan": {
+    "counts": {
+      "admit": 0,
+      "axiom_decl": 0,
+      "bv_decide": 0,
+      "debug_skipKernelTC": 0,
+      "decide_native": 0,
+      "extern_attr": 0,
+      "implemented_by": 0,
+      "maxHeartbeats_0": 0,
+      "native_decide": 0,
+      "ofReduceBool": 0,
+      "sorry": 0,
+      "unsafe_decl": 0
+    },
+    "files": [],
+    "lean_files": 76
+  }
+}

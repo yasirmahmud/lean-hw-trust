@@ -1,0 +1,29 @@
+{
+  "name": "LNSym",
+  "result": "success",
+  "wall_time_s": 163.873,
+  "commands": [
+    {
+      "command": "lean --version",
+      "exit": 0,
+      "wall_time_s": 0.09
+    },
+    {
+      "command": "lake --version",
+      "exit": 0,
+      "wall_time_s": 0.079
+    },
+    {
+      "command": "make -j1 all",
+      "exit": 0,
+      "wall_time_s": 115.026
+    },
+    {
+      "command": "lake build Specs",
+      "exit": 0,
+      "wall_time_s": 48.657
+    }
+  ],
+  "attempt": 2,
+  "env_workaround": "LEAN_CC=lean-cc-wrap;LEAN_AR=/usr/bin/ar;SSL_CERT_FILE=/etc/pki/tls/certs/ca-bundle.crt"
+}

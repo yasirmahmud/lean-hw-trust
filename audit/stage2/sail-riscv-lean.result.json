@@ -1,0 +1,20 @@
+{
+  "name": "sail-riscv-lean",
+  "scope": "artifacts/sail-riscv-lean",
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "LeanRV64D"
+      ],
+      "exit": 0,
+      "wall_time_s": 1.77
+    }
+  ],
+  "wall_time_s": 1.77,
+  "complete": true,
+  "log_path": "audit/stage2/sail-riscv-lean.log",
+  "finished_by": "claude stage2_finish_claude.py (A3 stopped at Codex usage limit)"
+}

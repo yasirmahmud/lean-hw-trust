@@ -1,0 +1,275 @@
+[
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "BirdMeertens.Adder",
+    "ordinal": 1,
+    "theorem": "BirdMeertens.Adder.sklansky.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "BirdMeertens.Adder",
+    "ordinal": 26,
+    "theorem": "BirdMeertens.Adder.Sig.const.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "BirdMeertens.Adder",
+    "ordinal": 51,
+    "theorem": "BirdMeertens.Adder.val.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "BirdMeertens.CRC",
+    "ordinal": 76,
+    "theorem": "BirdMeertens.CRC.foldl_horner"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "BirdMeertens.CRC",
+    "ordinal": 101,
+    "theorem": "BirdMeertens.CRC.horner.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "BirdMeertens.CRC",
+    "ordinal": 126,
+    "theorem": "BirdMeertens.CRC.degree_toPoly_lt"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "BirdMeertens.Kadane",
+    "ordinal": 151,
+    "theorem": "BirdMeertens.inits.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "BirdMeertens.Sorters",
+    "ordinal": 176,
+    "theorem": "BirdMeertens.Sorters.getElem?_evensIdx"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "BirdMeertens.Sorters",
+    "ordinal": 201,
+    "theorem": "BirdMeertens.Sorters.LP.two"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "BirdMeertens.Sorters",
+    "ordinal": 226,
+    "theorem": "BirdMeertens.Sorters.interleave_swap"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "BirdMeertens.Sorters",
+    "ordinal": 251,
+    "theorem": "BirdMeertens.Sorters.vfly.eq_2"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "BirdMeertens.Sorters",
+    "ordinal": 276,
+    "theorem": "BirdMeertens.Sorters.alt_ilv_unriffle_ilv_rev"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "BirdMeertens.Sorters",
+    "ordinal": 301,
+    "theorem": "BirdMeertens.Sorters.interleave.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.Combinators",
+    "ordinal": 326,
+    "theorem": "Ruby.Wiring.mk.congr_simp"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Ruby.Core",
+    "ordinal": 351,
+    "theorem": "Ruby.Circuit.seq.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Ruby.Core",
+    "ordinal": 376,
+    "theorem": "Ruby.Wiring.mk.inj"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Ruby.Latency",
+    "ordinal": 401,
+    "theorem": "Ruby.Circuit.vfly.eq_def"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.Latency",
+    "ordinal": 426,
+    "theorem": "Ruby.Circuit.latency_idC"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Ruby.Layout",
+    "ordinal": 451,
+    "theorem": "Ruby.Circuit.sites.eq_4"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Ruby.Layout",
+    "ordinal": 476,
+    "theorem": "Ruby.Circuit.sites.eq_3"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Ruby.Netlist",
+    "ordinal": 501,
+    "theorem": "Ruby.InstKind.fdce.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Ruby.NetlistLayout",
+    "ordinal": 526,
+    "theorem": "Ruby.Prim.gen.eq_3"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.NetlistSemantics",
+    "ordinal": 551,
+    "theorem": "Ruby.allBelow_pair"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Ruby.Shape",
+    "ordinal": 576,
+    "theorem": "Ruby.Shape.bit.sizeOf_spec"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Ruby.Sorter.CellProof",
+    "ordinal": 601,
+    "theorem": "Ruby.get4.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.Sorter.Correctness",
+    "ordinal": 626,
+    "theorem": "Ruby.Sorter.latency_muxReg"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.Sorter.Layout",
+    "ordinal": 651,
+    "theorem": "Ruby.Sorter.size_idC"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.Sorter.Layout",
+    "ordinal": 676,
+    "theorem": "Ruby.Sorter.size_sortB"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Ruby.Sorter.Layout",
+    "ordinal": 701,
+    "theorem": "Ruby.Sorter.xnorLut.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Ruby.Sorter.Layout",
+    "ordinal": 726,
+    "theorem": "Ruby.Circuit.NoOverlap.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.Sorting.Laws",
+    "ordinal": 751,
+    "theorem": "Ruby.Vec.eq_quad"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.Sorting.Merge",
+    "ordinal": 776,
+    "theorem": "Ruby.Vec.eq_ind_one"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.Sorting.Merge",
+    "ordinal": 801,
+    "theorem": "Ruby.Vec.evensIdx_ind"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.Sorting.Periodic",
+    "ordinal": 826,
+    "theorem": "Ruby.Vec.periodicOE_sorts"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.Sorting.Refinement",
+    "ordinal": 851,
+    "theorem": "Ruby.Vec.parl_id_rev_two"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.Sorting.ZeroOne",
+    "ordinal": 876,
+    "theorem": "Ruby.Vec.IsPerm.seq"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.Sorting.ZeroOne",
+    "ordinal": 901,
+    "theorem": "Ruby.Vec.IsPerm.evens"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Ruby.Vec",
+    "ordinal": 926,
+    "theorem": "Ruby.Vec.midPair_eq_of_not_end"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Ruby.Vec",
+    "ordinal": 951,
+    "theorem": "Ruby.Vec.unriffle.eq_1"
+  }
+]

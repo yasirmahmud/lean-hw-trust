@@ -1,0 +1,611 @@
+{
+  "queries": [
+    {
+      "target": "HDLean",
+      "exit": 0,
+      "modules": [
+        "HDLean.Semantics.Machine",
+        "HDLean.Semantics.Reset",
+        "HDLean.Semantics.Composition",
+        "HDLean.Semantics.Retirement",
+        "HDLean.Semantics.Clock",
+        "HDLean.Semantics.GrayProof",
+        "HDLean.Lib.Memory",
+        "HDLean.Lib.Network",
+        "HDLean.Core.Dag",
+        "HDLean.Backend.Graph",
+        "HDLean.Netlist.DagLower",
+        "HDLean.Verification.Simulation",
+        "HDLean.Backend.TextCodec",
+        "HDLean.Backend.AigerProved",
+        "HDLean.Backend.TextGrammar",
+        "HDLean.Backend.SystemVerilogProved",
+        "HDLean.Backend.RTLILProved",
+        "HDLean.Netlist.DagTight",
+        "HDLean.Netlist.Optimize",
+        "HDLean.Backend.DagEmit",
+        "HDLean.Rtl.Blast.ToDag",
+        "HDLean.Rtl.Syntax",
+        "HDLean.Rtl.Semantics",
+        "HDLean.Rtl.Blast.Vec",
+        "HDLean.Backend.Validate",
+        "HDLean.Backend.AigerBinary",
+        "HDLean.Backend.DagEmitValidated",
+        "HDLean.Rtl.Valid",
+        "HDLean.Rtl.Build",
+        "HDLean.Rtl.Hoare",
+        "HDLean.Rtl.Tactic",
+        "HDLean.Rtl.Bundle",
+        "HDLean.Rtl.Mealy",
+        "HDLean.Rtl.Record",
+        "HDLean.Rtl.Design",
+        "HDLean.Rtl.Instance",
+        "HDLean.Rtl.Lex",
+        "HDLean.Rtl.TextBase",
+        "HDLean.Rtl.SystemVerilog",
+        "HDLean.Rtl.RTLILStmt",
+        "HDLean.Rtl.RTLIL",
+        "HDLean.Rtl.RTLILProof",
+        "HDLean.Rtl.Memory",
+        "HDLean.Rtl.Blast.Cell",
+        "HDLean.Rtl.Blast.Module",
+        "HDLean.Rtl.Blast.Correct",
+        "HDLean.Rtl.Blast.Reset",
+        "HDLean.Rtl.Blast.Top",
+        "HDLean.Rtl.Optimize",
+        "HDLean.Rtl.Compact",
+        "HDLean.Rtl.Multi",
+        "HDLean.Rtl.MultiText",
+        "HDLean.Rtl.MealyCells",
+        "HDLean.Rtl.MealyDesign",
+        "HDLean.Rtl.Named",
+        "HDLean"
+      ]
+    },
+    {
+      "target": "Designs",
+      "exit": 0,
+      "modules": [
+        "Designs.Counter.Spec",
+        "Designs.Counter.Interface",
+        "Designs.Counter.Word",
+        "Designs.Counter.Challenge",
+        "Designs.Fifo.Spec",
+        "Designs.Fifo.Interface",
+        "Designs.Fifo.Word",
+        "Designs.Fifo.Challenge",
+        "Designs.Fifo.Circular",
+        "Designs.Fifo.CircularProof",
+        "Designs.Fifo.CircularQueue",
+        "Designs.Fifo.CircularWord",
+        "Designs.CircularFifo.Challenge",
+        "Designs.SkidBuffer.Spec",
+        "Designs.SkidBuffer.Interface",
+        "Designs.SkidBuffer.Word",
+        "Designs.SkidBuffer.Challenge",
+        "Designs.AsyncFifo.Spec",
+        "Designs.AsyncFifo.Interface",
+        "Designs.AsyncFifo.Model",
+        "Designs.AsyncFifo.Proof",
+        "Designs.AsyncFifo.QueueRefinement",
+        "Designs.AsyncFifo.Progress",
+        "Designs.AsyncFifo.Word",
+        "Designs.AsyncFifo.Challenge",
+        "Designs.RAM.Interface",
+        "Designs.RAM.Word",
+        "Designs.RAM.Challenge",
+        "Designs.Toy16.Spec",
+        "Designs.Toy16.Interface",
+        "Designs.Toy16.Word",
+        "Designs.Toy16.WordAlu",
+        "Designs.Toy16.WordCore",
+        "Designs.Toy16.WordBody",
+        "Designs.Toy16.WordStep",
+        "Designs.Toy16.WordRefinement",
+        "Designs.Toy16.WordProof",
+        "Designs.Toy16.Challenge",
+        "Designs.Toy16.Programs",
+        "Designs.Optimized.Transfer",
+        "Designs.RtlOps",
+        "Designs.Review",
+        "Designs"
+      ]
+    },
+    {
+      "target": "Tests",
+      "exit": 0,
+      "modules": [
+        "Tests.Dag",
+        "Tests.BackendProved",
+        "Tests.Euler",
+        "Tests"
+      ]
+    }
+  ],
+  "modules": {
+    "Designs": {
+      "path": "$ROOT/artifacts/HDLean/Designs.lean",
+      "bv_decide": false
+    },
+    "Designs.AsyncFifo.Challenge": {
+      "path": "$ROOT/artifacts/HDLean/Designs/AsyncFifo/Challenge.lean",
+      "bv_decide": false
+    },
+    "Designs.AsyncFifo.Interface": {
+      "path": "$ROOT/artifacts/HDLean/Designs/AsyncFifo/Interface.lean",
+      "bv_decide": false
+    },
+    "Designs.AsyncFifo.Model": {
+      "path": "$ROOT/artifacts/HDLean/Designs/AsyncFifo/Model.lean",
+      "bv_decide": false
+    },
+    "Designs.AsyncFifo.Progress": {
+      "path": "$ROOT/artifacts/HDLean/Designs/AsyncFifo/Progress.lean",
+      "bv_decide": false
+    },
+    "Designs.AsyncFifo.Proof": {
+      "path": "$ROOT/artifacts/HDLean/Designs/AsyncFifo/Proof.lean",
+      "bv_decide": false
+    },
+    "Designs.AsyncFifo.QueueRefinement": {
+      "path": "$ROOT/artifacts/HDLean/Designs/AsyncFifo/QueueRefinement.lean",
+      "bv_decide": false
+    },
+    "Designs.AsyncFifo.Spec": {
+      "path": "$ROOT/artifacts/HDLean/Designs/AsyncFifo/Spec.lean",
+      "bv_decide": false
+    },
+    "Designs.AsyncFifo.Word": {
+      "path": "$ROOT/artifacts/HDLean/Designs/AsyncFifo/Word.lean",
+      "bv_decide": false
+    },
+    "Designs.CircularFifo.Challenge": {
+      "path": "$ROOT/artifacts/HDLean/Designs/CircularFifo/Challenge.lean",
+      "bv_decide": false
+    },
+    "Designs.Counter.Challenge": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Counter/Challenge.lean",
+      "bv_decide": false
+    },
+    "Designs.Counter.Interface": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Counter/Interface.lean",
+      "bv_decide": false
+    },
+    "Designs.Counter.Spec": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Counter/Spec.lean",
+      "bv_decide": false
+    },
+    "Designs.Counter.Word": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Counter/Word.lean",
+      "bv_decide": false
+    },
+    "Designs.Fifo.Challenge": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Fifo/Challenge.lean",
+      "bv_decide": false
+    },
+    "Designs.Fifo.Circular": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Fifo/Circular.lean",
+      "bv_decide": false
+    },
+    "Designs.Fifo.CircularProof": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Fifo/CircularProof.lean",
+      "bv_decide": false
+    },
+    "Designs.Fifo.CircularQueue": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Fifo/CircularQueue.lean",
+      "bv_decide": false
+    },
+    "Designs.Fifo.CircularWord": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Fifo/CircularWord.lean",
+      "bv_decide": false
+    },
+    "Designs.Fifo.Interface": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Fifo/Interface.lean",
+      "bv_decide": false
+    },
+    "Designs.Fifo.Spec": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Fifo/Spec.lean",
+      "bv_decide": false
+    },
+    "Designs.Fifo.Word": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Fifo/Word.lean",
+      "bv_decide": false
+    },
+    "Designs.Optimized.Transfer": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Optimized/Transfer.lean",
+      "bv_decide": false
+    },
+    "Designs.RAM.Challenge": {
+      "path": "$ROOT/artifacts/HDLean/Designs/RAM/Challenge.lean",
+      "bv_decide": false
+    },
+    "Designs.RAM.Interface": {
+      "path": "$ROOT/artifacts/HDLean/Designs/RAM/Interface.lean",
+      "bv_decide": false
+    },
+    "Designs.RAM.Word": {
+      "path": "$ROOT/artifacts/HDLean/Designs/RAM/Word.lean",
+      "bv_decide": false
+    },
+    "Designs.Review": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Review.lean",
+      "bv_decide": false
+    },
+    "Designs.RtlOps": {
+      "path": "$ROOT/artifacts/HDLean/Designs/RtlOps.lean",
+      "bv_decide": false
+    },
+    "Designs.SkidBuffer.Challenge": {
+      "path": "$ROOT/artifacts/HDLean/Designs/SkidBuffer/Challenge.lean",
+      "bv_decide": false
+    },
+    "Designs.SkidBuffer.Interface": {
+      "path": "$ROOT/artifacts/HDLean/Designs/SkidBuffer/Interface.lean",
+      "bv_decide": false
+    },
+    "Designs.SkidBuffer.Spec": {
+      "path": "$ROOT/artifacts/HDLean/Designs/SkidBuffer/Spec.lean",
+      "bv_decide": false
+    },
+    "Designs.SkidBuffer.Word": {
+      "path": "$ROOT/artifacts/HDLean/Designs/SkidBuffer/Word.lean",
+      "bv_decide": false
+    },
+    "Designs.Toy16.Challenge": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Toy16/Challenge.lean",
+      "bv_decide": false
+    },
+    "Designs.Toy16.Interface": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Toy16/Interface.lean",
+      "bv_decide": false
+    },
+    "Designs.Toy16.Programs": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Toy16/Programs.lean",
+      "bv_decide": false
+    },
+    "Designs.Toy16.Spec": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Toy16/Spec.lean",
+      "bv_decide": false
+    },
+    "Designs.Toy16.Word": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Toy16/Word.lean",
+      "bv_decide": false
+    },
+    "Designs.Toy16.WordAlu": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Toy16/WordAlu.lean",
+      "bv_decide": false
+    },
+    "Designs.Toy16.WordBody": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Toy16/WordBody.lean",
+      "bv_decide": false
+    },
+    "Designs.Toy16.WordCore": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Toy16/WordCore.lean",
+      "bv_decide": false
+    },
+    "Designs.Toy16.WordProof": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Toy16/WordProof.lean",
+      "bv_decide": false
+    },
+    "Designs.Toy16.WordRefinement": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Toy16/WordRefinement.lean",
+      "bv_decide": false
+    },
+    "Designs.Toy16.WordStep": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Toy16/WordStep.lean",
+      "bv_decide": false
+    },
+    "HDLean": {
+      "path": "$ROOT/artifacts/HDLean/HDLean.lean",
+      "bv_decide": false
+    },
+    "HDLean.Backend.AigerBinary": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Backend/AigerBinary.lean",
+      "bv_decide": false
+    },
+    "HDLean.Backend.AigerProved": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Backend/AigerProved.lean",
+      "bv_decide": false
+    },
+    "HDLean.Backend.DagEmit": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Backend/DagEmit.lean",
+      "bv_decide": false
+    },
+    "HDLean.Backend.DagEmitValidated": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Backend/DagEmitValidated.lean",
+      "bv_decide": false
+    },
+    "HDLean.Backend.Graph": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Backend/Graph.lean",
+      "bv_decide": false
+    },
+    "HDLean.Backend.RTLILProved": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Backend/RTLILProved.lean",
+      "bv_decide": false
+    },
+    "HDLean.Backend.SystemVerilogProved": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Backend/SystemVerilogProved.lean",
+      "bv_decide": false
+    },
+    "HDLean.Backend.TextCodec": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Backend/TextCodec.lean",
+      "bv_decide": false
+    },
+    "HDLean.Backend.TextGrammar": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Backend/TextGrammar.lean",
+      "bv_decide": false
+    },
+    "HDLean.Backend.Validate": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Backend/Validate.lean",
+      "bv_decide": false
+    },
+    "HDLean.Core.Dag": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Core/Dag.lean",
+      "bv_decide": false
+    },
+    "HDLean.Lib.Memory": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Lib/Memory.lean",
+      "bv_decide": false
+    },
+    "HDLean.Lib.Network": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Lib/Network.lean",
+      "bv_decide": false
+    },
+    "HDLean.Netlist.DagLower": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Netlist/DagLower.lean",
+      "bv_decide": false
+    },
+    "HDLean.Netlist.DagTight": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Netlist/DagTight.lean",
+      "bv_decide": false
+    },
+    "HDLean.Netlist.Optimize": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Netlist/Optimize.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Blast.Cell": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Blast/Cell.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Blast.Correct": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Blast/Correct.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Blast.Module": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Blast/Module.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Blast.Reset": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Blast/Reset.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Blast.ToDag": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Blast/ToDag.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Blast.Top": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Blast/Top.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Blast.Vec": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Blast/Vec.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Build": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Build.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Bundle": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Bundle.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Compact": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Compact.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Design": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Design.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Hoare": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Hoare.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Instance": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Instance.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Lex": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Lex.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Mealy": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Mealy.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.MealyCells": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/MealyCells.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.MealyDesign": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/MealyDesign.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Memory": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Memory.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Multi": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Multi.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.MultiText": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/MultiText.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Named": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Named.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Optimize": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Optimize.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.RTLIL": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/RTLIL.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.RTLILProof": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/RTLILProof.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.RTLILStmt": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/RTLILStmt.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Record": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Record.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Semantics": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Semantics.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Syntax": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Syntax.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.SystemVerilog": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/SystemVerilog.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Tactic": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Tactic.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.TextBase": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/TextBase.lean",
+      "bv_decide": false
+    },
+    "HDLean.Rtl.Valid": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Rtl/Valid.lean",
+      "bv_decide": false
+    },
+    "HDLean.Semantics.Clock": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Semantics/Clock.lean",
+      "bv_decide": false
+    },
+    "HDLean.Semantics.Composition": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Semantics/Composition.lean",
+      "bv_decide": false
+    },
+    "HDLean.Semantics.GrayProof": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Semantics/GrayProof.lean",
+      "bv_decide": false
+    },
+    "HDLean.Semantics.Machine": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Semantics/Machine.lean",
+      "bv_decide": false
+    },
+    "HDLean.Semantics.Reset": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Semantics/Reset.lean",
+      "bv_decide": false
+    },
+    "HDLean.Semantics.Retirement": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Semantics/Retirement.lean",
+      "bv_decide": false
+    },
+    "HDLean.Verification.Simulation": {
+      "path": "$ROOT/artifacts/HDLean/HDLean/Verification/Simulation.lean",
+      "bv_decide": false
+    },
+    "Tests": {
+      "path": "$ROOT/artifacts/HDLean/Tests.lean",
+      "bv_decide": false
+    },
+    "Tests.BackendProved": {
+      "path": "$ROOT/artifacts/HDLean/Tests/BackendProved.lean",
+      "bv_decide": false
+    },
+    "Tests.Dag": {
+      "path": "$ROOT/artifacts/HDLean/Tests/Dag.lean",
+      "bv_decide": false
+    },
+    "Tests.Euler": {
+      "path": "$ROOT/artifacts/HDLean/Tests/Euler.lean",
+      "bv_decide": false
+    },
+    "Designs.Euler": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Designs.Euler.Bcd": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler/Bcd.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Designs.Euler.Kit": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler/Kit.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Designs.Euler.P010": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler/P010.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Designs.Euler.P014": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler/P014.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Designs.Euler.P025": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler/P025.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Designs.Euler.P031": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler/P031.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Designs.Euler.P043": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler/P043.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Designs.Euler.P048": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler/P048.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Designs.Euler.P057": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler/P057.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Designs.Euler.P058": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler/P058.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Designs.Euler.P092": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler/P092.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Designs.Euler.P097": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler/P097.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    },
+    "Designs.Euler.Report": {
+      "path": "$ROOT/artifacts/HDLean/Designs/Euler/Report.lean",
+      "bv_decide": false,
+      "origin": "imported module observed in build log"
+    }
+  },
+  "observed_expanded": true,
+  "observed_unresolved": []
+}

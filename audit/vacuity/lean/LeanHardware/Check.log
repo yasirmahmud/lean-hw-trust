@@ -1,0 +1,60 @@
+CaseCPU.Bridge.rtl_isa_refinement : ∀ (r : LeanRTL.Env) (i : CaseCPU.Bridge.Pins) (o : LeanRTL.Env)
+  (xs : List (CaseCPU.Bridge.Pins × LeanRTL.Env)),
+  i.reset = true →
+    (CaseCPU.Bridge.project (CaseCPU.Bridge.rawOf (CaseCPU.Bridge.rtlRun (CaseCPU.Bridge.rtlStep r i o) xs))).arch =
+      CaseCPU.reference (CaseCPU.initial (CaseCPU.Bridge.readRF i.seed))
+        (CaseCPU.initial (CaseCPU.Bridge.readRF i.seed)).arch (List.map (fun x => CaseCPU.Bridge.specInput x.fst) xs)
+CaseCPU.Bridge.rtl_cycle_refinement : ∀ (r : LeanRTL.Env) (i : CaseCPU.Bridge.Pins) (o : LeanRTL.Env)
+  (xs : List (CaseCPU.Bridge.Pins × LeanRTL.Env)),
+  i.reset = true →
+    CaseCPU.Bridge.project (CaseCPU.Bridge.rawOf (CaseCPU.Bridge.rtlRun (CaseCPU.Bridge.rtlStep r i o) xs)) =
+      CaseCPU.run (CaseCPU.initial (CaseCPU.Bridge.readRF i.seed))
+        (List.map (fun x => CaseCPU.Bridge.specInput x.fst) xs)
+CaseCPU.reset_refinement : ∀ (rf : CaseCPU.Reg → CaseCPU.Word) (xs : List CaseCPU.Input),
+  (CaseCPU.run (CaseCPU.initial rf) xs).arch = CaseCPU.reference (CaseCPU.initial rf) (CaseCPU.initial rf).arch xs
+'CaseCPU.Bridge.rtl_isa_refinement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ CPUShallow.topology._native.native_decide.ax_1_1,
+ CaseCPU.Bridge.accept_condition._native.bv_decide.ax_1_6,
+ CaseCPU.Bridge.circuit_immediate._native.bv_decide.ax_1_8,
+ CaseCPU.Bridge.circuit_reset._native.bv_decide.ax_1_6,
+ CaseCPU.Bridge.circuit_w137._native.bv_decide.ax_1_58,
+ CaseCPU.Bridge.circuit_w140._native.bv_decide.ax_1_58,
+ CaseCPU.Bridge.code_I._native.bv_decide.ax_1_5,
+ CaseCPU.Bridge.code_U._native.bv_decide.ax_1_5,
+ CaseCPU.Bridge.code_table._native.native_decide.ax_1_1,
+ CaseCPU.Bridge.forward_a._native.bv_decide.ax_1_20,
+ CaseCPU.Bridge.forward_b._native.bv_decide.ax_1_20,
+ CaseCPU.Bridge.offset_sign._native.bv_decide.ax_1_5,
+ CaseCPU.Bridge.projected_pc._native.bv_decide.ax_1_9,
+ CaseCPU.Bridge.read_resetRF._native.bv_decide.ax_1_5,
+ CaseCPU.Bridge.ready_condition._native.bv_decide.ax_1_13]
+'CaseCPU.reset_refinement' depends on axioms: [propext, Quot.sound]
+def CaseCPU.reference : CaseCPU.Pipe → CaseCPU.Arch → List CaseCPU.Input → CaseCPU.Arch :=
+fun x x_1 x_2 =>
+  List.brecOn (motive := fun x => CaseCPU.Pipe → CaseCPU.Arch → CaseCPU.Arch) x_2
+    (fun x f x_3 x_4 =>
+      (match (motive :=
+          CaseCPU.Pipe →
+            CaseCPU.Arch →
+              (x : List CaseCPU.Input) →
+                List.below (motive := fun x => CaseCPU.Pipe → CaseCPU.Arch → CaseCPU.Arch) x → CaseCPU.Arch)
+          x_3, x_4, x with
+        | x, a, [] => fun x => a
+        | s, a, i :: is => fun x =>
+          let o := CaseCPU.cycle s i;
+          let a' := if i.reset = true then (CaseCPU.initial i.initRegs).arch else CaseCPU.transaction a o.retired;
+          x.1 o.state a')
+        f)
+    x x_1
+def CaseCPU.transaction : CaseCPU.Arch → Option CaseCPU.Instr → CaseCPU.Arch :=
+fun a x =>
+  match x with
+  | none => a
+  | some ins => CaseCPU.isaStep a ins
+CaseCPU.drained_refinement : ∀ (rf : CaseCPU.Reg → CaseCPU.Word) (xs : List CaseCPU.Input),
+  (∀ (i : CaseCPU.Input), i ∈ xs → i.reset = false) →
+    CaseCPU.pending (CaseCPU.run (CaseCPU.initial rf) xs) = [] →
+      (CaseCPU.run (CaseCPU.initial rf) xs).arch =
+        CaseCPU.isaRun (CaseCPU.initial rf).arch (CaseCPU.acceptances (CaseCPU.initial rf) xs)

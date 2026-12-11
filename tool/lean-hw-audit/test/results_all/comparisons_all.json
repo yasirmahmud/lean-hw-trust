@@ -1,0 +1,712 @@
+{
+  "all_exact": false,
+  "results": [
+    {
+      "batches": 1,
+      "comparisons": [
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 880,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+          "got": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 880,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "kind": "documented"
+        }
+      ],
+      "crosschecks": 92,
+      "documented_modules": 103,
+      "exact_agreement": true,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. 14 of 117 modules supplemental, as in the original plan_modules.",
+      "extra": null,
+      "generated_excluded": 1416,
+      "import_conflict_splits": 0,
+      "mismatches": 0,
+      "modules": 117,
+      "native_impl_findings": 0,
+      "project": "HDLean",
+      "runtime_seconds": 73.056,
+      "theorem_level_difference_summary": {},
+      "theorem_level_differences": [],
+      "theorems_original": 880,
+      "theorems_tool": 880,
+      "wall_seconds": 73.13
+    },
+    {
+      "batches": 1,
+      "comparisons": [
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 2,
+            "custom_axiom": 0,
+            "kernel": 583,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+          "got": {
+            "bv_decide": 2,
+            "custom_axiom": 0,
+            "kernel": 583,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "kind": "documented"
+        }
+      ],
+      "crosschecks": 39,
+      "documented_modules": 31,
+      "exact_agreement": true,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+      "extra": null,
+      "generated_excluded": 385,
+      "import_conflict_splits": 0,
+      "mismatches": 0,
+      "modules": 31,
+      "native_impl_findings": 0,
+      "project": "ruby-lean",
+      "runtime_seconds": 183.036,
+      "theorem_level_difference_summary": {},
+      "theorem_level_differences": [],
+      "theorems_original": 585,
+      "theorems_tool": 585,
+      "wall_seconds": 183.111
+    },
+    {
+      "batches": 1,
+      "comparisons": [
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 453,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+          "got": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 453,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "kind": "documented"
+        },
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 111,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+          "got": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 111,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "kind": "supplemental"
+        }
+      ],
+      "crosschecks": 36,
+      "documented_modules": 54,
+      "exact_agreement": true,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. 54 queried Thm modules documented, 18 supplemental.",
+      "extra": null,
+      "generated_excluded": 324,
+      "import_conflict_splits": 0,
+      "mismatches": 0,
+      "modules": 72,
+      "native_impl_findings": 0,
+      "project": "wavelet",
+      "runtime_seconds": 57.181,
+      "theorem_level_difference_summary": {},
+      "theorem_level_differences": [],
+      "theorems_original": 564,
+      "theorems_tool": 564,
+      "wall_seconds": 57.261
+    },
+    {
+      "batches": 1,
+      "comparisons": [
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 1,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+          "got": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 1,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "kind": "documented"
+        }
+      ],
+      "crosschecks": 96,
+      "documented_modules": 124,
+      "exact_agreement": true,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. 2378 of 2379 theorems are compiler-generated and excluded by the original regex, in both.",
+      "extra": null,
+      "generated_excluded": 2378,
+      "import_conflict_splits": 0,
+      "mismatches": 0,
+      "modules": 124,
+      "native_impl_findings": 0,
+      "project": "sail-riscv-lean",
+      "runtime_seconds": 151.677,
+      "theorem_level_difference_summary": {},
+      "theorem_level_differences": [],
+      "theorems_original": 1,
+      "theorems_tool": 1,
+      "wall_seconds": 151.815
+    },
+    {
+      "batches": 1,
+      "comparisons": [
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 57,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. lean-hw-audit cannot be given an empty --documented set (nargs=+), so it labelled all 3 modules documented; the comparison maps the tool's documented counts/rows to supplemental (the original plan has no documented module: target IP.RV32 query failed).",
+          "got": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 57,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "kind": "supplemental"
+        }
+      ],
+      "crosschecks": 3,
+      "documented_modules": 3,
+      "exact_agreement": true,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. (after the documented->supplemental label mapping explained above).",
+      "extra": null,
+      "generated_excluded": 4,
+      "import_conflict_splits": 0,
+      "mismatches": 0,
+      "modules": 3,
+      "native_impl_findings": 0,
+      "project": "sparkle-ip",
+      "runtime_seconds": 45.698,
+      "theorem_level_difference_summary": {},
+      "theorem_level_differences": [],
+      "theorems_original": 57,
+      "theorems_tool": 57,
+      "wall_seconds": 45.769
+    },
+    {
+      "batches": 1,
+      "comparisons": [
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 31,
+            "kernel_skipped": 0,
+            "native_decide": 1,
+            "sorry": 7
+          },
+          "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+          "got": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 31,
+            "kernel_skipped": 0,
+            "native_decide": 1,
+            "sorry": 7
+          },
+          "kind": "documented"
+        },
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 104,
+            "custom_axiom": 0,
+            "kernel": 1888,
+            "kernel_skipped": 0,
+            "native_decide": 91,
+            "sorry": 4
+          },
+          "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+          "got": {
+            "bv_decide": 104,
+            "custom_axiom": 0,
+            "kernel": 1888,
+            "kernel_skipped": 0,
+            "native_decide": 91,
+            "sorry": 4
+          },
+          "kind": "supplemental"
+        }
+      ],
+      "crosschecks": 128,
+      "documented_modules": 5,
+      "exact_agreement": true,
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. Modules ALUProps, CSRProps, Divider.States33 have no olean and are omitted, as in the original (skipped_no_olean). Native check: 38 auxiliary-axiom records, 17 dependent theorems = original native_via_project_impl 17; evaluated-code closures reach only RV32 Opcode/ALUOp ctorIdx (4 records reach no project override), a refinement of the original type+value closure that also listed Signal.loop/fst/snd/bundle2.",
+      "extra": null,
+      "generated_excluded": 1070,
+      "import_conflict_splits": 0,
+      "mismatches": 0,
+      "modules": 246,
+      "native_impl_findings": 38,
+      "project": "sparkle",
+      "runtime_seconds": 159.901,
+      "theorem_level_difference_summary": {},
+      "theorem_level_differences": [],
+      "theorems_original": 2126,
+      "theorems_tool": 2126,
+      "wall_seconds": 160.045
+    },
+    {
+      "batches": 1,
+      "comparisons": [
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 250,
+            "kernel_skipped": 0,
+            "native_decide": 1,
+            "sorry": 35
+          },
+          "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+          "got": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 250,
+            "kernel_skipped": 0,
+            "native_decide": 1,
+            "sorry": 35
+          },
+          "kind": "documented"
+        },
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 34,
+            "custom_axiom": 18,
+            "kernel": 391,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 33
+          },
+          "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+          "got": {
+            "bv_decide": 34,
+            "custom_axiom": 18,
+            "kernel": 391,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 33
+          },
+          "kind": "supplemental"
+        }
+      ],
+      "crosschecks": 60,
+      "documented_modules": 49,
+      "exact_agreement": true,
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. Needed --extra-path Blase/.lake/build/lib/lean TacBench/.lake/build/lib/lean: 10 selected modules live in in-repo Lake path packages, which trust_audit.olean_exists accepted (any non-package **/.lake/build/lib/lean) but lean-hw-audit only accepts via --extra-path. 5 modules without oleans omitted as in the original. Native check: 2 unresolved Lean.ofReduceBool records (no named aux axiom): ToyRegion.P2.rewriteDidSomething (documented native_decide, via Com.rec' = original native_via_project_impl 1) and TestsSingleWidth.check_axioms_presburger (supplemental custom_axiom, not counted by the original column, which only counts native/bv classes).",
+      "extra": null,
+      "generated_excluded": 714,
+      "import_conflict_splits": 0,
+      "mismatches": 0,
+      "modules": 66,
+      "native_impl_findings": 2,
+      "project": "lean-mlir",
+      "runtime_seconds": 463.267,
+      "theorem_level_difference_summary": {},
+      "theorem_level_differences": [],
+      "theorems_original": 762,
+      "theorems_tool": 762,
+      "wall_seconds": 463.445
+    },
+    {
+      "batches": 2,
+      "comparisons": [
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 85,
+            "custom_axiom": 0,
+            "kernel": 3331,
+            "kernel_skipped": 0,
+            "native_decide": 1208,
+            "sorry": 0
+          },
+          "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+          "got": {
+            "bv_decide": 85,
+            "custom_axiom": 0,
+            "kernel": 3331,
+            "kernel_skipped": 0,
+            "native_decide": 1208,
+            "sorry": 0
+          },
+          "kind": "documented"
+        },
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 8,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+          "got": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 8,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "kind": "supplemental"
+        }
+      ],
+      "crosschecks": 357,
+      "documented_modules": 124,
+      "exact_agreement": true,
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. 66 case_cpu modules (compiled outside Lake) via --extra-path case_cpu/memory/lean case_cpu/bridge case_cpu/lean; one import-conflict split (MemDecodeFields vs AcceptCircuit) reproduces the original 2 batches; CaseCPU.Op.eq_iff_enumToBitVec_eq is counted once per module (AcceptCircuit, MemDecodeFields) in both.",
+      "extra": null,
+      "generated_excluded": 4270,
+      "import_conflict_splits": 1,
+      "mismatches": 0,
+      "modules": 126,
+      "native_impl_findings": 0,
+      "project": "LeanHardware",
+      "runtime_seconds": 163.758,
+      "theorem_level_difference_summary": {},
+      "theorem_level_differences": [],
+      "theorems_original": 4632,
+      "theorems_tool": 4632,
+      "wall_seconds": 163.856
+    },
+    {
+      "batches": 4,
+      "comparisons": [
+        {
+          "exact_agreement": true,
+          "expected": {
+            "bv_decide": 0,
+            "custom_axiom": 2,
+            "kernel": 1041,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 81
+          },
+          "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set.",
+          "got": {
+            "bv_decide": 0,
+            "custom_axiom": 2,
+            "kernel": 1041,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 81
+          },
+          "kind": "documented"
+        }
+      ],
+      "crosschecks": 92,
+      "documented_modules": 125,
+      "exact_agreement": true,
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "explanation": "Exact: class counts equal summary.csv and every (theorem, module) row equals theorems_classified.tsv in kind, class and axiom set. Tool split imports into 4 batches (original 3: the tool inserts each moved set as its own next batch instead of appending to one later batch); theorem rows and the 3 gcompf_* names counted in both ComposedLiveness and ComposedLivenessDecreasing are identical.",
+      "extra": null,
+      "generated_excluded": 1140,
+      "import_conflict_splits": 3,
+      "mismatches": 0,
+      "modules": 125,
+      "native_impl_findings": 0,
+      "project": "graphiti",
+      "runtime_seconds": 685.943,
+      "theorem_level_difference_summary": {},
+      "theorem_level_differences": [],
+      "theorems_original": 1124,
+      "theorems_tool": 1124,
+      "wall_seconds": 686.034
+    },
+    {
+      "batches": 1,
+      "comparisons": [
+        {
+          "exact_agreement": false,
+          "expected": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 7,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "explanation": "Not exact: original row = 7 kernel theorems hand-added in trust_summary.py (the 7 names check.sh passes to #print axioms, axioms given as the 3 standard axioms); no Lake project or olean existed. The tool ran on an olean compiled with the pinned v4.35.0 lean -o into results_all/systolic-abft-checker-olean (artifact untouched) and audits all 19 non-generated theorems of AbftChecker.lean: the same 7 are kernel with exactly {propext, Classical.choice, Quot.sound} (also matching check.sh lean.log), plus 12 helper lemmas (all kernel) the original never counted. Restricted to the 7 headline theorems: exact agreement. 8 generated lemmas excluded (original: none, rows were manual).",
+          "got": {
+            "bv_decide": 0,
+            "custom_axiom": 0,
+            "kernel": 19,
+            "kernel_skipped": 0,
+            "native_decide": 0,
+            "sorry": 0
+          },
+          "kind": "documented"
+        }
+      ],
+      "crosschecks": 2,
+      "documented_modules": 1,
+      "exact_agreement": false,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "explanation": "12 rows only_in_tool (helper lemmas add_mod_mod, col_identity, fin4_cases, hwSum4_mod, ne_of_delta, outCol_correct, outCol_one_delta, outRow_correct, outRow_one_delta, refCol_eq, refRow_eq, row_identity); 0 differences on the 7 original rows.",
+      "extra": {
+        "command": "lean -j2 -o <results_all>/systolic-abft-checker-olean/AbftChecker.olean AbftChecker.lean",
+        "exit": 0,
+        "seconds": 22.251
+      },
+      "generated_excluded": 8,
+      "import_conflict_splits": 0,
+      "mismatches": 0,
+      "modules": 1,
+      "native_impl_findings": 0,
+      "project": "systolic-abft-checker",
+      "runtime_seconds": 25.127,
+      "theorem_level_difference_summary": {
+        "only_in_tool": 12
+      },
+      "theorem_level_differences": [
+        {
+          "expected": null,
+          "got": [
+            "documented",
+            "kernel",
+            [
+              "propext"
+            ]
+          ],
+          "module": "AbftChecker",
+          "theorem": "Abft.add_mod_mod"
+        },
+        {
+          "expected": null,
+          "got": [
+            "documented",
+            "kernel",
+            [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          ],
+          "module": "AbftChecker",
+          "theorem": "Abft.col_identity"
+        },
+        {
+          "expected": null,
+          "got": [
+            "documented",
+            "kernel",
+            [
+              "propext"
+            ]
+          ],
+          "module": "AbftChecker",
+          "theorem": "Abft.fin4_cases"
+        },
+        {
+          "expected": null,
+          "got": [
+            "documented",
+            "kernel",
+            [
+              "propext"
+            ]
+          ],
+          "module": "AbftChecker",
+          "theorem": "Abft.hwSum4_mod"
+        },
+        {
+          "expected": null,
+          "got": [
+            "documented",
+            "kernel",
+            [
+              "Quot.sound",
+              "propext"
+            ]
+          ],
+          "module": "AbftChecker",
+          "theorem": "Abft.ne_of_delta"
+        },
+        {
+          "expected": null,
+          "got": [
+            "documented",
+            "kernel",
+            [
+              "Quot.sound",
+              "propext"
+            ]
+          ],
+          "module": "AbftChecker",
+          "theorem": "Abft.outCol_correct"
+        },
+        {
+          "expected": null,
+          "got": [
+            "documented",
+            "kernel",
+            [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          ],
+          "module": "AbftChecker",
+          "theorem": "Abft.outCol_one_delta"
+        },
+        {
+          "expected": null,
+          "got": [
+            "documented",
+            "kernel",
+            [
+              "Quot.sound",
+              "propext"
+            ]
+          ],
+          "module": "AbftChecker",
+          "theorem": "Abft.outRow_correct"
+        },
+        {
+          "expected": null,
+          "got": [
+            "documented",
+            "kernel",
+            [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          ],
+          "module": "AbftChecker",
+          "theorem": "Abft.outRow_one_delta"
+        },
+        {
+          "expected": null,
+          "got": [
+            "documented",
+            "kernel",
+            [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          ],
+          "module": "AbftChecker",
+          "theorem": "Abft.refCol_eq"
+        },
+        {
+          "expected": null,
+          "got": [
+            "documented",
+            "kernel",
+            [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          ],
+          "module": "AbftChecker",
+          "theorem": "Abft.refRow_eq"
+        },
+        {
+          "expected": null,
+          "got": [
+            "documented",
+            "kernel",
+            [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          ],
+          "module": "AbftChecker",
+          "theorem": "Abft.row_identity"
+        }
+      ],
+      "theorems_original": 7,
+      "theorems_tool": 19,
+      "wall_seconds": 25.195
+    }
+  ],
+  "skipped": [
+    {
+      "explanation": "Skipped: its oleans are stale; the main sparkle repo rebuild overwrote the shared build dir (as instructed; not run).",
+      "project": "sparkle-sidecar",
+      "skipped": true
+    }
+  ]
+}

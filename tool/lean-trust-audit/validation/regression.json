@@ -1,0 +1,126 @@
+{
+  "PacSat_combined_counts": {
+    "bv_decide": 0,
+    "custom_axiom": 0,
+    "kernel": 227,
+    "kernel_skipped": 0,
+    "native_decide": 1,
+    "sorry": 0
+  },
+  "PacSat_combined_match": true,
+  "PacSat_historical_counts": {
+    "bv_decide": 0,
+    "custom_axiom": 0,
+    "kernel": 227,
+    "kernel_skipped": 0,
+    "native_decide": 1,
+    "sorry": 0
+  },
+  "boundary_note": "M/T/A copied from the paper; the audit does not infer a boundary.",
+  "passed": true,
+  "results": [
+    {
+      "baseline_sha256": "d4a1874743a8c209d7a84a81809cd16991575b8c4bd8050ea06f10fdfd4d5bed",
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 0,
+        "kernel": 304,
+        "kernel_skipped": 0,
+        "native_decide": 0,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 38,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C3": 304
+      },
+      "project": "lambda-hdl",
+      "theorem_differences": [],
+      "theorems": 304
+    },
+    {
+      "baseline_sha256": "f09c775704a416f89167cd8f780ef9d891802810e4376a27ea8a642c7f197321",
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 0,
+        "kernel": 880,
+        "kernel_skipped": 0,
+        "native_decide": 0,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 92,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C3": 880
+      },
+      "project": "HDLean",
+      "theorem_differences": [],
+      "theorems": 880
+    },
+    {
+      "baseline_sha256": "c32a6e9f66fd87ac02c766bed3c18e64e6522863d624efa96df146789981dffc",
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 0,
+        "kernel": 227,
+        "kernel_skipped": 0,
+        "native_decide": 0,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 18,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C3": 227
+      },
+      "project": "kaufmann_saccomani",
+      "theorem_differences": [],
+      "theorems": 227
+    },
+    {
+      "counts": {
+        "bv_decide": 0,
+        "custom_axiom": 0,
+        "kernel": 0,
+        "kernel_skipped": 0,
+        "native_decide": 1,
+        "sorry": 0
+      },
+      "crosschecks": {
+        "count": 1,
+        "mismatches": 0
+      },
+      "passed": true,
+      "profiles": {
+        "C2": 1
+      },
+      "project": "PacSat archived multiplier",
+      "source_sha256": "05243ee28fcaa7f574990f33449c5275ee57eac30f4cc776c0ff78a32e73d82b",
+      "theorems": 1
+    }
+  ],
+  "table3_comparison": {
+    "HDLean": {
+      "all_profiles": "C3/T",
+      "theorems": 880
+    },
+    "LambdaHDL": {
+      "all_profiles": "C3/T",
+      "theorems": 304
+    },
+    "PacSat": {
+      "all_profiles": "C2-C3/A",
+      "headline_profile": "C2/A",
+      "theorems": 228
+    }
+  },
+  "table3_sha256": "e49367818e55e5b75819e81e183adb967173f8eeffb170b048fd21d326e986e0"
+}

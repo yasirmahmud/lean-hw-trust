@@ -1,0 +1,23 @@
+test_module_validation (test_audit.InputTests) ... ok
+test_resource_bounds (test_audit.InputTests) ... ok
+test_scanner_comments_and_strings (test_audit.InputTests) ... ok
+test_tex_escaping (test_audit.InputTests) ... ok
+test_arbitrary_sort (test_audit.LeanIntegration) ... ok
+test_bitvector (test_audit.LeanIntegration) ... ok
+test_ci_command_and_required_replay (test_audit.LeanIntegration) ... ok
+test_crosscheck_and_outputs (test_audit.LeanIntegration) ... ok
+test_kernel (test_audit.LeanIntegration) ... ok
+test_kernel_bypass (test_audit.LeanIntegration) ... ok
+test_native (test_audit.LeanIntegration) ... ok
+test_override_and_proved_override (test_audit.LeanIntegration) ... ok
+test_policy (test_audit.LeanIntegration) ... ok
+test_proposition_axiom (test_audit.LeanIntegration) ... ok
+test_replay_backends (test_audit.LeanIntegration) ... ok
+test_sorry (test_audit.LeanIntegration) ... ok
+test_statement (test_audit.LeanIntegration) ... ok
+test_uninterpreted_constant (test_audit.LeanIntegration) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 317.143s
+
+OK

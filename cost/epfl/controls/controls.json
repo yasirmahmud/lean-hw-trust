@@ -1,0 +1,44 @@
+{
+ "tampered": {
+  "exit": 1,
+  "timeout": false,
+  "wall": 24.36,
+  "user": 1.54,
+  "sys": 1.45,
+  "cpu": 2.99,
+  "rss_mb": 2190.2,
+  "log": "cost/epfl/controls/tampered.log"
+ },
+ "baseline": [
+  {
+   "exit": 0,
+   "timeout": false,
+   "wall": 24.53,
+   "user": 1.5,
+   "sys": 1.66,
+   "cpu": 3.16,
+   "rss_mb": 2171.3,
+   "log": "cost/epfl/controls/baseline0.log"
+  },
+  {
+   "exit": 0,
+   "timeout": false,
+   "wall": 23.57,
+   "user": 1.55,
+   "sys": 1.52,
+   "cpu": 3.07,
+   "rss_mb": 2168.1,
+   "log": "cost/epfl/controls/baseline1.log"
+  },
+  {
+   "exit": 0,
+   "timeout": false,
+   "wall": 24.28,
+   "user": 1.48,
+   "sys": 1.46,
+   "cpu": 2.94,
+   "rss_mb": 2166.1,
+   "log": "cost/epfl/controls/baseline2.log"
+  }
+ ]
+}

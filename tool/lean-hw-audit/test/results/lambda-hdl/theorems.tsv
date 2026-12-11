@@ -1,0 +1,305 @@
+theorem	module	kind	class	axioms
+LambdaHDL.Backend.XDC.CDCStyle.ofNat_ctorIdx	LambdaHDL.Backend.XDC	documented	kernel	
+LambdaHDL.AutoPipeline.stageOf_mono	LambdaHDL.Core.AutoPipeline	documented	kernel	propext
+LambdaHDL.AutoPipeline.substRefs_eval	LambdaHDL.Core.AutoPipeline	documented	kernel	Quot.sound,propext
+LambdaHDL.AutoSchedule.autoSchedule_conflict_mutex	LambdaHDL.Core.AutoSchedule	documented	kernel	Quot.sound,propext
+LambdaHDL.AutoSchedule.autoSchedule_pair_commutes	LambdaHDL.Core.AutoSchedule	documented	kernel	Quot.sound,propext
+LambdaHDL.AutoSchedule.autoSchedule_pairwise_commute	LambdaHDL.Core.AutoSchedule	documented	kernel	Quot.sound,propext
+LambdaHDL.AutoSchedule.autoSchedule_perm_sound	LambdaHDL.Core.AutoSchedule	documented	kernel	Quot.sound,propext
+LambdaHDL.AutoSchedule.autoSchedule_reverse_sound	LambdaHDL.Core.AutoSchedule	documented	kernel	Quot.sound,propext
+LambdaHDL.AutoSchedule.foldl_perm_of_pairwise_commute	LambdaHDL.Core.AutoSchedule	documented	kernel	propext
+LambdaHDL.AutoSchedule.regUpdate_commute_of_ne	LambdaHDL.Core.AutoSchedule	documented	kernel	Quot.sound,propext
+LambdaHDL.AutoSchedule.stepModule_autoSchedule_perm_eq	LambdaHDL.Core.AutoSchedule	documented	kernel	Quot.sound,propext
+LambdaHDL.AutoSchedule.stepRule_commute_of_disjoint_writes	LambdaHDL.Core.AutoSchedule	documented	kernel	Quot.sound,propext
+LambdaHDL.AutoSchedule.suppressConflicts_mutex	LambdaHDL.Core.AutoSchedule	documented	kernel	Quot.sound,propext
+LambdaHDL.Builder.outListHas_sound	LambdaHDL.Core.Builder	documented	kernel	propext
+LambdaHDL.Builder.portListHas_sound	LambdaHDL.Core.Builder	documented	kernel	propext
+LambdaHDL.HModule.hasInputB_sound	LambdaHDL.Core.Builder	documented	kernel	propext
+LambdaHDL.HModule.hasOutputB_sound	LambdaHDL.Core.Builder	documented	kernel	propext
+LambdaHDL.HType.eqb_iff	LambdaHDL.Core.Builder	documented	kernel	propext
+LambdaHDL.Bundle.BundleField.flip_flip	LambdaHDL.Core.Bundle	documented	kernel	propext
+LambdaHDL.Bundle.BundleSpec.flip_flip	LambdaHDL.Core.Bundle	documented	kernel	propext
+LambdaHDL.Bundle.PortDir.flip_flip	LambdaHDL.Core.Bundle	documented	kernel	
+LambdaHDL.Bundle.PortDir.ofNat_ctorIdx	LambdaHDL.Core.Bundle	documented	kernel	
+LambdaHDL.Check.MRel.empty	LambdaHDL.Core.CheckSupport	documented	kernel	
+LambdaHDL.Check.MRel.insert	LambdaHDL.Core.CheckSupport	documented	kernel	
+LambdaHDL.Check.MapImpl.Lawful.get?_empty	LambdaHDL.Core.CheckSupport	documented	kernel	
+LambdaHDL.Check.MapImpl.Lawful.get?_insert	LambdaHDL.Core.CheckSupport	documented	kernel	
+LambdaHDL.Check.assocGet?_assocInsert	LambdaHDL.Core.CheckSupport	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Check.assocImpl_lawful	LambdaHDL.Core.CheckSupport	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Check.cacheAdd_rel	LambdaHDL.Core.CheckSupport	documented	kernel	propext
+LambdaHDL.Check.cachePorts_eq	LambdaHDL.Core.CheckSupport	documented	kernel	Quot.sound,propext
+LambdaHDL.Check.cache_rel	LambdaHDL.Core.CheckSupport	documented	kernel	propext
+LambdaHDL.Check.combOutputSupportWith_eq	LambdaHDL.Core.CheckSupport	documented	kernel	Quot.sound,propext
+LambdaHDL.Check.combOutputSupport_eq_fast	LambdaHDL.Core.CheckSupport	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Check.foldl_rel	LambdaHDL.Core.CheckSupport	documented	kernel	
+LambdaHDL.Check.hashImpl_lawful	LambdaHDL.Core.CheckSupport	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Check.nodeStep_rel	LambdaHDL.Core.CheckSupport	documented	kernel	
+LambdaHDL.Check.osAdd_rel	LambdaHDL.Core.CheckSupport	documented	kernel	
+LambdaHDL.Check.peelAll_eq	LambdaHDL.Core.CheckSupport	documented	kernel	Quot.sound,propext
+LambdaHDL.Check.peelWith_eq	LambdaHDL.Core.CheckSupport	documented	kernel	Quot.sound,propext
+LambdaHDL.Check.refDeps_rel	LambdaHDL.Core.CheckSupport	documented	kernel	
+LambdaHDL.Check.setOf_rel	LambdaHDL.Core.CheckSupport	documented	kernel	
+LambdaHDL.Check.subOutputDepsWith_eq	LambdaHDL.Core.CheckSupport	documented	kernel	Quot.sound,propext
+LambdaHDL.Check.subOutputDeps_eq_fast	LambdaHDL.Core.CheckSupport	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Check.supRounds_rel	LambdaHDL.Core.CheckSupport	documented	kernel	
+LambdaHDL.Check.supportCore_eq	LambdaHDL.Core.CheckSupport	documented	kernel	Quot.sound,propext
+LambdaHDL.Check.wireAcyclicWith_eq	LambdaHDL.Core.CheckSupport	documented	kernel	Quot.sound,propext
+LambdaHDL.Check.wireAcyclic_eq_fast	LambdaHDL.Core.CheckSupport	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.DAG.cseExpr_sound	LambdaHDL.Core.DAG	documented	kernel	Quot.sound,propext
+LambdaHDL.DAG.cseOutList_sound	LambdaHDL.Core.DAG	documented	kernel	Quot.sound,propext
+LambdaHDL.DAG.cseRewrite_sound	LambdaHDL.Core.DAG	documented	kernel	Quot.sound,propext
+LambdaHDL.DAG.cseWireDecl_sound	LambdaHDL.Core.DAG	documented	kernel	Quot.sound,propext
+LambdaHDL.DAG.evalWires_append	LambdaHDL.Core.DAG	documented	kernel	Quot.sound,propext
+LambdaHDL.DAG.eval_evalWires_of_fresh	LambdaHDL.Core.DAG	documented	kernel	Quot.sound,propext
+LambdaHDL.DAG.eval_preserved_by_ext	LambdaHDL.Core.DAG	documented	kernel	Quot.sound,propext
+LambdaHDL.DAG.eval_setVal_of_not_mem	LambdaHDL.Core.DAG	documented	kernel	Quot.sound,propext
+LambdaHDL.DAG.exprSafe_mono	LambdaHDL.Core.DAG	documented	kernel	propext
+LambdaHDL.DAG.not_hasCsePrefix_of_csePrefixB	LambdaHDL.Core.DAG	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.DAG.safeRef_mono	LambdaHDL.Core.DAG	documented	kernel	propext
+LambdaHDL.DAG.stateExt_refl	LambdaHDL.Core.DAG	documented	kernel	propext
+LambdaHDL.DAG.stateExt_sub	LambdaHDL.Core.DAG	documented	kernel	propext
+LambdaHDL.DAG.stateExt_trans	LambdaHDL.Core.DAG	documented	kernel	propext
+LambdaHDL.DAG.structEq_heq	LambdaHDL.Core.DAG	documented	kernel	Quot.sound,propext
+LambdaHDL.DAG.structEq_sound	LambdaHDL.Core.DAG	documented	kernel	Quot.sound,propext
+LambdaHDL.DCE.checkModule_topSorted	LambdaHDL.Core.DCE	documented	kernel	Quot.sound,propext
+LambdaHDL.DCE.dceWires_eval_expr_sound	LambdaHDL.Core.DCE	documented	kernel	Quot.sound,propext
+LambdaHDL.DCE.dceWires_sound	LambdaHDL.Core.DCE	documented	kernel	Quot.sound,propext
+LambdaHDL.DCE.evalWires_idempotent	LambdaHDL.Core.DCE	documented	kernel	Quot.sound,propext
+LambdaHDL.DCE.eval_eq_of_envAgreeOn	LambdaHDL.Core.DCE	documented	kernel	Quot.sound,propext
+LambdaHDL.DCE.stepModule_cseOutputs_eq	LambdaHDL.Core.DCE	documented	kernel	Quot.sound,propext
+LambdaHDL.DCE.stepModule_dce_eq	LambdaHDL.Core.DCE	documented	kernel	Quot.sound,propext
+LambdaHDL.DCE.topSortedB_iff	LambdaHDL.Core.DCE	documented	kernel	Quot.sound,propext
+LambdaHDL.Domain.DSig.add_eval	LambdaHDL.Core.Domain	documented	kernel	Quot.sound,propext
+LambdaHDL.EHR.ehr2_oraat_sound	LambdaHDL.Core.EHR	documented	kernel	Quot.sound,propext
+LambdaHDL.EHR.ehr2_r1_oraat	LambdaHDL.Core.EHR	documented	kernel	Quot.sound,propext
+LambdaHDL.EHR.ehr3_oraat_sound	LambdaHDL.Core.EHR	documented	kernel	Quot.sound,propext
+LambdaHDL.HExpr.brecOn.eq	LambdaHDL.Core.Expr	documented	kernel	
+LambdaHDL.HExpr.eval_indexedMux	LambdaHDL.Core.Expr	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.HExpr.vecIdx.congr_simp	LambdaHDL.Core.Expr	documented	kernel	
+LambdaHDL.bvShlExact_eq_bvShlSat	LambdaHDL.Core.Expr	documented	kernel	Quot.sound,propext
+LambdaHDL.bvShlSat_eq	LambdaHDL.Core.Expr	documented	kernel	propext
+LambdaHDL.extractLsb'_eq_fast	LambdaHDL.Core.Expr	documented	kernel	Quot.sound,propext
+LambdaHDL.extractLsbFast'.extractLsb_lt	LambdaHDL.Core.Expr	documented	kernel	Quot.sound,propext
+LambdaHDL.FSM.muxCase_cons_true	LambdaHDL.Core.FSM	documented	kernel	Quot.sound,propext
+LambdaHDL.FSM.muxCase_nil	LambdaHDL.Core.FSM	documented	kernel	
+LambdaHDL.FSM.switchExpr_nil	LambdaHDL.Core.FSM	documented	kernel	
+LambdaHDL.ModState.brecOn.eq	LambdaHDL.Core.Module	documented	kernel	
+LambdaHDL.ModState.brecOn_1.eq	LambdaHDL.Core.Module	documented	kernel	
+LambdaHDL.ModState.brecOn_2.eq	LambdaHDL.Core.Module	documented	kernel	
+LambdaHDL.RegUpdate.setVecElem.congr_simp	LambdaHDL.Core.Module	documented	kernel	
+LambdaHDL.Settle.applyF_view	LambdaHDL.Core.Module	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Settle.combRoundFF_view	LambdaHDL.Core.Module	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Settle.combRoundFX_view	LambdaHDL.Core.Module	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Settle.combRoundF_agreeOff	LambdaHDL.Core.Module	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.env1FF_view	LambdaHDL.Core.Module	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Settle.readEnvF_view	LambdaHDL.Core.Module	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Settle.stepModuleDomain_unfold	LambdaHDL.Core.Module	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.stepModule_succ	LambdaHDL.Core.Module	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.stepModule_zero	LambdaHDL.Core.Module	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.stepRuleF_view	LambdaHDL.Core.Module	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Settle.stepTailF_eq	LambdaHDL.Core.Module	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Settle.wiresFF_view	LambdaHDL.Core.Module	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.stepModuleDomain_eq_fast	LambdaHDL.Core.Module	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.stepModule_eq_fast	LambdaHDL.Core.Module	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Pipeline.delaySpec_eq	LambdaHDL.Core.Pipeline	documented	kernel	
+LambdaHDL.Pipeline.pipe2_refines_spec	LambdaHDL.Core.Pipeline	documented	kernel	
+LambdaHDL.Pipeline.pipe4_refines_spec	LambdaHDL.Core.Pipeline	documented	kernel	
+LambdaHDL.Refinement.cacheMemories_eq	LambdaHDL.Core.Refinement	documented	kernel	Quot.sound,propext
+LambdaHDL.Refinement.run_refines	LambdaHDL.Core.Refinement	documented	kernel	
+LambdaHDL.Schedule.ConflictRel.ofNat_ctorIdx	LambdaHDL.Core.Schedule	documented	kernel	
+LambdaHDL.Schedule.conflictFree_writes_disjoint	LambdaHDL.Core.Schedule	documented	kernel	propext
+LambdaHDL.HExpr.evalF_eq	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.AgreeOff.foldl	LambdaHDL.Core.Settle	documented	kernel	
+LambdaHDL.Settle.AgreeOff.foldl_snd	LambdaHDL.Core.Settle	documented	kernel	
+LambdaHDL.Settle.AgreeOff.refl	LambdaHDL.Core.Settle	documented	kernel	
+LambdaHDL.Settle.AgreeOff.setVal	LambdaHDL.Core.Settle	documented	kernel	propext
+LambdaHDL.Settle.AgreeOff.trans	LambdaHDL.Core.Settle	documented	kernel	
+LambdaHDL.Settle.FEnv.foldl_view	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.FEnv.foldl_view'	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.FEnv.foldl_view_pair	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.FEnv.foldl_view_pair'	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.FEnv.getIn_filter	LambdaHDL.Core.Settle	documented	kernel	propext
+LambdaHDL.Settle.FEnv.lookup_view	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.FEnv.view_ofEnv	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.FEnv.view_set	LambdaHDL.Core.Settle	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Settle.FEnv.view_setBV	LambdaHDL.Core.Settle	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Settle.cacheFnB_fn	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.cacheOn_eq	LambdaHDL.Core.Settle	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Settle.eq_of_agreeOn	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.henv_ext	LambdaHDL.Core.Settle	documented	kernel	Quot.sound
+LambdaHDL.Settle.lookup_setVal_other	LambdaHDL.Core.Settle	documented	kernel	propext
+LambdaHDL.Settle.lookup_setVal_same	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.materializeB.arrFn.congr_simp	LambdaHDL.Core.Settle	documented	kernel	
+LambdaHDL.Settle.materializeB_fn	LambdaHDL.Core.Settle	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Settle.materialize_eq	LambdaHDL.Core.Settle	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Settle.repeat_fix	LambdaHDL.Core.Settle	documented	kernel	propext
+LambdaHDL.Settle.repeat_succ'	LambdaHDL.Core.Settle	documented	kernel	
+LambdaHDL.Settle.setVal_lookup_self	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.settle1F_exit	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.settle1F_view	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.settleRoundsF_exit	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.settleRoundsF_view	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.settleRounds_eq	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Settle.valBEq_eq	LambdaHDL.Core.Settle	documented	kernel	Quot.sound,propext
+LambdaHDL.Struct.PackedStruct.getField_eval_eq_spec	LambdaHDL.Core.Struct	documented	kernel	Quot.sound,propext
+LambdaHDL.HType.brecOn.eq	LambdaHDL.Core.Type	documented	kernel	
+LambdaHDL.MemKind.ofNat_ctorIdx	LambdaHDL.Core.Type	documented	kernel	
+LambdaHDL.Examples.pipelinedMAC4_refines_spec	LambdaHDL.Examples.Showcase	documented	kernel	Quot.sound,propext
+LambdaHDL.Examples.StreamingExamples.manchesterTx8_emits	LambdaHDL.Examples.StreamingExamples	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Examples.StreamingExamples.mixChecker_correct	LambdaHDL.Examples.StreamingExamples	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Examples.StreamingExamples.mix_impl	LambdaHDL.Examples.StreamingExamples	documented	kernel	Quot.sound,propext
+LambdaHDL.Examples.StreamingExamples.sum16Checker_correct	LambdaHDL.Examples.StreamingExamples	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Examples.StreamingExamples.sum16_impl	LambdaHDL.Examples.StreamingExamples	documented	kernel	Quot.sound,propext
+LambdaHDL.Examples.SupportExample.agreesWithCheck_twoLane	LambdaHDL.Examples.SupportExample	documented	kernel	propext
+LambdaHDL.Examples.SupportExample.dualCoreTopDesign_wf	LambdaHDL.Examples.SupportExample	documented	kernel	Quot.sound,propext
+LambdaHDL.Examples.SupportExample.lane0_isolated	LambdaHDL.Examples.SupportExample	documented	kernel	
+LambdaHDL.Examples.SupportExample.lane0_noninterference	LambdaHDL.Examples.SupportExample	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Examples.SupportExample.lane1_not_isolated	LambdaHDL.Examples.SupportExample	documented	kernel	
+LambdaHDL.Examples.SupportExample.twoLane_flat	LambdaHDL.Examples.SupportExample	documented	kernel	
+LambdaHDL.Examples.SupportExample.twoLane_wf	LambdaHDL.Examples.SupportExample	documented	kernel	Quot.sound,propext
+LambdaHDL.Explore.Alternative.correct	LambdaHDL.Explore	documented	kernel	Quot.sound,propext
+LambdaHDL.Explore.Routing.eval_reference	LambdaHDL.Explore.Routing	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.CSEModule.Inv.stateGood	LambdaHDL.Proofs.CSEModule	documented	kernel	Quot.sound,propext
+LambdaHDL.CSEModule.cseWireDecl_step	LambdaHDL.Proofs.CSEModule	documented	kernel	Quot.sound,propext
+LambdaHDL.CSEModule.cseWireList_sound	LambdaHDL.Proofs.CSEModule	documented	kernel	Quot.sound,propext
+LambdaHDL.CSEModule.evalWires_agree_all	LambdaHDL.Proofs.CSEModule	documented	kernel	Quot.sound,propext
+LambdaHDL.CSEModule.evalWires_cse_names	LambdaHDL.Proofs.CSEModule	documented	kernel	Quot.sound,propext
+LambdaHDL.CSEModule.evalWires_self	LambdaHDL.Proofs.CSEModule	documented	kernel	Quot.sound,propext
+LambdaHDL.CSEModule.exprSafeP_mono_pred	LambdaHDL.Proofs.CSEModule	documented	kernel	propext
+LambdaHDL.CSEModule.freeRefs_opt_sub	LambdaHDL.Proofs.CSEModule	documented	kernel	Quot.sound,propext
+LambdaHDL.CSEModule.lookup_setVal_lookup	LambdaHDL.Proofs.CSEModule	documented	kernel	Quot.sound,propext
+LambdaHDL.CSEModule.stateGoodP_mono_pred	LambdaHDL.Proofs.CSEModule	documented	kernel	Quot.sound,propext
+LambdaHDL.CSEModule.stepModule_cseModule_eq	LambdaHDL.Proofs.CSEModule	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.CSEModule.stepModule_cseModule_eq_of_safeB	LambdaHDL.Proofs.CSEModule	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.DesignOpt.findModule_opt	LambdaHDL.Proofs.DesignOpt	documented	kernel	Quot.sound,propext
+LambdaHDL.DesignOpt.initDesignState_opt_eq	LambdaHDL.Proofs.DesignOpt	documented	kernel	Quot.sound,propext
+LambdaHDL.DesignOpt.initModState_opt_hier_eq	LambdaHDL.Proofs.DesignOpt	documented	kernel	Quot.sound,propext
+LambdaHDL.DesignOpt.runDesign_opt_eq	LambdaHDL.Proofs.DesignOpt	documented	kernel	Quot.sound,propext
+LambdaHDL.DesignOpt.stepDesign_opt_eq	LambdaHDL.Proofs.DesignOpt	documented	kernel	Quot.sound,propext
+LambdaHDL.DesignOpt.stepModule_opt_hier_eq	LambdaHDL.Proofs.DesignOpt	documented	kernel	Quot.sound,propext
+LambdaHDL.DesignOpt.traceDesign_opt_eq	LambdaHDL.Proofs.DesignOpt	documented	kernel	Quot.sound,propext
+LambdaHDL.ScheduleORAAT.autoScheduleRules_getElem	LambdaHDL.Proofs.ScheduleORAAT	documented	kernel	propext
+LambdaHDL.ScheduleORAAT.autoScheduleRules_length	LambdaHDL.Proofs.ScheduleORAAT	documented	kernel	propext
+LambdaHDL.ScheduleORAAT.autoSchedule_fires_iff	LambdaHDL.Proofs.ScheduleORAAT	documented	kernel	Quot.sound,propext
+LambdaHDL.ScheduleORAAT.autoSchedule_oraat	LambdaHDL.Proofs.ScheduleORAAT	documented	kernel	Quot.sound,propext
+LambdaHDL.ScheduleORAAT.oraat_eq_parallel	LambdaHDL.Proofs.ScheduleORAAT	documented	kernel	Quot.sound,propext
+LambdaHDL.ScheduleORAAT.overlayRegs_lookup	LambdaHDL.Proofs.ScheduleORAAT	documented	kernel	propext
+LambdaHDL.ScheduleORAAT.stepModule_autoSchedule_oraat	LambdaHDL.Proofs.ScheduleORAAT	documented	kernel	Quot.sound,propext
+LambdaHDL.ScheduleORAAT.suppressConflicts_eval	LambdaHDL.Proofs.ScheduleORAAT	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.autoPipeElastic_all_cycles	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.autoPipeElastic_retiming_sound	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.autoPipeElastic_stall_holds	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.autoPipeElastic_step	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.autoPipe_delayChain_all_cycles	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.autoPipe_delayChain_step	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.autoPipe_retiming_sound	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.eval_opt	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.find_map_name_eq	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.pipe2_refines_spec	LambdaHDL.Proofs.Soundness	documented	kernel	
+LambdaHDL.Proofs.pipe4_refines_spec	LambdaHDL.Proofs.Soundness	documented	kernel	
+LambdaHDL.Proofs.regUpdate_apply_opt	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.runModule_opt_eq	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.setBV_commute	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.setBit_commute	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.setVec_commute	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.stepModule_opt_eq	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.stepRule_false	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.Proofs.stepRule_opt	LambdaHDL.Proofs.Soundness	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.Agree.mono	LambdaHDL.Proofs.StepCongr	documented	kernel	
+LambdaHDL.StepCongr.Agree.setBV	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.Agree.setVal	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.Agree.symm	LambdaHDL.Proofs.StepCongr	documented	kernel	
+LambdaHDL.StepCongr.Agree.trans	LambdaHDL.Proofs.StepCongr	documented	kernel	
+LambdaHDL.StepCongr.combLoad_congr	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.combRound_congr	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.eval_congr	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.lookup_setVal_congr	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.lookup_setVal_ne	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.lookup_setVal_self	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.nextMems_congr	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.outFold_congr	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.rules_congr	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.stepModule_congr	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.stepModule_eq	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.stepRule_congr	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.StepCongr.subStep_congr	LambdaHDL.Proofs.StepCongr	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.agreeAt_of_allowed	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.apply_agree	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.apply_other	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.closed_of_closedB	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.cone_spec	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.env0_agree	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.evalWires_agree_closed	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.evalWires_agree_sorted	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.eval_eq_of_exprSupport	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.lookup_inputs_fold	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.lookup_setVal_other	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.mem_eraseDups'	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.noninterference	LambdaHDL.Proofs.Support	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Support.outFold_agree	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.rules_agree	LambdaHDL.Proofs.Support	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Support.stepModule_flat	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.stepModule_output_support	LambdaHDL.Proofs.Support	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Support.stepModule_reg_support	LambdaHDL.Proofs.Support	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Support.subset_coneB	LambdaHDL.Proofs.Support	documented	kernel	
+LambdaHDL.Support.updates_agree	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Support.updates_other	LambdaHDL.Proofs.Support	documented	kernel	Quot.sound,propext
+LambdaHDL.Protocols.AXI4.burstTagInject_beat	LambdaHDL.Protocols.AXI4	documented	kernel	Quot.sound,propext
+LambdaHDL.Protocols.AXI4.expandWordMaskToStrb16_eq_spec	LambdaHDL.Protocols.AXI4	documented	kernel	Quot.sound,propext
+LambdaHDL.Protocols.AXI4Burst.wordToByteAddrExpr_eq_spec	LambdaHDL.Protocols.AXI4Burst	documented	kernel	Quot.sound,propext
+LambdaHDL.Protocols.AXI4Burst.wordToByteAddr_aligned	LambdaHDL.Protocols.AXI4Burst	documented	kernel	Quot.sound,propext
+LambdaHDL.Protocols.AXI4Crossbar.xbarId_master_roundtrip	LambdaHDL.Protocols.AXI4Crossbar	documented	kernel	Quot.sound,propext
+LambdaHDL.Protocols.AXI4Crossbar.xbarId_tag_roundtrip	LambdaHDL.Protocols.AXI4Crossbar	documented	kernel	Quot.sound,propext
+LambdaHDL.Protocols.AXI4Mux4.axi4IdWiden_master_roundtrip	LambdaHDL.Protocols.AXI4Mux4	documented	kernel	Quot.sound,propext
+LambdaHDL.Protocols.AXI4Mux4.axi4IdWiden_tag_roundtrip	LambdaHDL.Protocols.AXI4Mux4	documented	kernel	Quot.sound,propext
+LambdaHDL.Protocols.AsyncFIFO.gray3_roundtrip	LambdaHDL.Protocols.AsyncFIFO	documented	kernel	Quot.sound,propext
+LambdaHDL.Streaming.bitsLSB_getElem?	LambdaHDL.Protocols.Streaming	documented	kernel	propext
+LambdaHDL.Streaming.extractLsb'_zero_one_eq	LambdaHDL.Protocols.Streaming	documented	kernel	Quot.sound,propext
+LambdaHDL.Streaming.foldChecker_acc	LambdaHDL.Protocols.Streaming	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Streaming.foldChecker_from_reset	LambdaHDL.Protocols.Streaming	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Streaming.foldChecker_run	LambdaHDL.Protocols.Streaming	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Streaming.foldChecker_step	LambdaHDL.Protocols.Streaming	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Streaming.length_manchester	LambdaHDL.Protocols.Streaming	documented	kernel	Quot.sound,propext
+LambdaHDL.Streaming.manchesterTx_emits	LambdaHDL.Protocols.Streaming	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Streaming.manchesterTx_step	LambdaHDL.Protocols.Streaming	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Streaming.manchester_bits_getElem	LambdaHDL.Protocols.Streaming	documented	kernel	Quot.sound,propext
+LambdaHDL.Streaming.manchester_getElem?	LambdaHDL.Protocols.Streaming	documented	kernel	Quot.sound,propext
+LambdaHDL.Streaming.stepModule_plain	LambdaHDL.Protocols.Streaming	documented	kernel	Quot.sound,propext
+LambdaHDL.Streaming.stepN_add	LambdaHDL.Protocols.Streaming	documented	kernel	Quot.sound,propext
+LambdaHDL.Streaming.txState_load	LambdaHDL.Protocols.Streaming	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Streaming.txState_next	LambdaHDL.Protocols.Streaming	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Streaming.ushiftRight_ushiftRight'	LambdaHDL.Protocols.Streaming	documented	kernel	Quot.sound,propext
+LambdaHDL.StdLib.gray8_roundtrip	LambdaHDL.StdLib	documented	kernel	Quot.sound,propext
+LambdaHDL.StdLib.gray8_step_one_bit	LambdaHDL.StdLib	documented	kernel	Quot.sound,propext
+LambdaHDL.StdLib.rrArb4Expr_eq_spec	LambdaHDL.StdLib	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.StdLib.rrArb4_grant_is_req	LambdaHDL.StdLib	documented	kernel	Quot.sound,propext
+LambdaHDL.BitBlast.bv1_cases	LambdaHDL.Tactics.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.BitBlast.bv2_cases	LambdaHDL.Tactics.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.BitBlast.bv3_cases	LambdaHDL.Tactics.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.BitBlast.bv4_cases	LambdaHDL.Tactics.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.BitBlast.eq_iff_bits	LambdaHDL.Tactics.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.BitBlast.forall_bv_of_lt	LambdaHDL.Tactics.BitBlast	documented	kernel	propext
+LambdaHDL.BitBlast.forall_lt_succ	LambdaHDL.Tactics.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.BitBlast.forall_lt_zero	LambdaHDL.Tactics.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.BitBlast.nat_lt_succ_cases	LambdaHDL.Tactics.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.BitBlast.nat_lt_zero_cases	LambdaHDL.Tactics.BitBlast	documented	kernel	
+LambdaHDL.BitBlast.ne_iff_bits	LambdaHDL.Tactics.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.bv2_cases_test	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.bv4_cases_test	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.bv_cases_one	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.bv_cases_other_goals	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.bv_cases_zero	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.byte_merge	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.cases_keeps_hyps	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.demorgan	LambdaHDL.Tests.BitBlast	documented	kernel	Classical.choice,Quot.sound,propext
+LambdaHDL.Tests.BitBlast.gray3_injective	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.halves_determine	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.hexpr_cat_slice	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.msb_cases	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.nibbles_roundtrip	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.popcount4_le	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.shiftLeft_eq_slice	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.swap_bytes_twice	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.ushiftRight_eq_slice	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext
+LambdaHDL.Tests.BitBlast.xor_mask_cancel	LambdaHDL.Tests.BitBlast	documented	kernel	Quot.sound,propext

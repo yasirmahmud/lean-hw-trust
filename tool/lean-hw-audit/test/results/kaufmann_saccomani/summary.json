@@ -1,0 +1,342 @@
+{
+  "batches": [
+    {
+      "crosschecks": 18,
+      "mismatches": 0,
+      "modules": [
+        "PacSat",
+        "PacSat.Aig",
+        "PacSat.AigPoly",
+        "PacSat.AigStd",
+        "PacSat.Aiger",
+        "PacSat.AmuletSat",
+        "PacSat.AmuletTactic",
+        "PacSat.Basic",
+        "PacSat.Encode",
+        "PacSat.Reflect",
+        "PacSat.ReflectSound",
+        "PacSat.Sat",
+        "PacSat.Spec",
+        "PacSat.TalismanAiger",
+        "PacSat.TalismanAlign",
+        "PacSat.TalismanAxioms",
+        "PacSat.TalismanEncode",
+        "PacSat.TalismanGrecParse",
+        "PacSat.TalismanGuess",
+        "PacSat.TalismanGuessTest",
+        "PacSat.TalismanSpec",
+        "PacSat.TalismanTactic"
+      ],
+      "stem": "closure-batch-0"
+    }
+  ],
+  "counts": {
+    "bv_decide": 0,
+    "custom_axiom": 0,
+    "kernel": 227,
+    "kernel_skipped": 0,
+    "native_decide": 0,
+    "sorry": 0
+  },
+  "counts_by_kind": {
+    "documented": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 227,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "supplemental": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "counts_by_module": {
+    "PacSat": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.Aig": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.AigPoly": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 16,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.AigStd": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 3,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.Aiger": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.AmuletSat": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 20,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.AmuletTactic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.Basic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.Encode": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.Reflect": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.ReflectSound": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 43,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.Sat": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.Spec": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 21,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.TalismanAiger": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 6,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.TalismanAlign": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 8,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.TalismanAxioms": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 4,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.TalismanEncode": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 5,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.TalismanGrecParse": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.TalismanGuess": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 49,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.TalismanGuessTest": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.TalismanSpec": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "PacSat.TalismanTactic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "crosschecks": {
+    "count": 18,
+    "mismatches": 0
+  },
+  "custom_axioms": {},
+  "documented_modules": [
+    "PacSat",
+    "PacSat.Aig",
+    "PacSat.AigPoly",
+    "PacSat.AigStd",
+    "PacSat.Aiger",
+    "PacSat.AmuletSat",
+    "PacSat.AmuletTactic",
+    "PacSat.Basic",
+    "PacSat.Encode",
+    "PacSat.Reflect",
+    "PacSat.ReflectSound",
+    "PacSat.Sat",
+    "PacSat.Spec",
+    "PacSat.TalismanAiger",
+    "PacSat.TalismanAlign",
+    "PacSat.TalismanAxioms",
+    "PacSat.TalismanEncode",
+    "PacSat.TalismanGrecParse",
+    "PacSat.TalismanGuess",
+    "PacSat.TalismanGuessTest",
+    "PacSat.TalismanSpec",
+    "PacSat.TalismanTactic"
+  ],
+  "exit_code": 0,
+  "generated_excluded": 217,
+  "import_conflict_splits": [],
+  "kernel_skipped": [],
+  "missing_sources": [],
+  "modules": [
+    "PacSat",
+    "PacSat.Aig",
+    "PacSat.AigPoly",
+    "PacSat.AigStd",
+    "PacSat.Aiger",
+    "PacSat.AmuletSat",
+    "PacSat.AmuletTactic",
+    "PacSat.Basic",
+    "PacSat.Encode",
+    "PacSat.Reflect",
+    "PacSat.ReflectSound",
+    "PacSat.Sat",
+    "PacSat.Spec",
+    "PacSat.TalismanAiger",
+    "PacSat.TalismanAlign",
+    "PacSat.TalismanAxioms",
+    "PacSat.TalismanEncode",
+    "PacSat.TalismanGrecParse",
+    "PacSat.TalismanGuess",
+    "PacSat.TalismanGuessTest",
+    "PacSat.TalismanSpec",
+    "PacSat.TalismanTactic"
+  ],
+  "native_impl_findings": [],
+  "project": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean",
+  "runtime_seconds": 86.815,
+  "sorry_theorems": [],
+  "source_scan": {
+    "counts": {
+      "admit": 0,
+      "axiom_decl": 0,
+      "bv_decide": 0,
+      "debug_skipKernelTC": 0,
+      "decide_native": 0,
+      "extern_attr": 0,
+      "implemented_by": 0,
+      "maxHeartbeats_0": 1,
+      "native_decide": 7,
+      "ofReduceBool": 0,
+      "sorry": 0,
+      "unsafe_decl": 0
+    },
+    "files": [
+      {
+        "counts": {
+          "native_decide": 2
+        },
+        "file": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/AmuletTactic.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 4
+        },
+        "file": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/TalismanGuessTest.lean"
+      },
+      {
+        "counts": {
+          "native_decide": 1
+        },
+        "file": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/PacSat/TalismanTactic.lean"
+      },
+      {
+        "counts": {
+          "maxHeartbeats_0": 1
+        },
+        "file": "$ROOT/artifacts/kaufmann_saccomani/tacas27-pac-sat-lean/src/pac_sat_lean/examples/sp_ar_cl_4.lean"
+      }
+    ],
+    "lean_files": 23
+  }
+}

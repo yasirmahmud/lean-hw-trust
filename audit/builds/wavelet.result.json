@@ -1,0 +1,29 @@
+{
+  "name": "wavelet",
+  "result": "success",
+  "wall_time_s": 656.231,
+  "commands": [
+    {
+      "command": "lean --version",
+      "exit": 0,
+      "wall_time_s": 0.076
+    },
+    {
+      "command": "lake --version",
+      "exit": 0,
+      "wall_time_s": 0.073
+    },
+    {
+      "command": "lake exe cache get",
+      "exit": 0,
+      "wall_time_s": 308.163
+    },
+    {
+      "command": "lake build Thm",
+      "exit": 0,
+      "wall_time_s": 347.908
+    }
+  ],
+  "attempt": 2,
+  "env_workaround": "LEAN_CC=lean-cc-wrap;LEAN_AR=/usr/bin/ar;SSL_CERT_FILE=/etc/pki/tls/certs/ca-bundle.crt"
+}

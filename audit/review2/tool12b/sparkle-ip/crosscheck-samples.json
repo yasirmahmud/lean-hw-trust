@@ -1,0 +1,23 @@
+[
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "IP.Crypto.Proof.Ed25519FieldTheorems",
+    "ordinal": 1,
+    "theorem": "Sparkle.IP.Crypto.Ed25519Field.p_pos"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": true,
+    "module": "Sparkle.Verification.Divider.Bridge",
+    "ordinal": 26,
+    "theorem": "Sparkle.Verification.Divider.Bridge.divOutput.eq_1"
+  },
+  {
+    "batch": "closure-batch-0",
+    "generated_excluded": false,
+    "module": "Sparkle.Verification.LoopProps",
+    "ordinal": 51,
+    "theorem": "Sparkle.Verification.LoopProps.snd_val"
+  }
+]

@@ -1,0 +1,763 @@
+theorem	module	kind	class	axioms
+BitStream.BitVec.add_getElem_succ	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.BitVec.add_getElem_zero	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.BitVec.shiftConcat_eq_shiftLeft_or	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.BitVec.shiftConcat_false_eq_shiftLeft	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.EqualUpTo_ofBitVecZextMsb_add	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+BitStream.EqualUpTo_ofBitVecZext_add	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+BitStream.addAux'_succ	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.addAux'_zero	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.addAux_succ	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.addAux_zero	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.add_congr	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.add_eq	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.add_eq_addAux	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.and_comm	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.and_congr	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.and_eq	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.borrow_succ	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.borrow_zero	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.carry'_eq_carry	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.carry'_succ	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.carry'_zero	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.carry_eq_carry	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.carry_succ	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.carry_zero	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.compose_first	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.concat_eq_sub_of_lt	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.concat_false_add_concat_false_eq_add	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.concat_false_add_concat_false_zero_eq	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.concat_false_self_EqualUpTo_ofBitVec_toBitVec	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.concat_false_self_EqualUpTo_ofBitVec_toBitVec_shiftConcat	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.concat_succ	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.concat_zero	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.congr_equiv	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.corec_eq_corec	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.eq_getLsbD_toBitVec_of_lt	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.eq_iff_EqualUpTo	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.eq_of_ofBitVec_eq	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.equal_congr_congr	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.equal_up_to_refl	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.equal_up_to_symm	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.equal_up_to_trans	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.eval_logicalShiftRight	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.eval_ofNatUnary	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.eval_shiftLeft	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.eval_shiftLeft_of_le	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.eval_shiftLeft_of_lt	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.ext	Blase.Fast.BitStream	supplemental	kernel	Quot.sound
+BitStream.falseIffEq_eq_false_iff	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.falseIffGe_eq_false_iff	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.falseIffGt_eq_false_iff	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.falseIffLe_eq_false_iff	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.falseIffLt_eq_false_iff	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.falseIffNeq_eq_false_iff	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.findLargestIxOf.eq_iff	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.getElemFin_toBitVec	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.getElem_toBitVec	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.getLsbD_toBitVec	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.incr_add	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.incr_congr	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.negAux_eq_addAux	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.negAux_eq_not_addAux	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.negAux_ofNat_one_eq	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.negAux_succ	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.negAux_zero	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.negOne_eq	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.neg_congr	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.neg_eq	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.neg_eq_negAux	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.neg_eq_not_add	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.neg_eq_not_add_one	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.neg_neg	Blase.Fast.BitStream	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+BitStream.neg_ofNat_one_eq	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.neg_or_add	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.not_congr	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.not_eq	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.nxor_eq	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.ofBitVecSextMsb_eq_concat_ofBitVec	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.ofBitVecSext_add_eq_ofBitVecSext_add_ofBitVecSext	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+BitStream.ofBitVecZextMsb_EqualUpTo_ofBitVecSext	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.ofBitVecZextMsb_eq_concat_ofBitVecZext	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.ofBitVecZextMsb_eq_ofBitVecZext_mul_two_zeroExtend	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.ofBitVecZext_add_EqualUpTo	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+BitStream.ofBitVecZext_add_eq	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+BitStream.ofBitVecZext_add_eq_ofBitVecZext_add_ofBitVecZext	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+BitStream.ofBitVecZext_eq_getLsbD	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.ofBitVecZext_eq_ofBitVecSext_of_lt	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.ofBitVecZext_inj	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.ofBitVec_add	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+BitStream.ofBitVec_add_congr	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+BitStream.ofBitVec_and	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.ofBitVec_and_congr	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.ofBitVec_complement	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.ofBitVec_getLsbD	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.ofBitVec_incr	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+BitStream.ofBitVec_neg	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+BitStream.ofBitVec_neg_congr	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+BitStream.ofBitVec_not	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.ofBitVec_not_congr	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.ofBitVec_not_eqTo	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.ofBitVec_one_eqTo_ofNat	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.ofBitVec_or	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.ofBitVec_or_congr	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.ofBitVec_sub	Blase.Fast.BitStream	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+BitStream.ofBitVec_sub'	Blase.Fast.BitStream	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+BitStream.ofBitVec_sub_congr	Blase.Fast.BitStream	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+BitStream.ofBitVec_xor	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.ofBitVec_xor_congr	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.ofNat_eq	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.ofNat_one	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.one_eq	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.one_ext_succ	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.one_ext_zero	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.or_comm	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.or_congr	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.or_eq	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.scanAnd_eq_decide	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.scanAnd_false_iff	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.scanAnd_idem	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.scanAnd_succ	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.scanAnd_true_iff	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.scanAnd_zero	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.scanOr_eq_decide	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.scanOr_false_iff	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.scanOr_idem	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.scanOr_succ	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.scanOr_true_iff	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.scanOr_zero	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.scanl_succ	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.scanl_zero	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.self_EqualUpTo_ofBitVecSext_toBitVec	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.self_EqualUpTo_ofBitVecZext_toBitVec	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.subAux_eq_BitVec_carry	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.subAux_inductive_lemma	Blase.Fast.BitStream	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+BitStream.subCarries?_correct	Blase.Fast.BitStream	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+BitStream.sub_congr	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.sub_eq	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.sub_eq_add_neg	Blase.Fast.BitStream	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+BitStream.sub_eq_subAux	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.tail_eq	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.toBitVec_add	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_add'	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_and	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_concat	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_concat_eq_shiftConcat_toBitVec	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_concat_succ	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_concat_zero	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.toBitVec_eq_of_equal_up_to	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.toBitVec_eq_toBitVec_iff_EqualUpTo	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_neg	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_negOne	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_not	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_ofBitVec	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_ofNat	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_one	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_or	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_shiftL	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_sub	Blase.Fast.BitStream	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+BitStream.toBitVec_xor	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+BitStream.toBitVec_zero	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+BitStream.xor_congr	Blase.Fast.BitStream	supplemental	kernel	propext
+BitStream.xor_eq	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.zeroExtend_eval_eq	Blase.Fast.BitStream	supplemental	kernel	
+BitStream.zero_eq	Blase.Fast.BitStream	supplemental	kernel	
+Int.bmod_eq_of_ge_and_le	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+Int.bmod_ofNat_eq_of_lt	Blase.Fast.BitStream	supplemental	kernel	Quot.sound,propext
+Int.emod_eq_of_neg	Blase.Fast.BitStream	supplemental	kernel	Classical.choice,Quot.sound,propext
+Bool.xor_not_left'	Blase.Fast.Circuit	supplemental	kernel	
+Circuit.Equiv_of_eval_eq	Blase.Fast.Circuit	supplemental	kernel	Quot.sound
+Circuit.Equiv_refl	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.Equiv_symm	Blase.Fast.Circuit	supplemental	kernel	Quot.sound
+Circuit.Equiv_trans	Blase.Fast.Circuit	supplemental	kernel	Quot.sound
+Circuit.ToAIGAuxEntrypoint.decl_eq	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.ToAIGAuxEntrypoint.denote_eq	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.ToAIGAuxEntrypoint.href	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.ToAIGAuxEntrypoint.le_size	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.always_false_iff	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.always_true.congr_simp	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.always_true_iff	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.and_def	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.and_fals	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.and_tru	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.assignAllVars.congr_simp	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.bigOr_append_equiv_bigOr_cons	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.bigOr_append_equiv_or_bigOr	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.bigOr_cons_eq	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.bigOr_nil_eq	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.brecOn.eq	Blase.Fast.Circuit	supplemental	kernel	
+Circuit.card_varsFinset_assignVars_lt	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.denote_toAIG_eq_eval	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.eval_and	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.eval_assignAllVars	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.eval_assignVars	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.eval_assignVarsRight	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.eval_bAnd	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.eval_bOr	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.eval_bigAnd_eq_false_iff	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.eval_bigAnd_eq_true_iff	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.eval_bigOr_eq_decide	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.eval_bigOr_eq_false_iff	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.eval_bigOr_eq_true_iff	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.eval_bind	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.eval_complement	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.eval_eq_evalv	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.eval_eq_false_iff_toAIG_unsat	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.eval_eq_false_of_verifyCircuit	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+Circuit.eval_eq_of_Equiv	Blase.Fast.Circuit	supplemental	kernel	
+Circuit.eval_eq_of_eq_on_sumVarsLeft_right	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.eval_eq_of_eq_on_vars	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.eval_foldl_and	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.eval_foldl_or	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.eval_fst	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.eval_implies	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.eval_ite	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.eval_map	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.eval_map_id_eq	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.eval_map_id_eq'	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.eval_or	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.eval_simplify	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.eval_single	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.eval_sn.d	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.eval_xor	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.exists_eval_iff_exists_evalv	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.fals_and	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.fals_map	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.fals_or	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.ite_def	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.ite_eq_of_eq_false	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.ite_eq_of_eq_true	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.le_def	Blase.Fast.Circuit	supplemental	kernel	
+Circuit.le_iff_implies	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.map_fals	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.map_tru	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.mem_varsFinset	Blase.Fast.Circuit	supplemental	kernel	Quot.sound,propext
+Circuit.mem_vars_iff_mem_sumVarsLeft	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.mem_vars_iff_mem_sumVarsRight	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.nodup_vars	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.nonempty.congr_simp	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.nonempty_eq_false_iff	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.nonempty_iff	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.or_def	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.or_fals	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.or_tru	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.relabelNat_unsat_iff₂	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.simplifyNot_eq_complement	Blase.Fast.Circuit	supplemental	kernel	
+Circuit.sumVarsLeft.congr_simp	Blase.Fast.Circuit	supplemental	kernel	Quot.sound
+Circuit.sumVarsRight.congr_simp	Blase.Fast.Circuit	supplemental	kernel	Quot.sound
+Circuit.tru_and	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.tru_map	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.tru_or	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.var_map	Blase.Fast.Circuit	supplemental	kernel	propext
+Circuit.varsFinset_and	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.varsFinset_assignVars	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.varsFinset_complement	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.varsFinset_or	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.varsFinset_simplifyXor	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.varsFinset_xor	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.vars_or	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.vars_simplifyXor	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.verifyAIG_correct	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+List.length_le_of_subset_of_nodup	Blase.Fast.Circuit	supplemental	kernel	Classical.choice,Quot.sound,propext
+Circuit.fst.congr_simp	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.BitVec.getLsbD_eq_toInt_testBit'	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.add_nextStateCirc_eval	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.and_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.carryWith_carryWith_eq_carryWith_add	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.carryWith_carryWith_one_eq_succ_carryWith	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.carryWith_congrEnv	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.carryWith_delta_eq_delta_carryWith	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.carryWith_delta_eq_succ_carryWith	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.carryWith_eq_carry_of_eq_initCarry	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.carryWith_initCarry_eq_carry	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.carryWith_zero_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.carry_add_succ	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.carry_borrow	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.carry_changeInitCarry_succ	Blase.Fast.FiniteStateMachine	supplemental	kernel	propext
+FSM.carry_compose	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.carry_congrEnv	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.carry_decr	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.carry_eq_carryWith_initCarry	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.carry_incr	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.carry_ls	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.carry_neg	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.carry_one	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.carry_sub	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.carry_zero	Blase.Fast.FiniteStateMachine	supplemental	kernel	
+FSM.changeInitCarry_eq_self	Blase.Fast.FiniteStateMachine	supplemental	kernel	propext
+FSM.compose.congr_simp	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.delta_eq_carryWith_one	Blase.Fast.FiniteStateMachine	supplemental	kernel	
+FSM.evalAux_eq_zero_of_set	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.evalWith_add_eq_evalWith_carryWith	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.evalWith_congrEnv	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.evalWith_eq_eval_of_eq_init	Blase.Fast.FiniteStateMachine	supplemental	kernel	propext
+FSM.evalWith_eq_outputWith_carryWith	Blase.Fast.FiniteStateMachine	supplemental	kernel	
+FSM.evalWith_eq_outputWith_carryWith_of_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	
+FSM.evalWith_initCarry_eq_init	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.evalWith_succ_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	propext
+FSM.evalWith_succ_eq_evalWith_delta'	Blase.Fast.FiniteStateMachine	supplemental	kernel	propext
+FSM.eval_add	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_and	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_and'	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_borrow	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_changeInitCarry_succ	Blase.Fast.FiniteStateMachine	supplemental	kernel	propext
+FSM.eval_compose	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_congrEnv	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.eval_decr	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_eq_carry	Blase.Fast.FiniteStateMachine	supplemental	kernel	
+FSM.eval_eq_evalWith_initCarry	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.eval_eq_outputWith_carryWith	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.eval_eq_zero_of_set	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_falseAfterExcluding	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_falseAfterIncluding	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_falseOnlyAt	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_falseUptoExcluding	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_falseUptoIncluding	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_hold0Forever	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_incr	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_induction.go_state	Blase.Fast.FiniteStateMachine	supplemental	kernel	
+FSM.eval_ite_eq_decide	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_latchDelayed_succ_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_latchDelayed_zero_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_latchImmediate_succ_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_latchImmediate_zero_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_ls	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_map	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.eval_neg	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_negOne	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_not	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_not'	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_nxor	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+FSM.eval_ofInt	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_ofNat	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_one	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_or	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_or'	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_repeatForever_eq_self	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_repeatForever_eq_self'	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_repeatN	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_repeatN_succ	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_repeatN_zero	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_scanAnd	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_scanAnd_eq_decide	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_scanAnd_succ	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_scanAnd_true_iff	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_scanAnd_zero	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_scanOr	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_scanOr_succ	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_scanOr_zero	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_scanor_false_iff	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_shiftLeft	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_simplify	Blase.Fast.FiniteStateMachine	supplemental	kernel	
+FSM.eval_sub	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_trueOnlyAt	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_trueUptoExcluding	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_trueUptoIncluding	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_var	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_var'	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_xor	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_xor'	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_zero	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.eval_zero'	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.initCarry_add	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.initCarry_changeInitCarry_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	
+FSM.instAssociativeNatAdd	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.instCommutativeNatAdd	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound,propext
+FSM.mk.congr_simp	Blase.Fast.FiniteStateMachine	supplemental	kernel	Quot.sound
+FSM.nextStateCirc_changeInitCarry_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	
+FSM.not_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.ofNat_zero	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.or_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.outputCirc_changeInitCarry_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	
+FSM.outputWith_carryWith_eq_evalWith	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSM.xor_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSMPredicateSolution.good	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+FSMTermSolution.good	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+composeBinaryAux'_eval	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+composeBinaryAux_eval	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+composeBinary_eval	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+composeUnaryAux_eval	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+composeUnary_eval	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+decideIfZeroAux_wf	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+decideIfZeros.congr_simp	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+decideIfZerosAux.congr_simp	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+decideIfZerosAuxM.congr_simp	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+decideIfZerosAuxM_Id_eq_decideIfZerosAux	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+decideIfZerosAux_correct	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+decideIfZeros_correct	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+eval_fsmEq_eq_evalFin_Predicate_eq	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+eval_fsmNeq_eq_evalFin_Predicate_neq	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+eval_fsmUlt_eq_evalFin_Predicate_ult	Blase.Fast.FiniteStateMachine	supplemental	kernel	Classical.choice,Quot.sound,propext
+TestsSingleWidth.add_eq	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.add_eq_xor_add_mul_and	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.add_eq_xor_add_mul_and'	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.add_eq_xor_add_mul_and_nt	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.add_five	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.check_axioms_cadical	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.check_axioms_presburger	Blase.SingleWidth.Tests	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,MARK.impl.Std.HashSet.attachWith,Quot.sound,hashMap_missing,propext
+TestsSingleWidth.e_1	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.e_331	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.eq1	Blase.SingleWidth.Tests	supplemental	kernel	propext
+TestsSingleWidth.eq2	Blase.SingleWidth.Tests	supplemental	kernel	propext
+TestsSingleWidth.eq3	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.eq4	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.eq_gen	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.mul_eleven	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.mul_eleven'	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.mul_eleven''	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.mul_five	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.mul_four	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.neg_eq_not_add_one	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.not_neg_eq_sub_one	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.sext	Blase.SingleWidth.Tests	supplemental	sorry	Quot.sound,propext,sorryAx
+TestsSingleWidth.sub_eq_mul_and_not_sub_xor	Blase.SingleWidth.Tests	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+TestsSingleWidth.test_symbolic_abstraction	Blase.SingleWidth.Tests	supplemental	sorry	Quot.sound,propext,sorryAx
+TestsSingleWidth.zext	Blase.SingleWidth.Tests	supplemental	sorry	sorryAx
+WidthGeneralize.Tactic.test_bv_generalize	Blase.WidthGeneralize.Tactic	supplemental	sorry	sorryAx
+WidthGeneralize.Tactic.test_bv_generalize_simple	Blase.WidthGeneralize.Tactic	supplemental	sorry	sorryAx
+WidthGeneralize.Tactic.test_bv_generalize_simple_spec	Blase.WidthGeneralize.Tactic	supplemental	custom_axiom	WidthGeneralize.Tactic.specializeAxiom
+WidthGeneralize.Tactic.test_bv_generalize_spec	Blase.WidthGeneralize.Tactic	supplemental	sorry	sorryAx
+WidthGeneralize.Tactic.test_no_generalize_1	Blase.WidthGeneralize.Tactic	supplemental	sorry	sorryAx
+five.fixed	BlaseTest.QualitativeExamples	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+five.generic	BlaseTest.QualitativeExamples	supplemental	sorry	Quot.sound,propext,sorryAx
+four.fixed	BlaseTest.QualitativeExamples	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+four.generic	BlaseTest.QualitativeExamples	supplemental	sorry	propext,sorryAx
+one.fixed	BlaseTest.QualitativeExamples	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+one.generic	BlaseTest.QualitativeExamples	supplemental	sorry	propext,sorryAx
+three.fixed	BlaseTest.QualitativeExamples	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+three.generic	BlaseTest.QualitativeExamples	supplemental	sorry	propext,sorryAx
+two.fixed	BlaseTest.QualitativeExamples	supplemental	kernel	Classical.choice,MARK.bv_decide,Quot.sound,propext
+two.generic	BlaseTest.QualitativeExamples	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+Test.Rover.add_assoc_1	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.add_assoc_1'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.add_assoc_2	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.add_assoc_2'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.add_assoc_3	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.add_assoc_3'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.add_assoc_4	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.add_assoc_4'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.add_right_shift	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.add_zero	BlaseTest.Rover	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+Test.Rover.commutativity_add	BlaseTest.Rover	supplemental	bv_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,propext
+Test.Rover.commutativity_mult	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.commutativity_mult'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.dist_over_add	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.dist_over_add'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.left_shift_add_1	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.left_shift_add_2	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.left_shift_mult	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.merge_left_shift	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.merge_right_shift	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.mul_one	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.mul_one'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.mul_two	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.mul_two'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.mult_assoc_1	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.mult_assoc_1'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.mult_assoc_2	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.mult_assoc_2'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.mult_assoc_3	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.mult_assoc_3'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.mult_assoc_4	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.mult_assoc_4'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.mult_same_same'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.mult_sum_same	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.one_to_two_mult	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.one_to_two_mult'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.sub_to_neg	BlaseTest.Rover	supplemental	sorry	Classical.choice,Quot.sound,propext,sorryAx
+Test.Rover.sub_to_neg'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Test.Rover.sum_same	BlaseTest.Rover	supplemental	sorry	propext,sorryAx
+Test.Rover.sum_same'	BlaseTest.Rover	supplemental	custom_axiom	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.bv_decide,Quot.sound,Test.Rover.AxBoundedModelCheck,propext
+Polynomial.degree_toFinsupp	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.coeff_fromPoly	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.coeff_fromTensor	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.exists_representative_fromPoly_eq_mul_add	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromPoly_kernel_eq_zero	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromPoly_rep'_eq_ideal	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromPoly_representatitive'	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromPoly_representatitive'_toFun	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromPoly_representative	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromTensorFinsupp_coeffs	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromTensorFinsupp_concat_finsupp	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromTensorFinsupp_concat_monomial	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromTensorFinsupp_degree	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromTensor_eq_fromTensor'_fromPoly	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromTensor_eq_fromTensor'_fromPoly_aux	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromTensor_eq_fromTensorFinsupp_fromPoly	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromTensor_snoc	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.injective_representative'	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.repLength_leq_representative_degree_plus_1	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.repLength_lt_n_plus_1	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.rep_degree_lt_n	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.representatitive'_toFun_fromPoly_eq_element	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.representative'_zero_elem	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.representative'_zero_ideal	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.representative_add	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.representative_degree_lt_f_degree	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.representative_fromPoly	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.representative_fromPoly_eq	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.representative_fromPoly_toFun	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.representative_fromTensor_eq_fromTensor'	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.representative_mul	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.representative_zero	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.surjective_fromPoly	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+R.toTensor_length	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+ZMod.toInt_inj	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	propext
+coeff_modByMonic_degree_lt_f	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+f_deg_eq	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+f_monic	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+instNontrivialZMod_sSA	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Quot.sound,propext
+neg_modByMonic	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+sub_modByMonic	SSA.Projects.FullyHomomorphicEncryption.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+RingLemmas.dialect_add_f_eq	SSA.Projects.FullyHomomorphicEncryption.PaperExamples	documented	kernel	Classical.choice,Quot.sound,propext
+RingLemmas.dialect_f_eq_zero	SSA.Projects.FullyHomomorphicEncryption.PaperExamples	documented	kernel	Classical.choice,Quot.sound,propext
+RingLemmas.dialect_mul_f_eq_zero	SSA.Projects.FullyHomomorphicEncryption.PaperExamples	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.R.trim_toTensor'_eq_toTensor	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.add_comm	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.add_f_eq	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.add_zero_eq	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	propext
+Poly.eq_iff_coeff_eq	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.eq_iff_rep_eq	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.f_eq_zero	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.fromTensor_toTensor	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.fromTensor_toTensor'	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.from_poly_zero	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.monomial_mul_mul	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.mul_comm	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.mul_f_eq_zero	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.mul_one_eq	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.rep_zero	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.toTensor_fromTensor	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.toTensor_length_eq_f_deg_plus_1	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.toTensor_length_eq_rep_length	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+Poly.toTensor_trimTensor_eq_toTensor	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromTensor_eq_concat_zero	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromTensor_eq_concat_zeroes	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+R.fromTensor_eq_fromTensor_trimTensor	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+R.monomial_zero_c_eq_zero	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+R.toTensor_getD	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+R.toTensor_getD'	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+R.trimTensor_append_not_zero	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	propext
+R.trimTensor_append_zero_eq	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	propext
+R.trimTensor_append_zeroes_eq	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	propext
+R.trimTensor_eq_append_zeros	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	propext
+R.trimTensor_getD_0	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+R.trimTensor_toTensor'_eq_trimTensor_toTensor	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	Classical.choice,Quot.sound,propext
+R.trimTensor_trimTensor	SSA.Projects.FullyHomomorphicEncryption.Statements	documented	kernel	propext
+ROfZComputable_def	SSA.Projects.FullyHomomorphicEncryption.Syntax	documented	kernel	Classical.choice,MARK.impl.ROfZComputable_stuck_term,Quot.sound,propext
+Holor.map_functorial	SSA.Projects.Holor.Holor	documented	kernel	
+Holor.pointwise_mul_index	SSA.Projects.Holor.Holor	documented	kernel	
+Holor.reindex_functorial	SSA.Projects.Holor.Holor	documented	kernel	
+BitVec.abs_eq_add_xor	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.allOnes_sshiftRight	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.allOnes_sub_eq_xor	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.allOnes_xor_eq_not	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.and_add_or	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.and_add_xor_eq_or	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.carry_and_xor_false	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.eq_zero_of_toNat_mod_eq_zero	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+BitVec.extractLsb'_eq_setWidth	SSA.Projects.InstCombine.ForLean	documented	kernel	Quot.sound,propext
+BitVec.extractLsb'_ofInt_eq_ofInt	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.extractLsb'_ofInt_eq_ofInt_ofNat	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.extractLsb_setWidth_of_lt	SSA.Projects.InstCombine.ForLean	documented	kernel	Quot.sound,propext
+BitVec.getLsb_geX	SSA.Projects.InstCombine.ForLean	documented	kernel	Quot.sound,propext
+BitVec.gt_one_of_neq_0_neq_1	SSA.Projects.InstCombine.ForLean	documented	kernel	Quot.sound,propext
+BitVec.intMin_eq_one	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+BitVec.intMin_neq_one	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.intMin_not_gt_zero	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.intMin_slt_zero	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.msb_signExtend_of_ge	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.mul_allOnes	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.neg_sgt_eq_slt_neg	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.ofInt_neg_one	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.ofInt_toInt_eq_signExtend	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.one_shiftLeft_mul	SSA.Projects.InstCombine.ForLean	documented	kernel	Quot.sound,propext
+BitVec.one_shiftLeft_mul_eq_shiftLeft	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.or_sub_xor_eq_and	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.replicate_one_eq_allOnes	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.replicate_zero'	SSA.Projects.InstCombine.ForLean	documented	kernel	Quot.sound,propext
+BitVec.sdiv_allOnes	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.setWidth_signExtend_eq_self	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.sgt_same	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.sgt_zero_eq_not_neg_sgt_zero	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.shiftLeft_and_distrib'	SSA.Projects.InstCombine.ForLean	documented	kernel	Quot.sound,propext
+BitVec.signExtend_succ	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.sshiftRight_eq_setWidth_extractLsb_signExtend	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.sshiftRight_eq_sshiftRight_extractLsb	SSA.Projects.InstCombine.ForLean	documented	kernel	Quot.sound,propext
+BitVec.toInt_toInt_ofInt_eq_toNat_toNat_ofNa	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.toNat_neq_of_neq_ofNat	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+BitVec.toNat_neq_zero_of_neq_zero	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+BitVec.toNat_shiftLeft'	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+BitVec.udiv_eq_zero	SSA.Projects.InstCombine.ForLean	documented	kernel	Quot.sound,propext
+BitVec.udiv_eq_zero_iff	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+BitVec.udiv_one_eq_self	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+BitVec.ult_toNat	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+Bool.not_bne'	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+Bool.not_eq_and	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+Bool.not_xor_and_self	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+Bool.xor_decide	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+Bool.xor_inv_left	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+Bool.xor_ne_self	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+Bool.xor_not_xor	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+Nat.add_odd_iff_neq	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+Nat.cases_of_lt_mod_add	SSA.Projects.InstCombine.ForLean	documented	kernel	Quot.sound,propext
+Nat.eq_one_mod_two_of_ne_zero	SSA.Projects.InstCombine.ForLean	documented	kernel	Quot.sound,propext
+Nat.mod_eq_if	SSA.Projects.InstCombine.ForLean	documented	kernel	Quot.sound,propext
+Nat.mod_two_pow_mod_two	SSA.Projects.InstCombine.ForLean	documented	kernel	Quot.sound,propext
+Nat.one_mod_two_pow_eq	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+Nat.sub_mod_of_lt	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+Nat.two_le_add_iff_odd_and_odd	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+Nat.two_pow_pred_sub_two_pow	SSA.Projects.InstCombine.ForLean	documented	kernel	Classical.choice,Quot.sound,propext
+Option.some_bind''	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+bind_if_else_none_eq_if_bind	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+bind_if_then_none_eq_if_bind	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+if_if_eq_if_and	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+if_if_eq_if_or	SSA.Projects.InstCombine.ForLean	documented	kernel	propext
+BitVec.Int.natCast_pred_of_pos	SSA.Projects.InstCombine.ForStd	documented	kernel	propext
+BitVec.Refinement.none_left	SSA.Projects.InstCombine.ForStd	documented	kernel	
+BitVec.Refinement.none_right	SSA.Projects.InstCombine.ForStd	documented	kernel	propext
+BitVec.Refinement.refl	SSA.Projects.InstCombine.ForStd	documented	kernel	
+BitVec.Refinement.some_left	SSA.Projects.InstCombine.ForStd	documented	kernel	propext
+BitVec.Refinement.some_some	SSA.Projects.InstCombine.ForStd	documented	kernel	
+BitVec.Refinement.trans	SSA.Projects.InstCombine.ForStd	documented	kernel	
+BitVec.ofBool_eq_one_iff	SSA.Projects.InstCombine.ForStd	documented	kernel	Quot.sound,propext
+HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_add_eq_not_sub	SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_add_one_eq_not_sub_one	SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_and_eq_not_or_not	SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_neg_eq_sub_one	SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_or_eq_not_and_not	SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_sub_eq_not_add	SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_sub_one_eq_not_add_one	SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.DeMorgansLawsExtended.not_xor_eq_not_xor	SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.DeMorgansLawsExtended.q_not_xor	SSA.Projects.InstCombine.HackersDelight.ch2_1DeMorgan	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.add_eq_mul_or_neg_xor	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.add_eq_or_add_and	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.add_eq_sub_not_sub_one	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.add_eq_xor_add_mul_and	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.and_eq_not_or_sub_not	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.and_not_eq_or_sub	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.and_not_eq_sub_add	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.neg_eq_neg_not_one	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.neg_eq_not_add_one	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.neg_not_eq_add_one	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.not_eq_neg_sub_one	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.not_neg_eq_sub_one	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.not_sub_eq_not_add	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.not_sub_eq_sub_sub_one	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.not_xor_eq_and_add_not_or	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.not_xor_eq_and_sub_or_sub_one	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.or_eq_and_not_add	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.sub_eq_add_not_add_one	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.sub_eq_and_not_sub_not_and	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.sub_eq_mul_and_not_sub_xor	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.sub_eq_xor_sub_mul_not_and	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+HackersDelight.Ch2Basics.AdditionCombinedWithLogicalOperations.xor_eq_or_sub_and	SSA.Projects.InstCombine.HackersDelight.ch2_2AdditionAndLogicalOps	documented	sorry	Quot.sound,propext,sorryAx
+LLVM.lshr?_eq_poison	SSA.Projects.InstCombine.LLVM.Lemmas	documented	kernel	propext
+LLVM.lshr?_eq_value	SSA.Projects.InstCombine.LLVM.Lemmas	documented	kernel	Quot.sound,propext
+LLVM.sdiv?_denom_zero	SSA.Projects.InstCombine.LLVM.Lemmas	documented	kernel	Classical.choice,Quot.sound,propext
+LLVM.select?_eq_poison	SSA.Projects.InstCombine.LLVM.Lemmas	documented	kernel	
+LLVM.select?_eq_value	SSA.Projects.InstCombine.LLVM.Lemmas	documented	kernel	propext
+LLVM.select?_value_false	SSA.Projects.InstCombine.LLVM.Lemmas	documented	kernel	
+LLVM.select?_value_true	SSA.Projects.InstCombine.LLVM.Lemmas	documented	kernel	
+AlivePaperExamples.bitvec_AddSub_1309	SSA.Projects.InstCombine.PaperExamples	documented	kernel	Classical.choice,Quot.sound,propext
+AlivePaperExamples.shift_mul	SSA.Projects.InstCombine.PaperExamples	documented	kernel	Classical.choice,Quot.sound,propext
+AlivePaperExamples.xor_sub	SSA.Projects.InstCombine.PaperExamples	documented	kernel	Classical.choice,Quot.sound,propext
+Nat.lt_two_pow_succ_of_lt	SSA.Projects.InstCombine.Tactic.ReduceModTwoPow	documented	kernel	Quot.sound,propext
+HideConstants.eq_hide	SSA.Projects.InstCombine.Tactic.SimpLLVM	documented	kernel	
+HideConstants.hide_eq	SSA.Projects.InstCombine.Tactic.SimpLLVM	documented	kernel	
+LLVM.IntW.value_isRefinedBy_iff	SSA.Projects.InstCombine.Tactic.SimpLLVM	documented	kernel	propext
+com_ty	SSA.Projects.InstCombine.Test	documented	kernel	MARK.impl.Com.rec',propext
+com_Γ	SSA.Projects.InstCombine.Test	documented	kernel	MARK.impl.Com.rec',propext
+LLVMPeepholeRewriteRefine.correct	SSA.Projects.LLVMRiscV.PeepholeRefine	supplemental	kernel	Classical.choice,Quot.sound,propext
+RISCVPeepholeRewrite.correct	SSA.Projects.LLVMRiscV.PeepholeRefine	supplemental	kernel	Classical.choice,Quot.sound,propext
+bv_isRefinedBy_iff	SSA.Projects.LLVMRiscV.PeepholeRefine	supplemental	kernel	
+id_eq1	SSA.Projects.LLVMRiscV.PeepholeRefine	supplemental	kernel	propext
+toType_bv	SSA.Projects.LLVMRiscV.PeepholeRefine	supplemental	kernel	
+BitVec.signExtend_signExtend	SSA.Projects.LLVMRiscV.Tests.Lowering	supplemental	kernel	Classical.choice,Quot.sound,propext
+MLIR.SimplyTyped.Expr.ty_eq	SSA.Projects.LeanMlirCommon.SimplyTyped.Basic	documented	kernel	Classical.choice,Quot.sound,propext
+MLIR.SimplyTyped.Lets.Γ_out_eq	SSA.Projects.LeanMlirCommon.SimplyTyped.Basic	documented	kernel	Quot.sound,propext
+MLIR.SimplyTyped.Context.ExtEq.rfl	SSA.Projects.LeanMlirCommon.SimplyTyped.Context	documented	kernel	
+MLIR.SimplyTyped.Context.ExtEq.symm	SSA.Projects.LeanMlirCommon.SimplyTyped.Context	documented	kernel	
+MLIR.SimplyTyped.Context.ExtEq.trans	SSA.Projects.LeanMlirCommon.SimplyTyped.Context	documented	kernel	
+MLIR.SimplyTyped.Context.hasType_push	SSA.Projects.LeanMlirCommon.SimplyTyped.Context	documented	kernel	propext
+MLIR.SimplyTyped.Context.hasType_push_of_neq	SSA.Projects.LeanMlirCommon.SimplyTyped.Context	documented	kernel	propext
+MLIR.SimplyTyped.Expr.WellTyped_of_substitute	SSA.Projects.LeanMlirCommon.SimplyTyped.Substitution	documented	sorry	Classical.choice,Quot.sound,propext,sorryAx
+MLIR.SimplyTyped.Expr.WellTyped.exists_iff	SSA.Projects.LeanMlirCommon.SimplyTyped.WellTyped	documented	kernel	Quot.sound,propext
+MLIR.SimplyTyped.Lets.WellTyped.exists_iff	SSA.Projects.LeanMlirCommon.SimplyTyped.WellTyped	documented	kernel	Quot.sound,propext
+MLIR.SimplyTyped.Lets.outContext_cons	SSA.Projects.LeanMlirCommon.SimplyTyped.WellTyped	documented	kernel	propext
+MLIR.SimplyTyped.RegionList.WellTyped.iff	SSA.Projects.LeanMlirCommon.SimplyTyped.WellTyped	documented	kernel	Classical.choice,Quot.sound,propext
+MLIR.UnTyped.BasicBlock.brecOn.eq	SSA.Projects.LeanMlirCommon.UnTyped.Basic	documented	kernel	
+MLIR.UnTyped.Body.brecOn.eq	SSA.Projects.LeanMlirCommon.UnTyped.Basic	documented	kernel	
+MLIR.UnTyped.Expr.brecOn.eq	SSA.Projects.LeanMlirCommon.UnTyped.Basic	documented	kernel	
+MLIR.UnTyped.Expr.brecOn_1.eq	SSA.Projects.LeanMlirCommon.UnTyped.Basic	documented	kernel	
+MLIR.UnTyped.Expr.brecOn_2.eq	SSA.Projects.LeanMlirCommon.UnTyped.Basic	documented	kernel	
+MLIR.UnTyped.Expr.brecOn_3.eq	SSA.Projects.LeanMlirCommon.UnTyped.Basic	documented	kernel	
+MLIR.UnTyped.Expr.op_mk	SSA.Projects.LeanMlirCommon.UnTyped.Basic	documented	kernel	
+MLIR.UnTyped.Expr.varName_mk	SSA.Projects.LeanMlirCommon.UnTyped.Basic	documented	kernel	
+MLIR.UnTyped.Lets.brecOn.eq	SSA.Projects.LeanMlirCommon.UnTyped.Basic	documented	kernel	
+MLIR.UnTyped.Lets.inner_mk	SSA.Projects.LeanMlirCommon.UnTyped.Basic	documented	kernel	
+MLIR.UnTyped.Lets.mk_inner	SSA.Projects.LeanMlirCommon.UnTyped.Basic	documented	kernel	
+MLIR.UnTyped.Region.brecOn.eq	SSA.Projects.LeanMlirCommon.UnTyped.Basic	documented	kernel	
+BitVec.ofInt_zero	SSA.Projects.PaperExamples.PaperExamples	documented	kernel	propext
+ToyNoRegion.Ty.ofNat_ctorIdx	SSA.Projects.PaperExamples.PaperExamples	documented	kernel	
+ToyRegion.P2.rewriteDidSomething	SSA.Projects.PaperExamples.PaperExamples	documented	native_decide	Classical.choice,Lean.ofReduceBool,Lean.trustCompiler,MARK.impl.Com.rec',Quot.sound,propext
+ToyRegion.Ty.ofNat_ctorIdx	SSA.Projects.PaperExamples.PaperExamples	documented	kernel	
+LeanMLIR.SLLVM.instLawfulMonadM	SSA.Projects.SLLVM.Dialect.Basic	documented	kernel	Quot.sound,propext
+LeanMLIR.SLLVM.m_eq	SSA.Projects.SLLVM.Dialect.Basic	documented	kernel	Quot.sound,propext
+LeanMLIR.SLLVM.toType_arith	SSA.Projects.SLLVM.Dialect.Basic	documented	kernel	Quot.sound,propext
+LeanMLIR.SLLVM.toType_bitvec	SSA.Projects.SLLVM.Dialect.Basic	documented	kernel	Quot.sound,propext
+LeanMLIR.SLLVM.bitvec_isRefinedBy_bitvec	SSA.Projects.SLLVM.Dialect.Refinement	documented	kernel	Quot.sound,propext
+LeanMLIR.SLLVM.not_bitvec_isRefinedBy_ptr	SSA.Projects.SLLVM.Dialect.Refinement	documented	kernel	Quot.sound,propext
+LeanMLIR.SLLVM.not_ptr_isRefinedBy_bitvec	SSA.Projects.SLLVM.Dialect.Refinement	documented	kernel	Quot.sound,propext
+LeanMLIR.SLLVM.ptr_isRefinedBy_ptr	SSA.Projects.SLLVM.Dialect.Refinement	documented	kernel	Quot.sound,propext
+LeanMLIR.EffectM.bind_eq	SSA.Projects.SLLVM.Dialect.Semantics.EffectM	documented	kernel	Quot.sound,propext
+LeanMLIR.EffectM.instLawfulMonad	SSA.Projects.SLLVM.Dialect.Semantics.EffectM	documented	kernel	Quot.sound,propext
+LeanMLIR.EffectM.pure_eq	SSA.Projects.SLLVM.Dialect.Semantics.EffectM	documented	kernel	Quot.sound,propext
+LeanMLIR.EffectM.run_bind	SSA.Projects.SLLVM.Dialect.Semantics.EffectM	documented	kernel	Quot.sound,propext
+LeanMLIR.EffectM.run_map	SSA.Projects.SLLVM.Dialect.Semantics.EffectM	documented	kernel	Quot.sound,propext
+LeanMLIR.EffectM.run_pure	SSA.Projects.SLLVM.Dialect.Semantics.EffectM	documented	kernel	Quot.sound,propext
+LeanMLIR.EffectM.run_ub	SSA.Projects.SLLVM.Dialect.Semantics.EffectM	documented	kernel	Quot.sound,propext
+LeanMLIR.MemorySSAM.instLawfulMonad	SSA.Projects.SLLVM.Dialect.Semantics.EffectM	documented	kernel	Quot.sound,propext
+LeanMLIR.AllocState.isRefinedBy_rfl	SSA.Projects.SLLVM.Dialect.Semantics.Memory	documented	kernel	
+LeanMLIR.GlobalState.isRefinedBy_iff	SSA.Projects.SLLVM.Dialect.Semantics.Memory	documented	kernel	Quot.sound,propext
+LeanMLIR.MemoryState.isRefinedBy_rfl	SSA.Projects.SLLVM.Dialect.Semantics.Memory	documented	kernel	Quot.sound,propext
+PoisonOr.if_then_if_then_poison_eq	SSA.Projects.SLLVM.Tactic	documented	kernel	propext
+ScfFunctor.Arith.Ty.ofNat_ctorIdx	SSA.Projects.Scf.ScfFunctor	documented	kernel	
+ScfFunctor.ForAddToMul.correct	SSA.Projects.Scf.ScfFunctor	documented	kernel	Classical.choice,Quot.sound,propext
+ScfFunctor.ForFusion.correct	SSA.Projects.Scf.ScfFunctor	documented	kernel	Classical.choice,Quot.sound,propext
+ScfFunctor.ForReversal.correct	SSA.Projects.Scf.ScfFunctor	documented	kernel	Classical.choice,Quot.sound,propext
+ScfFunctor.HasTy.denote_eq	SSA.Projects.Scf.ScfFunctor	documented	kernel	
+ScfFunctor.Scf.LoopBody.IndexInvariant.eval'	SSA.Projects.Scf.ScfFunctor	documented	kernel	
+ScfFunctor.Scf.LoopBody.IndexInvariant.iterate	SSA.Projects.Scf.ScfFunctor	documented	kernel	Classical.choice,Quot.sound,propext
+ScfFunctor.Scf.LoopBody.IndexInvariant.iterate_fst	SSA.Projects.Scf.ScfFunctor	documented	kernel	Classical.choice,Quot.sound,propext
+ScfFunctor.Scf.LoopBody.IndexInvariant.iterate_snd	SSA.Projects.Scf.ScfFunctor	documented	kernel	Classical.choice,Quot.sound,propext
+ScfFunctor.Scf.LoopBody.counterDecorator.const_index_fn_eval	SSA.Projects.Scf.ScfFunctor	documented	kernel	propext
+ScfFunctor.Scf.LoopBody.counterDecorator.const_index_fn_iterate	SSA.Projects.Scf.ScfFunctor	documented	kernel	Classical.choice,Quot.sound,propext
+ScfFunctor.Scf.LoopBody.counterDecorator.constant	SSA.Projects.Scf.ScfFunctor	documented	kernel	
+ScfFunctor.Scf.LoopBody.counterDecorator.constant_iterate	SSA.Projects.Scf.ScfFunctor	documented	kernel	Classical.choice,Quot.sound,propext
+ScfFunctor.Scf.LoopBody.counterDecorator.iterate_fst_val	SSA.Projects.Scf.ScfFunctor	documented	kernel	Classical.choice,Quot.sound,propext
+ScfFunctor.Scf.LoopBody.eq_invariant_fn	SSA.Projects.Scf.ScfFunctor	documented	kernel	Quot.sound
+ScfFunctor.Scf.LoopBody.eval	SSA.Projects.Scf.ScfFunctor	documented	kernel	
+ScfFunctor.Scf.instLawfulMonadM	SSA.Projects.Scf.ScfFunctor	documented	kernel	propext
+ScfFunctor.for_return	SSA.Projects.Scf.ScfFunctor	documented	kernel	Classical.choice,Quot.sound,propext
+ScfFunctor.if_false'	SSA.Projects.Scf.ScfFunctor	documented	kernel	Classical.choice,Quot.sound,propext
+ScfFunctor.if_true'	SSA.Projects.Scf.ScfFunctor	documented	kernel	Classical.choice,Quot.sound,propext
+Tensor1D.Tensor1d.extract_fill	SSA.Projects.Tensor1D.Tensor1D	documented	sorry	Classical.choice,Quot.sound,propext,sorryAx
+Tensor1D.Tensor1d.extract_map	SSA.Projects.Tensor1D.Tensor1D	documented	sorry	Classical.choice,Quot.sound,propext,sorryAx
+Tensor1D.Tensor1d.map_fusion	SSA.Projects.Tensor1D.Tensor1D	documented	kernel	Classical.choice,Quot.sound,propext
+Tensor1D.Tensor1d.mk.congr_simp	SSA.Projects.Tensor1D.Tensor1D	documented	kernel	
+Tensor1D.Tensor1d.spec	SSA.Projects.Tensor1D.Tensor1D	documented	kernel	
+Tensor1D.Tensor2d.transpose_involutive	SSA.Projects.Tensor1D.Tensor1D	documented	kernel	propext
+Tensor1D.Ty.ofNat_ctorIdx	SSA.Projects.Tensor1D.Tensor1D	documented	kernel	
+Tensor1D.extractslice_insertslice	SSA.Projects.Tensor1D.Tensor1D	documented	sorry	Classical.choice,Quot.sound,propext,sorryAx
+Tensor1D.not_lt_is_geq	SSA.Projects.Tensor1D.Tensor1D	documented	kernel	Classical.choice,Quot.sound,propext
+Tensor1D.scf.for.peel_begin	SSA.Projects.Tensor1D.Tensor1D	documented	kernel	propext
+Tensor1D.scf.for.peel_end	SSA.Projects.Tensor1D.Tensor1D	documented	kernel	propext
+Tensor1D.scf.for.zero_n	SSA.Projects.Tensor1D.Tensor1D	documented	kernel	propext
+Tensor2D.Tensor2d'.fill_extract	SSA.Projects.Tensor2D.Tensor2D	documented	kernel	Classical.choice,Quot.sound,propext
+Tensor2D.Tensor2d'.map_error	SSA.Projects.Tensor2D.Tensor2D	documented	kernel	Quot.sound,propext
+Tensor2D.Tensor2d'.map_extract	SSA.Projects.Tensor2D.Tensor2D	documented	kernel	Classical.choice,Quot.sound,propext
+Tensor2D.Tensor2d'.map_functorial	SSA.Projects.Tensor2D.Tensor2D	documented	kernel	Quot.sound
+Tensor2D.Tensor2d'.transpose_transpose	SSA.Projects.Tensor2D.Tensor2D	documented	kernel	Quot.sound
+Tensor2D.Ty.ofNat_ctorIdx	SSA.Projects.Tensor2D.Tensor2D	documented	kernel	
+TacBench.Config.OutputType.ofNat_ctorIdx	TacBench	supplemental	kernel	

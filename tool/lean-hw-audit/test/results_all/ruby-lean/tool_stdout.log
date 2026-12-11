@@ -1,0 +1,2 @@
+Auditing 31 modules in $ROOT/artifacts/ruby-lean (one Lean process at a time)
+{"counts": {"kernel": 583, "bv_decide": 2, "native_decide": 0, "custom_axiom": 0, "kernel_skipped": 0, "sorry": 0}, "runtime_seconds": 183.036, "exit_code": 0}

@@ -1,0 +1,423 @@
+{
+  "batches": [
+    {
+      "crosschecks": 39,
+      "mismatches": 0,
+      "modules": [
+        "BirdMeertens",
+        "BirdMeertens.Adder",
+        "BirdMeertens.CRC",
+        "BirdMeertens.Kadane",
+        "BirdMeertens.Sorters",
+        "Ruby",
+        "Ruby.Combinators",
+        "Ruby.Core",
+        "Ruby.Latency",
+        "Ruby.Layout",
+        "Ruby.Netlist",
+        "Ruby.NetlistLayout",
+        "Ruby.NetlistSemantics",
+        "Ruby.Shape",
+        "Ruby.Sorter.Cell",
+        "Ruby.Sorter.CellProof",
+        "Ruby.Sorter.Correctness",
+        "Ruby.Sorter.Layout",
+        "Ruby.Sorting",
+        "Ruby.Sorting.Derivation",
+        "Ruby.Sorting.Laws",
+        "Ruby.Sorting.Merge",
+        "Ruby.Sorting.Networks",
+        "Ruby.Sorting.Periodic",
+        "Ruby.Sorting.Refinement",
+        "Ruby.Sorting.ZeroOne",
+        "Ruby.Summary",
+        "Ruby.SystemVerilog",
+        "Ruby.Vec",
+        "SquareOfSum",
+        "SquareofSumAristotle"
+      ],
+      "stem": "closure-batch-0"
+    }
+  ],
+  "counts": {
+    "bv_decide": 2,
+    "custom_axiom": 0,
+    "kernel": 583,
+    "kernel_skipped": 0,
+    "native_decide": 0,
+    "sorry": 0
+  },
+  "counts_by_kind": {
+    "documented": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 583,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "supplemental": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "counts_by_module": {
+    "BirdMeertens": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "BirdMeertens.Adder": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 35,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "BirdMeertens.CRC": {
+      "bv_decide": 2,
+      "custom_axiom": 0,
+      "kernel": 36,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "BirdMeertens.Kadane": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 16,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "BirdMeertens.Sorters": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 90,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Combinators": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 18,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Core": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Latency": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 28,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Layout": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 9,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Netlist": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.NetlistLayout": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 7,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.NetlistSemantics": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 20,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Shape": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 10,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Sorter.Cell": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Sorter.CellProof": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Sorter.Correctness": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 19,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Sorter.Layout": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 66,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Sorting": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 2,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Sorting.Derivation": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Sorting.Laws": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 25,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Sorting.Merge": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 25,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Sorting.Networks": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 13,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Sorting.Periodic": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 25,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Sorting.Refinement": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 15,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Sorting.ZeroOne": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 43,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Summary": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.SystemVerilog": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "Ruby.Vec": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 40,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "SquareOfSum": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 1,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    },
+    "SquareofSumAristotle": {
+      "bv_decide": 0,
+      "custom_axiom": 0,
+      "kernel": 0,
+      "kernel_skipped": 0,
+      "native_decide": 0,
+      "sorry": 0
+    }
+  },
+  "crosschecks": {
+    "count": 39,
+    "mismatches": 0
+  },
+  "custom_axioms": {},
+  "documented_modules": [
+    "BirdMeertens",
+    "BirdMeertens.Adder",
+    "BirdMeertens.CRC",
+    "BirdMeertens.Kadane",
+    "BirdMeertens.Sorters",
+    "Ruby",
+    "Ruby.Combinators",
+    "Ruby.Core",
+    "Ruby.Latency",
+    "Ruby.Layout",
+    "Ruby.Netlist",
+    "Ruby.NetlistLayout",
+    "Ruby.NetlistSemantics",
+    "Ruby.Shape",
+    "Ruby.Sorter.Cell",
+    "Ruby.Sorter.CellProof",
+    "Ruby.Sorter.Correctness",
+    "Ruby.Sorter.Layout",
+    "Ruby.Sorting",
+    "Ruby.Sorting.Derivation",
+    "Ruby.Sorting.Laws",
+    "Ruby.Sorting.Merge",
+    "Ruby.Sorting.Networks",
+    "Ruby.Sorting.Periodic",
+    "Ruby.Sorting.Refinement",
+    "Ruby.Sorting.ZeroOne",
+    "Ruby.Summary",
+    "Ruby.SystemVerilog",
+    "Ruby.Vec",
+    "SquareOfSum",
+    "SquareofSumAristotle"
+  ],
+  "exit_code": 0,
+  "generated_excluded": 385,
+  "import_conflict_splits": [],
+  "kernel_skipped": [],
+  "missing_sources": [],
+  "modules": [
+    "BirdMeertens",
+    "BirdMeertens.Adder",
+    "BirdMeertens.CRC",
+    "BirdMeertens.Kadane",
+    "BirdMeertens.Sorters",
+    "Ruby",
+    "Ruby.Combinators",
+    "Ruby.Core",
+    "Ruby.Latency",
+    "Ruby.Layout",
+    "Ruby.Netlist",
+    "Ruby.NetlistLayout",
+    "Ruby.NetlistSemantics",
+    "Ruby.Shape",
+    "Ruby.Sorter.Cell",
+    "Ruby.Sorter.CellProof",
+    "Ruby.Sorter.Correctness",
+    "Ruby.Sorter.Layout",
+    "Ruby.Sorting",
+    "Ruby.Sorting.Derivation",
+    "Ruby.Sorting.Laws",
+    "Ruby.Sorting.Merge",
+    "Ruby.Sorting.Networks",
+    "Ruby.Sorting.Periodic",
+    "Ruby.Sorting.Refinement",
+    "Ruby.Sorting.ZeroOne",
+    "Ruby.Summary",
+    "Ruby.SystemVerilog",
+    "Ruby.Vec",
+    "SquareOfSum",
+    "SquareofSumAristotle"
+  ],
+  "native_impl_findings": [],
+  "project": "$ROOT/artifacts/ruby-lean",
+  "runtime_seconds": 183.036,
+  "sorry_theorems": [],
+  "source_scan": {
+    "counts": {
+      "admit": 0,
+      "axiom_decl": 0,
+      "bv_decide": 1,
+      "debug_skipKernelTC": 0,
+      "decide_native": 0,
+      "extern_attr": 0,
+      "implemented_by": 0,
+      "maxHeartbeats_0": 0,
+      "native_decide": 0,
+      "ofReduceBool": 0,
+      "sorry": 0,
+      "unsafe_decl": 0
+    },
+    "files": [
+      {
+        "counts": {
+          "bv_decide": 1
+        },
+        "file": "$ROOT/artifacts/ruby-lean/bird-meertens/BirdMeertens/CRC.lean"
+      }
+    ],
+    "lean_files": 39
+  }
+}
